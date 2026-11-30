@@ -1,41 +1,41 @@
 {
-  "date": "2026-11-27",
-  "timestamp": "2026-11-27T16:45:31Z",
+  "date": "2026-11-30",
+  "timestamp": "2026-11-30T21:09:04Z",
   "signals": {
     "Oil Brent": 0.0,
-    "Gold": -0.8186,
-    "Silver": -0.8439,
-    "Copper": -0.8362,
+    "Gold": -0.8143,
+    "Silver": -0.8424,
+    "Copper": -0.8334,
     "Aluminium": -0.6836,
     "Cocoa": 0.0,
-    "Cotton": 0.6487,
-    "Coffee": -0.7645,
-    "Natural Gas": 0.6922,
-    "Sugar": 0.6521
+    "Cotton": 0.6838,
+    "Coffee": -0.7556,
+    "Natural Gas": 0.5996,
+    "Sugar": 0.6125
   },
   "signals_low_risk": {
     "Oil Brent": 0.0,
-    "Gold": -0.5345,
-    "Silver": -0.4945,
-    "Copper": -0.7222,
-    "Aluminium": -0.57,
+    "Gold": -0.5281,
+    "Silver": -0.4939,
+    "Copper": -0.7201,
+    "Aluminium": -0.5718,
     "Cocoa": 0.0,
-    "Cotton": 0.61,
-    "Coffee": -0.7272,
-    "Natural Gas": 0.6922,
-    "Sugar": 0.4782
+    "Cotton": 0.6438,
+    "Coffee": -0.7112,
+    "Natural Gas": 0.5996,
+    "Sugar": 0.4482
   },
   "as_of": {
-    "Oil Brent": "2026-11-27",
-    "Gold": "2026-11-27",
-    "Silver": "2026-11-27",
-    "Copper": "2026-11-27",
-    "Aluminium": "2026-11-27",
-    "Cocoa": "2026-11-27",
-    "Cotton": "2026-11-27",
-    "Coffee": "2026-11-27",
-    "Natural Gas": "2026-11-27",
-    "Sugar": "2026-11-27"
+    "Oil Brent": "2026-11-30",
+    "Gold": "2026-11-30",
+    "Silver": "2026-11-30",
+    "Copper": "2026-11-30",
+    "Aluminium": "2026-11-30",
+    "Cocoa": "2026-11-30",
+    "Cotton": "2026-11-30",
+    "Coffee": "2026-11-30",
+    "Natural Gas": "2026-11-30",
+    "Sugar": "2026-11-30"
   },
   "market_open": {
     "Oil Brent": true,
@@ -52,14 +52,14 @@
   "market_closed": [],
   "signals_experimental": {
     "Oil Brent": 0.0,
-    "Gold": -0.5223,
-    "Silver": -0.3993,
-    "Copper": -0.378,
+    "Gold": -0.4925,
+    "Silver": -0.395,
+    "Copper": -0.3705,
     "Aluminium": -0.0922,
     "Cocoa": 0.0,
-    "Cotton": 0.2776,
-    "Coffee": -0.2139,
-    "Natural Gas": 0.3545,
-    "Sugar": 0.2834
+    "Cotton": 0.3394,
+    "Coffee": -0.1974,
+    "Natural Gas": 0.1937,
+    "Sugar": 0.2157
   }
 }
