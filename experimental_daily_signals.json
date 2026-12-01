@@ -21776,6 +21776,21 @@
         "Natural Gas": 0.1937,
         "Sugar": 0.2157
       }
+    },
+    {
+      "date": "2026-12-01",
+      "signal": {
+        "Oil Brent": 0.0,
+        "Gold": -0.3186,
+        "Silver": -0.216,
+        "Copper": -0.2174,
+        "Aluminium": 0.0,
+        "Cocoa": 0.0,
+        "Cotton": 0.4581,
+        "Coffee": -0.1749,
+        "Natural Gas": 0.445,
+        "Sugar": 0.0
+      }
     }
   ]
 }
