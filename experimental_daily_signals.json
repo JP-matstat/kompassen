@@ -21781,14 +21781,29 @@
       "date": "2026-12-01",
       "signal": {
         "Oil Brent": 0.0,
-        "Gold": -0.3186,
-        "Silver": -0.216,
-        "Copper": -0.2174,
+        "Gold": -0.2267,
+        "Silver": -0.1686,
+        "Copper": -0.1529,
         "Aluminium": 0.0,
         "Cocoa": 0.0,
-        "Cotton": 0.4581,
+        "Cotton": 0.5243,
         "Coffee": -0.1749,
-        "Natural Gas": 0.445,
+        "Natural Gas": 0.3466,
+        "Sugar": 0.0
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "signal": {
+        "Oil Brent": 0.0,
+        "Gold": -0.2044,
+        "Silver": -0.1669,
+        "Copper": -0.1554,
+        "Aluminium": 0.0,
+        "Cocoa": 0.0,
+        "Cotton": 0.5243,
+        "Coffee": -0.1366,
+        "Natural Gas": 0.3428,
         "Sugar": 0.0
       }
     }

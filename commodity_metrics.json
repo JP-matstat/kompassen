@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "timestamp": "2026-12-01T16:41:00Z",
+  "date": "2026-12-02",
+  "timestamp": "2026-12-02T16:40:46Z",
   "commodities": [
     {
       "key": "oil_brent",
@@ -14,18 +14,18 @@
       "std_hold_sym": 78.2,
       "semi_vol": {
         "cum_ret": 3.5644,
-        "ann_ret": 0.3015,
-        "sharpe": 1.0397,
-        "sharpe_ci_95_lo": 0.3353,
-        "sharpe_ci_95_hi": 1.757,
+        "ann_ret": 0.3012,
+        "sharpe": 1.0393,
+        "sharpe_ci_95_lo": 0.3367,
+        "sharpe_ci_95_hi": 1.7677,
         "max_dd": -0.2716
       },
       "symmetric_vol": {
         "cum_ret": 3.3424,
-        "ann_ret": 0.2903,
-        "sharpe": 1.0686,
-        "sharpe_sym_ci_95_lo": 0.3521,
-        "sharpe_sym_ci_95_hi": 1.8052,
+        "ann_ret": 0.29,
+        "sharpe": 1.0682,
+        "sharpe_sym_ci_95_lo": 0.3437,
+        "sharpe_sym_ci_95_hi": 1.7929,
         "max_dd": -0.2304
       }
     },
@@ -37,22 +37,22 @@
       "avg_hold": 99.8,
       "std_hold": 149.3,
       "trades_sym": 10,
-      "avg_hold_sym": 142.1,
+      "avg_hold_sym": 142.2,
       "std_hold_sym": 268.7,
       "semi_vol": {
-        "cum_ret": 2.7253,
-        "ann_ret": 0.2564,
-        "sharpe": 1.6328,
-        "sharpe_ci_95_lo": 0.9532,
-        "sharpe_ci_95_hi": 2.3209,
+        "cum_ret": 2.6775,
+        "ann_ret": 0.2534,
+        "sharpe": 1.6158,
+        "sharpe_ci_95_lo": 0.9576,
+        "sharpe_ci_95_hi": 2.3372,
         "max_dd": -0.1339
       },
       "symmetric_vol": {
-        "cum_ret": 2.4889,
-        "ann_ret": 0.2422,
-        "sharpe": 1.7327,
+        "cum_ret": 2.4606,
+        "ann_ret": 0.2402,
+        "sharpe": 1.7205,
         "sharpe_sym_ci_95_lo": 1.0296,
-        "sharpe_sym_ci_95_hi": 2.4376,
+        "sharpe_sym_ci_95_hi": 2.4625,
         "max_dd": -0.1022
       }
     },
@@ -61,25 +61,25 @@
       "label": "Silver",
       "in_market_pct": 0,
       "trades": 66,
-      "avg_hold": 87.4,
+      "avg_hold": 87.5,
       "std_hold": 94.4,
       "trades_sym": 15,
-      "avg_hold_sym": 97.4,
-      "std_hold_sym": 130.9,
+      "avg_hold_sym": 97.5,
+      "std_hold_sym": 130.8,
       "semi_vol": {
-        "cum_ret": 6.697,
-        "ann_ret": 0.425,
-        "sharpe": 1.3983,
-        "sharpe_ci_95_lo": 0.6973,
-        "sharpe_ci_95_hi": 2.1174,
+        "cum_ret": 6.5051,
+        "ann_ret": 0.4185,
+        "sharpe": 1.3814,
+        "sharpe_ci_95_lo": 0.6947,
+        "sharpe_ci_95_hi": 2.1514,
         "max_dd": -0.2151
       },
       "symmetric_vol": {
-        "cum_ret": 5.5864,
-        "ann_ret": 0.387,
-        "sharpe": 1.4733,
-        "sharpe_sym_ci_95_lo": 0.7681,
-        "sharpe_sym_ci_95_hi": 2.2005,
+        "cum_ret": 5.4884,
+        "ann_ret": 0.3831,
+        "sharpe": 1.4616,
+        "sharpe_sym_ci_95_lo": 0.7433,
+        "sharpe_sym_ci_95_hi": 2.2211,
         "max_dd": -0.1612
       }
     },
@@ -94,19 +94,19 @@
       "avg_hold_sym": 67.8,
       "std_hold_sym": 71.1,
       "semi_vol": {
-        "cum_ret": 2.2538,
-        "ann_ret": 0.2272,
-        "sharpe": 1.0685,
-        "sharpe_ci_95_lo": 0.3772,
-        "sharpe_ci_95_hi": 1.7863,
+        "cum_ret": 2.2264,
+        "ann_ret": 0.2253,
+        "sharpe": 1.0611,
+        "sharpe_ci_95_lo": 0.3593,
+        "sharpe_ci_95_hi": 1.7671,
         "max_dd": -0.1656
       },
       "symmetric_vol": {
-        "cum_ret": 2.1009,
-        "ann_ret": 0.217,
-        "sharpe": 1.1256,
-        "sharpe_sym_ci_95_lo": 0.4377,
-        "sharpe_sym_ci_95_hi": 1.8705,
+        "cum_ret": 2.0783,
+        "ann_ret": 0.2153,
+        "sharpe": 1.1184,
+        "sharpe_sym_ci_95_lo": 0.4125,
+        "sharpe_sym_ci_95_hi": 1.8401,
         "max_dd": -0.1565
       }
     },
@@ -121,19 +121,19 @@
       "avg_hold_sym": 100.7,
       "std_hold_sym": 89.3,
       "semi_vol": {
-        "cum_ret": 3.4989,
-        "ann_ret": 0.2982,
-        "sharpe": 1.4311,
-        "sharpe_ci_95_lo": 0.6456,
-        "sharpe_ci_95_hi": 2.1395,
+        "cum_ret": 3.4922,
+        "ann_ret": 0.2977,
+        "sharpe": 1.4292,
+        "sharpe_ci_95_lo": 0.5933,
+        "sharpe_ci_95_hi": 2.1543,
         "max_dd": -0.257
       },
       "symmetric_vol": {
-        "cum_ret": 2.2409,
-        "ann_ret": 0.2264,
-        "sharpe": 1.4375,
-        "sharpe_sym_ci_95_lo": 0.6478,
-        "sharpe_sym_ci_95_hi": 2.1481,
+        "cum_ret": 2.2369,
+        "ann_ret": 0.226,
+        "sharpe": 1.4355,
+        "sharpe_sym_ci_95_lo": 0.5787,
+        "sharpe_sym_ci_95_hi": 2.1479,
         "max_dd": -0.2032
       }
     },
@@ -149,18 +149,18 @@
       "std_hold_sym": 167.6,
       "semi_vol": {
         "cum_ret": 15.5125,
-        "ann_ret": 0.6269,
-        "sharpe": 1.7985,
-        "sharpe_ci_95_lo": 0.9662,
-        "sharpe_ci_95_hi": 2.6605,
+        "ann_ret": 0.6263,
+        "sharpe": 1.7978,
+        "sharpe_ci_95_lo": 0.9647,
+        "sharpe_ci_95_hi": 2.6243,
         "max_dd": -0.2667
       },
       "symmetric_vol": {
         "cum_ret": 9.9491,
-        "ann_ret": 0.5149,
-        "sharpe": 1.961,
-        "sharpe_sym_ci_95_lo": 1.1022,
-        "sharpe_sym_ci_95_hi": 2.8039,
+        "ann_ret": 0.5145,
+        "sharpe": 1.9603,
+        "sharpe_sym_ci_95_lo": 1.0951,
+        "sharpe_sym_ci_95_hi": 2.7558,
         "max_dd": -0.1807
       }
     },
@@ -172,22 +172,22 @@
       "avg_hold": 111.5,
       "std_hold": 149.7,
       "trades_sym": 9,
-      "avg_hold_sym": 164.3,
-      "std_hold_sym": 123.8,
+      "avg_hold_sym": 164.4,
+      "std_hold_sym": 123.7,
       "semi_vol": {
-        "cum_ret": 3.0753,
-        "ann_ret": 0.2761,
-        "sharpe": 1.1592,
-        "sharpe_ci_95_lo": 0.3839,
-        "sharpe_ci_95_hi": 1.867,
+        "cum_ret": 3.1402,
+        "ann_ret": 0.2794,
+        "sharpe": 1.1702,
+        "sharpe_ci_95_lo": 0.4222,
+        "sharpe_ci_95_hi": 1.8683,
         "max_dd": -0.2041
       },
       "symmetric_vol": {
-        "cum_ret": 2.5285,
-        "ann_ret": 0.2446,
-        "sharpe": 1.149,
-        "sharpe_sym_ci_95_lo": 0.3937,
-        "sharpe_sym_ci_95_hi": 1.8517,
+        "cum_ret": 2.5808,
+        "ann_ret": 0.2476,
+        "sharpe": 1.1605,
+        "sharpe_sym_ci_95_lo": 0.3354,
+        "sharpe_sym_ci_95_hi": 1.8565,
         "max_dd": -0.1891
       }
     },
@@ -199,22 +199,22 @@
       "avg_hold": 74.0,
       "std_hold": 93.8,
       "trades_sym": 11,
-      "avg_hold_sym": 133.1,
+      "avg_hold_sym": 133.2,
       "std_hold_sym": 143.8,
       "semi_vol": {
-        "cum_ret": 13.8596,
-        "ann_ret": 0.5974,
-        "sharpe": 1.6698,
-        "sharpe_ci_95_lo": 1.0132,
-        "sharpe_ci_95_hi": 2.4023,
+        "cum_ret": 13.8568,
+        "ann_ret": 0.5968,
+        "sharpe": 1.6691,
+        "sharpe_ci_95_lo": 1.0125,
+        "sharpe_ci_95_hi": 2.3817,
         "max_dd": -0.2215
       },
       "symmetric_vol": {
-        "cum_ret": 11.6314,
-        "ann_ret": 0.553,
-        "sharpe": 1.7251,
-        "sharpe_sym_ci_95_lo": 1.0549,
-        "sharpe_sym_ci_95_hi": 2.4417,
+        "cum_ret": 11.629,
+        "ann_ret": 0.5524,
+        "sharpe": 1.7243,
+        "sharpe_sym_ci_95_lo": 1.0362,
+        "sharpe_sym_ci_95_hi": 2.4338,
         "max_dd": -0.2097
       }
     },
@@ -229,19 +229,19 @@
       "avg_hold_sym": 96.2,
       "std_hold_sym": 92.0,
       "semi_vol": {
-        "cum_ret": 32.7841,
-        "ann_ret": 0.8421,
-        "sharpe": 1.2595,
-        "sharpe_ci_95_lo": 0.7078,
-        "sharpe_ci_95_hi": 1.8947,
+        "cum_ret": 32.123,
+        "ann_ret": 0.835,
+        "sharpe": 1.2538,
+        "sharpe_ci_95_lo": 0.7254,
+        "sharpe_ci_95_hi": 1.8704,
         "max_dd": -0.5057
       },
       "symmetric_vol": {
-        "cum_ret": 21.9657,
-        "ann_ret": 0.7227,
-        "sharpe": 1.3982,
-        "sharpe_sym_ci_95_lo": 0.8253,
-        "sharpe_sym_ci_95_hi": 1.975,
+        "cum_ret": 21.5163,
+        "ann_ret": 0.7162,
+        "sharpe": 1.3902,
+        "sharpe_sym_ci_95_lo": 0.8187,
+        "sharpe_sym_ci_95_hi": 2.0019,
         "max_dd": -0.3154
       }
     },
@@ -253,22 +253,22 @@
       "avg_hold": 94.7,
       "std_hold": 137.3,
       "trades_sym": 17,
-      "avg_hold_sym": 103.0,
+      "avg_hold_sym": 103.1,
       "std_hold_sym": 124.7,
       "semi_vol": {
-        "cum_ret": 2.9725,
-        "ann_ret": 0.2705,
-        "sharpe": 1.0861,
-        "sharpe_ci_95_lo": 0.485,
-        "sharpe_ci_95_hi": 1.8541,
+        "cum_ret": 2.953,
+        "ann_ret": 0.2692,
+        "sharpe": 1.0822,
+        "sharpe_ci_95_lo": 0.4831,
+        "sharpe_ci_95_hi": 1.8747,
         "max_dd": -0.1955
       },
       "symmetric_vol": {
-        "cum_ret": 2.8679,
-        "ann_ret": 0.2646,
-        "sharpe": 1.0862,
-        "sharpe_sym_ci_95_lo": 0.4971,
-        "sharpe_sym_ci_95_hi": 1.8474,
+        "cum_ret": 2.854,
+        "ann_ret": 0.2636,
+        "sharpe": 1.0832,
+        "sharpe_sym_ci_95_lo": 0.4952,
+        "sharpe_sym_ci_95_hi": 1.8629,
         "max_dd": -0.1807
       }
     }
