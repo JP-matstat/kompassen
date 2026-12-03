@@ -1,41 +1,41 @@
 {
-  "date": "2026-12-02",
-  "timestamp": "2026-12-02T16:40:46Z",
+  "date": "2026-12-03",
+  "timestamp": "2026-12-03T16:41:28Z",
   "signals": {
     "Oil Brent": 0.0,
-    "Gold": -0.7555,
-    "Silver": -0.7378,
-    "Copper": -0.7306,
+    "Gold": 0.0,
+    "Silver": -0.6708,
+    "Copper": -0.6894,
     "Aluminium": 0.0,
     "Cocoa": 0.0,
     "Cotton": 0.7823,
-    "Coffee": -0.7181,
-    "Natural Gas": 0.6857,
-    "Sugar": 0.4675
+    "Coffee": -0.7172,
+    "Natural Gas": 0.7431,
+    "Sugar": 0.4651
   },
   "signals_low_risk": {
     "Oil Brent": 0.0,
-    "Gold": -0.4666,
-    "Silver": -0.4364,
-    "Copper": -0.6304,
+    "Gold": 0.0,
+    "Silver": -0.3861,
+    "Copper": -0.5932,
     "Aluminium": 0.0,
     "Cocoa": 0.0,
-    "Cotton": 0.7357,
-    "Coffee": -0.6884,
-    "Natural Gas": 0.6857,
-    "Sugar": 0.3466
+    "Cotton": 0.7483,
+    "Coffee": -0.6779,
+    "Natural Gas": 0.7431,
+    "Sugar": 0.351
   },
   "as_of": {
-    "Oil Brent": "2026-12-02",
-    "Gold": "2026-12-02",
-    "Silver": "2026-12-02",
-    "Copper": "2026-12-02",
-    "Aluminium": "2026-12-02",
-    "Cocoa": "2026-12-02",
-    "Cotton": "2026-12-02",
-    "Coffee": "2026-12-02",
-    "Natural Gas": "2026-12-02",
-    "Sugar": "2026-12-02"
+    "Oil Brent": "2026-12-03",
+    "Gold": "2026-12-03",
+    "Silver": "2026-12-03",
+    "Copper": "2026-12-03",
+    "Aluminium": "2026-12-03",
+    "Cocoa": "2026-12-03",
+    "Cotton": "2026-12-03",
+    "Coffee": "2026-12-03",
+    "Natural Gas": "2026-12-03",
+    "Sugar": "2026-12-03"
   },
   "market_open": {
     "Oil Brent": true,
@@ -52,14 +52,14 @@
   "market_closed": [],
   "signals_experimental": {
     "Oil Brent": 0.0,
-    "Gold": -0.2044,
-    "Silver": -0.1669,
-    "Copper": -0.1554,
+    "Gold": 0.0,
+    "Silver": -0.0783,
+    "Copper": -0.0989,
     "Aluminium": 0.0,
     "Cocoa": 0.0,
     "Cotton": 0.5243,
-    "Coffee": -0.1366,
-    "Natural Gas": 0.3428,
+    "Coffee": -0.1353,
+    "Natural Gas": 0.4485,
     "Sugar": 0.0
   }
 }
