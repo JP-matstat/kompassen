@@ -1,8 +1,8 @@
 {
-  "live_accuracy": 55.1,
-  "live_portfolio_value": 132.84,
-  "live_annualized_return_pct": 106.0,
-  "live_days": 99,
-  "live_total_predictions": 519,
+  "live_accuracy": 55.3,
+  "live_portfolio_value": 132.94,
+  "live_annualized_return_pct": 104.9,
+  "live_days": 100,
+  "live_total_predictions": 524,
   "live_date": "2026-07-20"
 }

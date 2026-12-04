@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-03",
-  "timestamp": "2026-12-03T16:41:28Z",
-  "window_days": 1454,
-  "avg_trades_per_year": 114.6,
+  "date": "2026-12-04",
+  "timestamp": "2026-12-04T16:41:48Z",
+  "window_days": 1455,
+  "avg_trades_per_year": 114.5,
   "avg_trades_per_year_sym": 25.1,
   "avg_hold_days": 89.1,
   "std_hold_days": 123.1,
   "avg_hold_days_sym": 102.5,
   "std_hold_days_sym": 132.4,
   "metrics": {
-    "cumulative_return": 17.5468,
-    "annualized_return": 0.6589,
-    "sharpe_ratio": 3.8634,
-    "sharpe_ci_95_lo": 3.1837,
-    "sharpe_ci_95_hi": 4.6585,
+    "cumulative_return": 17.6076,
+    "annualized_return": 0.6592,
+    "sharpe_ratio": 3.8662,
+    "sharpe_ci_95_lo": 3.2267,
+    "sharpe_ci_95_hi": 4.6682,
     "max_drawdown": -0.0768,
-    "win_rate": 0.6162,
-    "profit_factor": 1.8682
+    "win_rate": 0.6165,
+    "profit_factor": 1.8691
   },
   "metrics_symmetric": {
-    "cumulative_return": 12.5708,
-    "annualized_return": 0.5714,
-    "sharpe_ratio": 3.8729,
-    "sharpe_sym_ci_95_lo": 3.2023,
-    "sharpe_sym_ci_95_hi": 4.663,
+    "cumulative_return": 12.608,
+    "annualized_return": 0.5717,
+    "sharpe_ratio": 3.8756,
+    "sharpe_sym_ci_95_lo": 3.2274,
+    "sharpe_sym_ci_95_hi": 4.6739,
     "max_drawdown": -0.0732,
-    "win_rate": 0.6169,
-    "profit_factor": 1.8683
+    "win_rate": 0.6172,
+    "profit_factor": 1.8692
   }
 }
