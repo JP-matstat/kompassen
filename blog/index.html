@@ -271,7 +271,7 @@
                     <rect class="box" x="40" y="170" width="260" height="70" rx="12"/>
                     <rect class="box accent-box" x="340" y="170" width="260" height="70" rx="12"/>
                     <text class="t" x="170" y="205" text-anchor="middle" font-size="16">OpenCode harness</text>
-                    <text class="t" x="470" y="205" text-anchor="middle" font-size="16">Pi runtime</text>
+                    <text class="t" x="470" y="205" text-anchor="middle" font-size="16">Pi harness</text>
 
                     <line class="line" x1="170" y1="240" x2="170" y2="286" marker-end="url(#arr)"/>
                     <line class="line" x1="470" y1="240" x2="470" y2="286" marker-end="url(#arr)"/>
@@ -398,7 +398,7 @@
                         <div class="vbar-row"><span class="vbar-name">After</span><div class="vbar-track"><div class="vbar-fill pi" style="width:38%"></div></div><span class="vbar-val">$0.0049</span></div>
                     </div>
                 </div>
-                <p class="caption">I spawned the Pi harness not from terminal but from a site and happened to include a child PATH that only contained the Node directory, so Pi's built-in grep/find couldn't reach the ripgrep &amp; find binaries that ship beside the Pi launcher. Every search came back <em>“ripgrep is not available”</em> and the model burned time compensating. A regular Pi user wouldn't hit this, but it is telling on how we can accidentally hinder our agents.</p>
+                <p class="caption">I spawned the harness not from terminal but from a site I run and happened to include a child PATH that only contained the Node directory, so Pi's built-in grep/find couldn't reach the ripgrep &amp; find binaries that ship beside the Pi launcher. Every search came back <em>“ripgrep is not available”</em> and the model burned time compensating. A regular Pi user wouldn't hit this, but it is telling on how we can accidentally hinder our agents. The bug was fixed, after which I reran the test battery for Pi, and ran it for OpenCode for the first time.</p>
             </section>
 
             <!-- 4. Safety -->
