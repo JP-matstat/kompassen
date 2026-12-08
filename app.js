@@ -101,6 +101,7 @@ let bestAnnualizedReturn = 0;
 // Pre-computed equity curves from Python pipeline
 let equityCurveData = null;
 let metricsDataGlobal = null; // cached portfolio_metrics.json for risk model switching
+let commodityMetricsData = null; // cached commodity_metrics.json for long/short table
 let experimentalEquityCurveData = null;
 let showExperimentalModel = false;
 
@@ -528,10 +529,7 @@ function setupEventListeners() {
     const allocToggle = document.getElementById('allocModeToggle');
     if (allocToggle) {
         allocToggle.addEventListener('click', () => {
-            longOnlyMode = !longOnlyMode;
-            updateAllocModeLabel();
-            renderAllocation();
-            renderHistoryAllocations();
+            switchTradingMode(longOnlyMode ? 'long_short' : 'long_only');
         });
     }
 }
@@ -547,6 +545,33 @@ function updateAllocModeLabel() {
         toggleEl.title = longOnlyMode ? t('allocModeLongShort') : t('allocModeLongOnly');
         toggleEl.classList.toggle('long-only', longOnlyMode);
     }
+    updateModeBar();
+}
+
+// Sticky-bar toggles are rendered into #modeBar. They control whether the
+// portfolio and history statistics include short positions or only longs.
+function updateModeBar() {
+    document.querySelectorAll('#modeBar .risk-tab').forEach(btn => {
+        const isActive = longOnlyMode
+            ? btn.dataset.mode === 'long_only'
+            : btn.dataset.mode === 'long_short';
+        btn.classList.toggle('risk-tab-active', isActive);
+    });
+}
+
+function switchTradingMode(mode) {
+    longOnlyMode = mode === 'long_only';
+    updateAllocModeLabel();
+    renderAllocation();
+    renderHistoryAllocations();
+    renderPerformanceStats();
+    // Re-render the per-commodity summary from the already loaded JSON.
+    const summaryEl = document.getElementById('commoditySummary');
+    if (commodityMetricsData && summaryEl) {
+        summaryEl.innerHTML = renderCommoditySummary(commodityMetricsData);
+    }
+    // The models table swaps to pipeline long-only metrics in this mode.
+    loadModelPerformance();
 }
 
 // Calculate portfolio allocations
@@ -1212,7 +1237,7 @@ function renderPerformanceStats() {
     const container = document.getElementById('performanceStats');
     container.innerHTML = '';
 
-    // This summary always describes the Lågriskmodell (semi-vol). The
+    // This summary always describes the Lågriskmodell (original risk model). The
     // Högriskmodell has its own block below, so switching risk model must not
     // change these numbers.
     const activeData = historicalData;
@@ -1227,7 +1252,10 @@ function renderPerformanceStats() {
         
         COMMODITIES.forEach(commodity => {
             const prediction = entry.predictions[commodity] || 0;
-            if (prediction === 0) return;
+            // Long-only mode ignores short signals entirely, matching the
+            // allocation toggle on the portfolio tab.
+            const isActive = longOnlyMode ? prediction > 0 : prediction !== 0;
+            if (!isActive) return;
             const actual = entry.actuals[commodity];
             if (actual == null) return;
             
@@ -1263,7 +1291,10 @@ function renderPerformanceStats() {
             const resp = await fetch('portfolio_value.json?v=' + Date.now());
             if (resp.ok) {
                 const pv = await resp.json();
-                const val = pv.latest_value;
+                // The published file carries both the long/short curve and the
+                // long-only curve, so the live value matches the selected mode.
+                const curve = longOnlyMode && pv.long_only ? pv.long_only : pv;
+                const val = curve.latest_value;
                 const cssClass = val >= 100 ? 'success' : 'danger';
                 liveValCard.querySelector('.stat-value').textContent = val.toFixed(2);
                 liveValCard.querySelector('.stat-value').className = `stat-value ${cssClass}`;
@@ -2521,16 +2552,33 @@ async function loadModelPerformance() {
         function riskClass(v) { return v >= 0 ? 'positive' : 'negative'; }
 
         const isSv = window.I18n && I18n.getLang() === 'sv';
-        const lowRiskLabel = isSv ? 'Lågriskmodell' : 'Low risk model';
-        const highRiskLabel = isSv ? 'Högriskmodell' : 'High risk model';
+        const lowRiskLabel = longOnlyMode
+            ? t('allocModeLongOnly')
+            : (isSv ? 'Lågriskmodell' : 'Low risk model');
+        const highRiskLabel = longOnlyMode
+            ? '—'
+            : (isSv ? 'Högriskmodell' : 'High risk model');
         const sharpeHint = isSv
             ? 'Sharpe-kvot: riskjusterad avkastning. Högre är bättre, >1 är bra, >2 är utmärkt'
             : 'Sharpe ratio: risk-adjusted return. Higher is better, >1 is good, >2 is excellent';
 
         let html = '';
 
-        const m1 = metricsData.metrics;
-        const me = expMetrics;
+        // In long-only mode the models table shows the pipeline's long-only
+        // portfolio metrics; there is no corresponding high-risk long-only run.
+        const m1 = longOnlyMode
+            ? (metricsData.metrics_long_only || metricsData.metrics)
+            : metricsData.metrics;
+        const me = longOnlyMode ? null : expMetrics;
+        const avgTrades = longOnlyMode
+            ? metricsData.avg_trades_per_year_long
+            : metricsData.avg_trades_per_year;
+        const avgHold = longOnlyMode
+            ? metricsData.avg_hold_days_long
+            : metricsData.avg_hold_days;
+        const stdHold = longOnlyMode
+            ? metricsData.std_hold_days_long
+            : metricsData.std_hold_days;
         if (m1) {
             const e = (fn, key) => me ? fn(me[key]) : '—';
             const ec = (key) => me ? riskClass(me[key]) : '';
@@ -2545,13 +2593,13 @@ async function loadModelPerformance() {
                 [t('metricProfitFactor'),
                     fmtNum(m1.profit_factor), e(fmtNum, 'profit_factor'), riskClass(m1.profit_factor - 1), me ? riskClass(me.profit_factor - 1) : ''],
                 [t('metricAvgTrades'),
-                    metricsData.avg_trades_per_year != null ? metricsData.avg_trades_per_year.toFixed(1) : '—',
+                    avgTrades != null ? avgTrades.toFixed(1) : '—',
                     me && me.avg_trades_per_year != null ? me.avg_trades_per_year.toFixed(1) : '—', '', '', t('metricAvgTradesHint')],
                 [t('metricAvgHold'),
-                    metricsData.avg_hold_days != null ? metricsData.avg_hold_days.toFixed(1) : '—',
+                    avgHold != null ? avgHold.toFixed(1) : '—',
                     me && me.avg_hold_days != null ? me.avg_hold_days.toFixed(1) : '—', '', '', t('metricAvgHoldHint')],
                 [t('metricStdHold'),
-                    metricsData.std_hold_days != null ? metricsData.std_hold_days.toFixed(1) : '—',
+                    stdHold != null ? stdHold.toFixed(1) : '—',
                     me && me.std_hold_days != null ? me.std_hold_days.toFixed(1) : '—', '', ''],
             ];
             html += `<div class="model-perf-block">`;
@@ -2566,28 +2614,8 @@ async function loadModelPerformance() {
 
         // ── Per-commodity table ──
         if (commData && commData.commodities && commData.commodities.length > 0) {
-            const riskTabPanelHigh = 'riskPanelHigh';
-
-            html += `<h4 style="margin:0.75rem 0 0.4rem;color:var(--text-primary);font-size:0.95rem">${t('perCommoditySummary')}</h4>`;
-
-            // Lågriskmodell table
-            html += `<div id="${riskTabPanelHigh}" class="risk-panel">`;
-            html += `<div class="comm-perf-table-wrap"><table class="comm-perf-table">
-                <thead><tr><th>${t('thCommodity')}</th><th>${t('thCumRet')}</th><th>${t('thAnnRet')}</th><th title="${sharpeHint}">${t('thSharpe')}</th><th title="${t('thMaxDDTitle')}">${t('thMaxDD')}</th><th title="${t('thTradesTitle')}">${t('thTrades')}</th><th title="${t('thAvgHoldTitle')}">${t('thAvgHold')}</th><th title="${t('thStdHoldTitle')}">${t('thStdHold')}</th></tr></thead><tbody>`;
-            commData.commodities.forEach(c => {
-                const sv = c.semi_vol || {};
-                html += `<tr>
-                    <td class="comm-name">${tCommodity(c.label)}</td>
-                    <td class="${riskClass(sv.cum_ret)}">${fmtPct(sv.cum_ret)}</td>
-                    <td class="${riskClass(sv.ann_ret)}">${fmtPct(sv.ann_ret)}</td>
-                    <td class="${riskClass(sv.sharpe)}">${fmtNum(sv.sharpe)}</td>
-                    <td class="${riskClass(sv.max_dd)}">${fmtPct(sv.max_dd)}</td>
-                    <td>${c.trades != null ? c.trades : '—'}</td>
-                    <td>${c.avg_hold != null ? c.avg_hold : '—'}</td>
-                    <td>${c.std_hold != null ? c.std_hold : '—'}</td>
-                </tr>`;
-            });
-            html += `</tbody></table></div></div>`;
+            commodityMetricsData = commData;
+            html += `<div id="commoditySummary">${renderCommoditySummary(commData)}</div>`;
         }
 
         hideSkeletons();
@@ -2604,9 +2632,46 @@ async function loadModelPerformance() {
     }
 }
 
+function renderCommoditySummary(commData) {
+    if (!commData || !commData.commodities || commData.commodities.length === 0) return '';
+
+    const isSv = window.I18n && I18n.getLang() === 'sv';
+    const sharpeHint = isSv
+        ? 'Sharpe-kvot: riskjusterad avkastning. Högre är bättre, >1 är bra, >2 är utmärkt'
+        : 'Sharpe ratio: risk-adjusted return. Higher is better, >1 is good, >2 is excellent';
+
+    function fmtPct(v) { return v != null ? (v * 100).toFixed(2) + '%' : '—'; }
+    function fmtNum(v) { return v != null ? v.toFixed(2) : '—'; }
+    function riskClass(v) { return v >= 0 ? 'positive' : 'negative'; }
+
+    let html = `<h4 style="margin:0.75rem 0 0.4rem;color:var(--text-primary);font-size:0.95rem">${t('perCommoditySummary')}</h4>`;
+    html += `<div class="comm-perf-table-wrap"><table class="comm-perf-table">
+        <thead><tr><th>${t('thCommodity')}</th><th>${t('thCumRet')}</th><th>${t('thAnnRet')}</th><th title="${sharpeHint}">${t('thSharpe')}</th><th title="${t('thMaxDDTitle')}">${t('thMaxDD')}</th><th title="${t('thTradesTitle')}">${t('thTrades')}</th><th title="${t('thAvgHoldTitle')}">${t('thAvgHold')}</th><th title="${t('thStdHoldTitle')}">${t('thStdHold')}</th></tr></thead><tbody>`;
+
+    commData.commodities.forEach(c => {
+        const sv = (longOnlyMode && c.long_only) ? c.long_only : (c.semi_vol || {});
+        const trades = (longOnlyMode && c.long_only) ? c.long_only.trades : c.trades;
+        const avgHold = (longOnlyMode && c.long_only) ? c.long_only.avg_hold : c.avg_hold;
+        const stdHold = (longOnlyMode && c.long_only) ? c.long_only.std_hold : c.std_hold;
+        html += `<tr>
+            <td class="comm-name">${tCommodity(c.label)}</td>
+            <td class="${riskClass(sv.cum_ret)}">${fmtPct(sv.cum_ret)}</td>
+            <td class="${riskClass(sv.ann_ret)}">${fmtPct(sv.ann_ret)}</td>
+            <td class="${riskClass(sv.sharpe)}">${fmtNum(sv.sharpe)}</td>
+            <td class="${riskClass(sv.max_dd)}">${fmtPct(sv.max_dd)}</td>
+            <td>${trades != null ? trades : '—'}</td>
+            <td>${avgHold != null ? avgHold : '—'}</td>
+            <td>${stdHold != null ? stdHold : '—'}</td>
+        </tr>`;
+    });
+
+    html += `</tbody></table></div>`;
+    return html;
+}
+
 function switchRiskModel(model) {
     currentRiskModel = model;
-    document.querySelectorAll('.risk-tab').forEach(btn => {
+    document.querySelectorAll('#riskModelBar .risk-tab').forEach(btn => {
         btn.classList.toggle('risk-tab-active', btn.dataset.model === model);
     });
     document.querySelectorAll('.risk-panel').forEach(p => {
@@ -2628,19 +2693,32 @@ function switchRiskTab(tab) {
 }
 
 function setupRiskModelBar() {
-    const bar = document.getElementById('riskModelBar');
-    if (!bar) return;
-
+    const modeBar = document.getElementById('modeBar');
+    const riskBar = document.getElementById('riskModelBar');
     const activeTab = document.querySelector('.tab-btn.active')?.dataset.tab;
-    if (activeTab !== 'portfolio' && activeTab !== 'history') {
-        bar.innerHTML = '';
-        return;
+    const showModeBar = activeTab === 'portfolio' || activeTab === 'history';
+
+    if (modeBar) {
+        if (!showModeBar) {
+            modeBar.innerHTML = '';
+        } else {
+            modeBar.innerHTML = `
+                <button class="risk-tab ${!longOnlyMode ? 'risk-tab-active' : ''}" data-mode="long_short" onclick="switchTradingMode('long_short')">${t('allocModeLongShort')}</button>
+                <button class="risk-tab ${longOnlyMode ? 'risk-tab-active' : ''}" data-mode="long_only" onclick="switchTradingMode('long_only')">${t('allocModeLongOnly')}</button>
+            `;
+        }
     }
 
-    const lowLabel = t('riskModelLow');
-    const highLabel = t('riskModelHigh');
-    bar.innerHTML = `
-        <button class="risk-tab ${currentRiskModel === 'high' ? 'risk-tab-active' : ''}" data-model="high" onclick="switchRiskModel('high')">${lowLabel}</button>
-        <button class="risk-tab ${currentRiskModel === 'exp' ? 'risk-tab-active' : ''}" data-model="exp" onclick="switchRiskModel('exp')">${highLabel}</button>
-    `;
+    if (riskBar) {
+        if (activeTab !== 'history') {
+            riskBar.innerHTML = '';
+        } else {
+            const lowLabel = t('riskModelLow');
+            const highLabel = t('riskModelHigh');
+            riskBar.innerHTML = `
+                <button class="risk-tab ${currentRiskModel === 'high' ? 'risk-tab-active' : ''}" data-model="high" onclick="switchRiskModel('high')">${lowLabel}</button>
+                <button class="risk-tab ${currentRiskModel === 'exp' ? 'risk-tab-active' : ''}" data-model="exp" onclick="switchRiskModel('exp')">${highLabel}</button>
+            `;
+        }
+    }
 }

@@ -29,14 +29,16 @@
         "max_dd": -0.2304
       },
       "long_only": {
-        "cum_ret": 1.6488,
-        "ann_ret": 0.1835,
-        "sharpe": 1.0321,
-        "max_dd": -0.1821,
-        "in_market_pct": 37.1,
+        "cum_ret": 2.0654,
+        "ann_ret": 0.2138,
+        "sharpe": 0.9563,
+        "sharpe_long_ci_95_lo": 0.2691,
+        "sharpe_long_ci_95_hi": 1.6757,
+        "max_dd": -0.2439,
+        "in_market_pct": 37.5,
         "trades": 9,
-        "avg_hold": 86.3,
-        "std_hold": 89.8
+        "avg_hold": 87.3,
+        "std_hold": 91.6
       }
     },
     {
@@ -66,11 +68,13 @@
         "max_dd": -0.1022
       },
       "long_only": {
-        "cum_ret": 1.2932,
-        "ann_ret": 0.1544,
-        "sharpe": 1.575,
-        "max_dd": -0.0841,
-        "in_market_pct": 60.4,
+        "cum_ret": 2.1846,
+        "ann_ret": 0.2218,
+        "sharpe": 1.5399,
+        "sharpe_long_ci_95_lo": 0.9061,
+        "sharpe_long_ci_95_hi": 2.2966,
+        "max_dd": -0.1339,
+        "in_market_pct": 60.2,
         "trades": 8,
         "avg_hold": 158.2,
         "std_hold": 297.4
@@ -103,14 +107,16 @@
         "max_dd": -0.1612
       },
       "long_only": {
-        "cum_ret": 2.4224,
-        "ann_ret": 0.2371,
-        "sharpe": 1.2662,
-        "max_dd": -0.1591,
-        "in_market_pct": 53.6,
-        "trades": 9,
-        "avg_hold": 124.8,
-        "std_hold": 156.1
+        "cum_ret": 3.4784,
+        "ann_ret": 0.296,
+        "sharpe": 1.1884,
+        "sharpe_long_ci_95_lo": 0.5083,
+        "sharpe_long_ci_95_hi": 1.9142,
+        "max_dd": -0.2151,
+        "in_market_pct": 53.8,
+        "trades": 10,
+        "avg_hold": 112.8,
+        "std_hold": 152.4
       }
     },
     {
@@ -140,14 +146,16 @@
         "max_dd": -0.1565
       },
       "long_only": {
-        "cum_ret": 1.0085,
-        "ann_ret": 0.1282,
-        "sharpe": 0.9746,
-        "max_dd": -0.1286,
-        "in_market_pct": 52.8,
+        "cum_ret": 1.306,
+        "ann_ret": 0.1555,
+        "sharpe": 0.8615,
+        "sharpe_long_ci_95_lo": 0.2685,
+        "sharpe_long_ci_95_hi": 1.5615,
+        "max_dd": -0.1656,
+        "in_market_pct": 53.0,
         "trades": 15,
-        "avg_hold": 73.3,
-        "std_hold": 74.4
+        "avg_hold": 73.9,
+        "std_hold": 75.3
       }
     },
     {
@@ -177,14 +185,16 @@
         "max_dd": -0.2032
       },
       "long_only": {
-        "cum_ret": 1.1453,
-        "ann_ret": 0.1411,
-        "sharpe": 1.1797,
-        "max_dd": -0.1186,
-        "in_market_pct": 51.8,
+        "cum_ret": 1.5821,
+        "ann_ret": 0.1783,
+        "sharpe": 1.0501,
+        "sharpe_long_ci_95_lo": 0.2472,
+        "sharpe_long_ci_95_hi": 1.7735,
+        "max_dd": -0.2554,
+        "in_market_pct": 52.0,
         "trades": 7,
-        "avg_hold": 154.7,
-        "std_hold": 96.8
+        "avg_hold": 155.6,
+        "std_hold": 98.3
       }
     },
     {
@@ -214,14 +224,16 @@
         "max_dd": -0.1807
       },
       "long_only": {
-        "cum_ret": 2.9463,
-        "ann_ret": 0.268,
-        "sharpe": 1.5472,
-        "max_dd": -0.1946,
-        "in_market_pct": 43.3,
-        "trades": 6,
-        "avg_hold": 151.7,
-        "std_hold": 219.0
+        "cum_ret": 5.5493,
+        "ann_ret": 0.3841,
+        "sharpe": 1.549,
+        "sharpe_long_ci_95_lo": 0.7779,
+        "sharpe_long_ci_95_hi": 2.3591,
+        "max_dd": -0.2556,
+        "in_market_pct": 43.5,
+        "trades": 7,
+        "avg_hold": 130.7,
+        "std_hold": 209.1
       }
     },
     {
@@ -251,14 +263,16 @@
         "max_dd": -0.1891
       },
       "long_only": {
-        "cum_ret": 1.1747,
-        "ann_ret": 0.1438,
-        "sharpe": 1.1701,
-        "max_dd": -0.1247,
-        "in_market_pct": 36.6,
+        "cum_ret": 1.2661,
+        "ann_ret": 0.152,
+        "sharpe": 0.9015,
+        "sharpe_long_ci_95_lo": 0.0614,
+        "sharpe_long_ci_95_hi": 1.7247,
+        "max_dd": -0.1899,
+        "in_market_pct": 36.7,
         "trades": 4,
-        "avg_hold": 190.2,
-        "std_hold": 167.5
+        "avg_hold": 192.5,
+        "std_hold": 171.0
       }
     },
     {
@@ -288,14 +302,16 @@
         "max_dd": -0.2097
       },
       "long_only": {
-        "cum_ret": 4.0872,
-        "ann_ret": 0.3249,
-        "sharpe": 1.4947,
-        "max_dd": -0.1725,
-        "in_market_pct": 53.5,
-        "trades": 5,
-        "avg_hold": 224.8,
-        "std_hold": 168.2
+        "cum_ret": 6.4299,
+        "ann_ret": 0.4146,
+        "sharpe": 1.396,
+        "sharpe_long_ci_95_lo": 0.7486,
+        "sharpe_long_ci_95_hi": 2.079,
+        "max_dd": -0.2215,
+        "in_market_pct": 53.9,
+        "trades": 6,
+        "avg_hold": 188.8,
+        "std_hold": 173.4
       }
     },
     {
@@ -325,14 +341,16 @@
         "max_dd": -0.3154
       },
       "long_only": {
-        "cum_ret": 6.7749,
-        "ann_ret": 0.4258,
-        "sharpe": 1.1442,
-        "max_dd": -0.3832,
-        "in_market_pct": 45.9,
+        "cum_ret": 9.3127,
+        "ann_ret": 0.4972,
+        "sharpe": 1.0127,
+        "sharpe_long_ci_95_lo": 0.5185,
+        "sharpe_long_ci_95_hi": 1.5994,
+        "max_dd": -0.4889,
+        "in_market_pct": 46.3,
         "trades": 10,
-        "avg_hold": 96.4,
-        "std_hold": 103.2
+        "avg_hold": 97.3,
+        "std_hold": 104.8
       }
     },
     {
@@ -362,14 +380,16 @@
         "max_dd": -0.1807
       },
       "long_only": {
-        "cum_ret": 0.8945,
-        "ann_ret": 0.1168,
-        "sharpe": 0.891,
-        "max_dd": -0.1372,
-        "in_market_pct": 50.0,
-        "trades": 6,
-        "avg_hold": 173.7,
-        "std_hold": 134.5
+        "cum_ret": 0.8293,
+        "ann_ret": 0.1101,
+        "sharpe": 0.6293,
+        "sharpe_long_ci_95_lo": -0.0849,
+        "sharpe_long_ci_95_hi": 1.4963,
+        "max_dd": -0.1955,
+        "in_market_pct": 50.2,
+        "trades": 7,
+        "avg_hold": 150.1,
+        "std_hold": 137.2
       }
     }
   ],

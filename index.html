@@ -37,7 +37,7 @@
                 <button class="tab-btn" data-tab="personal" data-i18n="tabPersonal">About me</button>
                 <button class="tab-btn" id="fundsTabBtn" data-tab="funds"><span data-i18n="tabFunds">Separate fund project</span><span class="tab-lock" id="fundsLockIcon" aria-hidden="true">&#128274;</span></button>
             </nav>
-            <div id="riskModelBar" class="risk-model-bar" style="display:flex;gap:8px;margin-top:6px;justify-content:center"></div>
+            <div id="modeBar" class="risk-model-bar" style="display:flex;gap:8px;margin-top:6px;justify-content:center"></div>
         </div>
 
         <main>
@@ -150,6 +150,7 @@
                     </div>
 
                     <div class="history-daily-section">
+                        <div id="riskModelBar" class="risk-model-bar" style="display:flex;gap:8px;margin:6px 0 10px"></div>
                         <h3 data-i18n="dailyForecastTitle">Prognos och resultat på dagsnivå</h3>
                         <p class="info" data-i18n-html="historyInfo">Träffsäkerhet över tid. Första siffran för en given dag och råvara är prognosen, den uppdateras under natten före handelsdagen. Den andra siffran, strax där under, är det faktiska utfallet och uppdateras vid handelsdagens slut.<br>Grönt = prognosen gick i rätt riktning.<br>Rött = prognosen gick i fel riktning.<br>Blått = signalen var inte tillräckligt stark för en position.</p>
 
@@ -283,8 +284,8 @@
         </div>
     </div>
 
-    <script src="i18n.js?v=30"></script>
-    <script src="app.js?v=24"></script>
+    <script src="i18n.js?v=31"></script>
+    <script src="app.js?v=25"></script>
 
 <!-- Forecast Date Explanation Modal -->
 <div id="siteUpdateModal" class="modal-overlay hidden">

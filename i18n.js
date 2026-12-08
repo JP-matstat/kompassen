@@ -374,7 +374,7 @@ const TRANSLATIONS = {
         signalStrengthInfo: 'Vi prognostiserar 10 råvaror och färgintensiteten visar signalstyrkan för om vi ska gå lång, kort eller hålla oss från råvaran. Grön = lång, Röd = kort. Grå = inte tillräckligt stark signal för en position.',
         marketClosedNote: 'Obs: marknaden för {commodities} är stängda [{dates}]. Signalen som visas är vidarebefordrad från föregående handelsdag, avsluta inte din position på grund av detta.',
         allocationTitle: 'Portföljfördelning',
-        allocModeLongShort: 'Lång & Kort',
+        allocModeLongShort: 'Lång & kort',
         allocModeLongOnly: 'Endast lång',
         monitorBtn: 'Automatisk portföljövervakning',
         onlyLong: '',
