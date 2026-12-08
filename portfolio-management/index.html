@@ -346,9 +346,8 @@
                     <span class="pm-label" data-i18n="pmModelLabel">Modell</span>
                     <p class="pm-pos-hint" data-i18n="pmModelHint"></p>
                     <div class="pm-lang-choice" id="pmModelChoice">
-                        <label><input type="radio" name="riskModel" value="high" checked><span data-i18n="pmModelHigh">High risk</span></label>
-                        <label><input type="radio" name="riskModel" value="low"><span data-i18n="pmModelLow">Low risk</span></label>
-                        <label><input type="radio" name="riskModel" value="exp"><span data-i18n="pmModelExp">Experimental</span></label>
+                        <label><input type="radio" name="riskModel" value="high" checked><span data-i18n="pmModelHigh">Lågrisk</span></label>
+                        <label><input type="radio" name="riskModel" value="exp"><span data-i18n="pmModelExp">Högrisk</span></label>
                     </div>
                 </div>
 
@@ -495,7 +494,6 @@
 
         // Model and allocation state
         let todaySignals = null;
-        let todaySignalsLowRisk = null;
         let todaySignalsExperimental = null;
         let todaySignalsDate = '';
 
@@ -510,7 +508,6 @@
         function getActiveSignalsRaw() {
             const model = getSelectedModel();
             if (model === 'exp') return todaySignalsExperimental;
-            if (model === 'low') return todaySignalsLowRisk;
             return todaySignals;
         }
         function getEffectiveSignals() {
@@ -657,10 +654,8 @@
                 if (!response.ok) return;
                 const data = await response.json();
                 todaySignals = data.signals || null;
-                todaySignalsLowRisk = data.signals_low_risk || null;
                 todaySignalsExperimental = data.signals_experimental || null;
-                // Fallbacks for older signals.json that lacks low/exp
-                if (!todaySignalsLowRisk) todaySignalsLowRisk = todaySignals;
+                // Fallback for older signals.json that lacks the experimental signals
                 if (!todaySignalsExperimental) todaySignalsExperimental = null;
                 todaySignalsDate = data.date || '';
                 renderInvestmentSplit();

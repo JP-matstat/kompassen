@@ -87,10 +87,10 @@ const FUNDS_UNLOCK_KEY = 'funds_unlocked';
 let signalHistory = []; // Historical signals from localStorage: [{date, signals}]
 
 // Risk model toggle
-let currentRiskModel = 'high'; // 'high' | 'low' | 'exp'
-let signalsLowRisk = { ...DEFAULT_SIGNALS };
+// 'high' = original risk model (semi vol), displayed as Lågriskmodell
+// 'exp'  = experimental model, displayed as Högriskmodell
+let currentRiskModel = 'high'; // 'high' | 'exp'
 let signalsExperimental = { ...DEFAULT_SIGNALS };
-let historicalDataLowRisk = [];
 let historicalDataExperimental = [];
 
 // Historical performance data
@@ -187,21 +187,13 @@ async function loadDailySignals() {
         signalsMarketClosed = Array.isArray(data.market_closed) ? data.market_closed : [];
         signalsAsOf = data.as_of || {};
         
-        // Update signals (high risk)
+        // Update signals (Lågriskmodell)
         COMMODITIES.forEach(commodity => {
             if (data.signals.hasOwnProperty(commodity)) {
                 signals[commodity] = data.signals[commodity];
             }
         });
-        // Update low-risk signals
-        if (data.signals_low_risk) {
-            COMMODITIES.forEach(commodity => {
-                if (data.signals_low_risk.hasOwnProperty(commodity)) {
-                    signalsLowRisk[commodity] = data.signals_low_risk[commodity];
-                }
-            });
-        }
-        // Update experimental-model signals
+        // Update experimental-model signals (displayed as Högriskmodell)
         if (data.signals_experimental) {
             COMMODITIES.forEach(commodity => {
                 if (data.signals_experimental.hasOwnProperty(commodity)) {
@@ -568,12 +560,12 @@ function calculatePortfolio(signalsToUse = signals) {
 // Render signal strength dots
 function getActiveSignals() {
     if (currentRiskModel === 'exp') return signalsExperimental;
-    return currentRiskModel === 'high' ? signals : signalsLowRisk;
+    return signals;
 }
 
 function getActiveHistoricalData() {
     if (currentRiskModel === 'exp') return historicalDataExperimental;
-    return currentRiskModel === 'high' ? historicalData : historicalDataLowRisk;
+    return historicalData;
 }
 
 function renderSignalDots() {
@@ -913,25 +905,18 @@ async function loadHistoricalData() {
         const resp = await fetch('daily_predictions.json');
         if (!resp.ok) {
             historicalData = [];
-            historicalDataLowRisk = [];
             historicalDataExperimental = [];
             return;
         }
         const data = await resp.json();
         if (!data.entries || data.entries.length === 0) {
             historicalData = [];
-            historicalDataLowRisk = [];
             historicalDataExperimental = [];
             return;
         }
         historicalData = data.entries.map(e => ({
             date: e.date,
             predictions: e.predictions_high_risk,
-            actuals: e.actuals,
-        }));
-        historicalDataLowRisk = data.entries.map(e => ({
-            date: e.date,
-            predictions: e.predictions_low_risk,
             actuals: e.actuals,
         }));
 
@@ -964,7 +949,6 @@ async function loadHistoricalData() {
             { date: '2026-04-04', predictions: { 'Gold': 0.6, 'Silver': 0.5, 'Copper': -0.3, 'Sugar': 0.2, 'Oil Brent': -0.4, 'Natural Gas': 0.3, 'Cotton': 0, 'Coffee': -0.2, 'Cocoa': 0.4, 'Aluminium': 0.1 }, actuals: null },
         ];
         historicalData = fallback;
-        historicalDataLowRisk = fallback;
         historicalDataExperimental = [];
     }
 }
@@ -1402,8 +1386,8 @@ async function loadExperimentalData() {
 document.getElementById('toggleExperimentalBtn')?.addEventListener('click', function() {
     showExperimentalModel = !showExperimentalModel;
     this.textContent = showExperimentalModel
-        ? (window.I18n ? I18n.t('experimentalModelLabel') + ' ✓' : 'Exp. model ✓')
-        : (window.I18n ? I18n.t('includeExperimental') : 'Include Experimental Model');
+        ? (window.I18n ? I18n.t('experimentalModelLabel') + ' ✓' : 'High risk model ✓')
+        : (window.I18n ? I18n.t('includeExperimental') : 'Include High risk model');
     drawPerformanceChart();
 });
 
@@ -1465,7 +1449,7 @@ function createStatCard(label, displayValue, valueClass, numericTarget, tooltip)
     return card;
 }
 
-// Draw portfolio performance line chart (two curves: high risk, low risk)
+// Draw portfolio performance line chart (Lågriskmodell + optional Högriskmodell)
 function drawPerformanceChart() {
     const canvas = document.getElementById('performanceChart');
     if (!canvas) return;
@@ -1473,8 +1457,8 @@ function drawPerformanceChart() {
     const isDark = document.body.classList.contains('dark');
     const textColor = isDark ? '#94a3b8' : '#64748b';
     const gridColor = isDark ? 'rgba(255,255,255,0.06)' : 'rgba(0,0,0,0.06)';
-    const HIGH_COLOR = '#dc2626';
-    const LOW_COLOR = '#4682B4';
+    const LOW_RISK_COLOR = '#4682B4';
+    const HIGH_RISK_COLOR = '#22c55e';
     const zeroLineColor = isDark ? 'rgba(255,255,255,0.12)' : 'rgba(0,0,0,0.08)';
 
     const parentStyle = getComputedStyle(canvas.parentElement);
@@ -1500,8 +1484,7 @@ function drawPerformanceChart() {
     }
 
     const dates = equityCurveData.dates;
-    const highRisk = equityCurveData.high_risk;
-    const lowRisk = equityCurveData.low_risk;
+    const lowRisk = equityCurveData.high_risk;
 
     const isNarrow = w < 500;
     const pad = isNarrow
@@ -1514,11 +1497,11 @@ function drawPerformanceChart() {
     const expNonNull = expValues.filter(v => v != null);
     const expShown = (showExperimentalModel || currentRiskModel === 'exp') && expNonNull.length > 0;
     let minVal = expShown
-        ? Math.min(...highRisk, ...lowRisk, ...expNonNull)
-        : Math.min(...highRisk, ...lowRisk);
+        ? Math.min(...lowRisk, ...expNonNull)
+        : Math.min(...lowRisk);
     let maxVal = expShown
-        ? Math.max(...highRisk, ...lowRisk, ...expNonNull)
-        : Math.max(...highRisk, ...lowRisk);
+        ? Math.max(...lowRisk, ...expNonNull)
+        : Math.max(...lowRisk);
     const range = maxVal - minVal || 1;
     const yPadding = range * 0.1;
     const yMin = minVal - yPadding;
@@ -1566,7 +1549,7 @@ function drawPerformanceChart() {
     ctx.fillText(t('startEqual100'), startLabelX, startLabelY);
     ctx.restore();
 
-    // Vertical dashed line for "Went live" date (high/low risk models)
+    // Vertical dashed line for "Went live" date (Lågriskmodell)
     const liveIdx = dates.indexOf(LIVE_DATE);
     let liveX = null;
     if (liveIdx !== -1) {
@@ -1617,7 +1600,7 @@ function drawPerformanceChart() {
         return bestDiff < 86400000 * 14 ? best : -1;
     }
     const YEAR_BOUNDARY_DATES = ['2022-02-22', '2023-02-22', '2024-02-22', '2025-02-22', '2026-02-22'];
-    const activeCurveRet = currentRiskModel === 'high' ? highRisk : (currentRiskModel === 'low' ? lowRisk : expValues);
+    const activeCurveRet = currentRiskModel === 'exp' ? expValues : lowRisk;
     const dataStartIdx = 0;
     const yearRetLabels = [];
     YEAR_BOUNDARY_DATES.forEach((bd, bi) => {
@@ -1702,29 +1685,24 @@ function drawPerformanceChart() {
         ctx.fill();
     }
 
-    const EXP_COLOR = '#22c55e';
     const isSv = window.I18n && I18n.getLang() === 'sv';
-    const highAlpha = currentRiskModel === 'high' ? 1 : 0.5;
-    const lowAlpha = currentRiskModel === 'low' ? 1 : 0.5;
+    const lowAlpha = currentRiskModel === 'high' ? 1 : 0.5;
     const expAlpha = currentRiskModel === 'exp' ? 0.85 : 0.5;
-    ctx.globalAlpha = highAlpha;
-    drawCurve(highRisk, HIGH_COLOR);
     ctx.globalAlpha = lowAlpha;
-    drawCurve(lowRisk, LOW_COLOR);
+    drawCurve(lowRisk, LOW_RISK_COLOR);
     ctx.globalAlpha = 1;
 
-    // Experimental model curve (filter out nulls) — when toggled on or selected
+    // Högriskmodell (experimental) curve (filter out nulls) — when toggled on or selected
     if (expShown) {
         ctx.globalAlpha = expAlpha;
-        drawCurve(expValues, EXP_COLOR, true);
+        drawCurve(expValues, HIGH_RISK_COLOR, true);
         ctx.globalAlpha = 1;
     }
 
     const legendEntries = [];
-    legendEntries.push({ label: isSv ? 'Högriskmodell' : 'High risk', color: HIGH_COLOR, alpha: highAlpha });
-    legendEntries.push({ label: isSv ? 'Lågriskmodell' : 'Low risk', color: LOW_COLOR, alpha: lowAlpha });
+    legendEntries.push({ label: isSv ? 'Lågriskmodell' : 'Low risk model', color: LOW_RISK_COLOR, alpha: lowAlpha });
     if (expShown) {
-        legendEntries.push({ label: isSv ? 'Exp. modell' : 'Exp. model', color: EXP_COLOR, alpha: expAlpha });
+        legendEntries.push({ label: isSv ? 'Högriskmodell' : 'High risk model', color: HIGH_RISK_COLOR, alpha: expAlpha });
     }
 
     const legendX = pad.left + 8;
@@ -1755,7 +1733,7 @@ function drawPerformanceChart() {
     ctx.fillText(yLabel, pad.left + chartW / 2, h - 1);
 
     // Store chart state for hover
-    canvas._chartState = { dates, highRisk, lowRisk, expValues, xScale, yScale, pad, h, w,
+    canvas._chartState = { dates, lowRisk, expValues, xScale, yScale, pad, h, w,
         liveX, expLiveX, yearRetLabels };
     setupPerformanceChartHover(canvas);
 }
@@ -1844,22 +1822,19 @@ function drawPerformanceChart() {
 
         const xVal = state.xScale(closest);
         const isSv = window.I18n && I18n.getLang() === 'sv';
-        const hrLabel = isSv ? 'Högrisk' : 'High';
-        const lrLabel = isSv ? 'Lågrisk' : 'Low';
-        const hVal = state.highRisk[closest];
+        const lowLabel = isSv ? 'Lågriskmodell' : 'Low risk model';
+        const highLabel = isSv ? 'Högriskmodell' : 'High risk model';
         const lVal = state.lowRisk[closest];
-        const expLabel = isSv ? 'Exp. modell' : 'Exp. model';
         const eVal = state.expValues && state.expValues[closest];
         const expShown = showExperimentalModel || currentRiskModel === 'exp';
         let expHtml = '';
         if (expShown && eVal != null) {
-            expHtml = '<div style="color:#22c55e">' + expLabel + ': ' + eVal.toFixed(2) + '</div>';
+            expHtml = '<div style="color:#22c55e">' + highLabel + ': ' + eVal.toFixed(2) + '</div>';
         }
-        const maxDisplay = Math.max(...[hVal, lVal, expShown && eVal != null ? eVal : -Infinity].filter(v => v != null && isFinite(v)));
+        const maxDisplay = Math.max(...[lVal, expShown && eVal != null ? eVal : -Infinity].filter(v => v != null && isFinite(v)));
         tooltip.innerHTML =
             '<div>' + state.dates[closest] + '</div>'
-            + '<div style="color:#dc2626">' + hrLabel + ': ' + hVal.toFixed(2) + '</div>'
-            + '<div style="color:#4682B4">' + lrLabel + ': ' + lVal.toFixed(2) + '</div>'
+            + '<div style="color:#4682B4">' + lowLabel + ': ' + lVal.toFixed(2) + '</div>'
             + expHtml;
         tooltip.style.display = 'block';
         tooltip.style.left = Math.min(xVal + 12, state.w - 130) + 'px';
@@ -2582,9 +2557,8 @@ async function loadModelPerformance() {
         function riskClass(v) { return v >= 0 ? 'positive' : 'negative'; }
 
         const isSv = window.I18n && I18n.getLang() === 'sv';
-        const highRiskLabel = isSv ? 'Högriskmodell' : 'High risk model';
         const lowRiskLabel = isSv ? 'Lågriskmodell' : 'Low risk model';
-        const expLabel = t('experimentalModelLabel');
+        const highRiskLabel = isSv ? 'Högriskmodell' : 'High risk model';
         const sharpeHint = isSv
             ? 'Sharpe-kvot: riskjusterad avkastning. Högre är bättre, >1 är bra, >2 är utmärkt'
             : 'Sharpe ratio: risk-adjusted return. Higher is better, >1 is good, >2 is excellent';
@@ -2592,52 +2566,47 @@ async function loadModelPerformance() {
         let html = '';
 
         const m1 = metricsData.metrics;
-        const m2 = metricsData.metrics_symmetric;
         const me = expMetrics;
-        if (m1 && m2) {
+        if (m1) {
             const e = (fn, key) => me ? fn(me[key]) : '—';
             const ec = (key) => me ? riskClass(me[key]) : '';
             const rows = [
-                [t('metricCumRet'), fmtPct(m1.cumulative_return), fmtPct(m2.cumulative_return), e(fmtPct, 'cumulative_return'), riskClass(m1.cumulative_return), riskClass(m2.cumulative_return), ec('cumulative_return'), t('metricCumRetHint')],
-                [t('metricAnnRet'), fmtPct(m1.annualized_return), fmtPct(m2.annualized_return), e(fmtPct, 'annualized_return'), riskClass(m1.annualized_return), riskClass(m2.annualized_return), ec('annualized_return'), t('metricAnnRetHint')],
-                [t('metricTestPeriod'), (metricsData.window_days / 252).toFixed(2) + ' ' + t('years'), (metricsData.window_days / 252).toFixed(2) + ' ' + t('years'), me ? (me.window_days / 252).toFixed(2) + ' ' + t('years') : '—', '', '', ''],
-                [t('metricSharpe'), fmtNum(m1.sharpe_ratio), fmtNum(m2.sharpe_ratio), e(fmtNum, 'sharpe_ratio'), riskClass(m1.sharpe_ratio), riskClass(m2.sharpe_ratio), ec('sharpe_ratio'), t('metricSharpeHint')],
+                [t('metricCumRet'), fmtPct(m1.cumulative_return), e(fmtPct, 'cumulative_return'), riskClass(m1.cumulative_return), ec('cumulative_return'), t('metricCumRetHint')],
+                [t('metricAnnRet'), fmtPct(m1.annualized_return), e(fmtPct, 'annualized_return'), riskClass(m1.annualized_return), ec('annualized_return'), t('metricAnnRetHint')],
+                [t('metricTestPeriod'), (metricsData.window_days / 252).toFixed(2) + ' ' + t('years'), me ? (me.window_days / 252).toFixed(2) + ' ' + t('years') : '—', '', ''],
+                [t('metricSharpe'), fmtNum(m1.sharpe_ratio), e(fmtNum, 'sharpe_ratio'), riskClass(m1.sharpe_ratio), ec('sharpe_ratio'), t('metricSharpeHint')],
                 [t('metricMaxDD'),
-                    fmtPct(m1.max_drawdown), fmtPct(m2.max_drawdown), e(fmtPct, 'max_drawdown'), riskClass(m1.max_drawdown), riskClass(m2.max_drawdown), ec('max_drawdown')],
-                [t('metricWinRate'), fmtPct(m1.win_rate), fmtPct(m2.win_rate), e(fmtPct, 'win_rate'), '', '', ''],
+                    fmtPct(m1.max_drawdown), e(fmtPct, 'max_drawdown'), riskClass(m1.max_drawdown), ec('max_drawdown')],
+                [t('metricWinRate'), fmtPct(m1.win_rate), e(fmtPct, 'win_rate'), '', ''],
                 [t('metricProfitFactor'),
-                    fmtNum(m1.profit_factor), fmtNum(m2.profit_factor), e(fmtNum, 'profit_factor'), riskClass(m1.profit_factor - 1), riskClass(m2.profit_factor - 1), me ? riskClass(me.profit_factor - 1) : ''],
+                    fmtNum(m1.profit_factor), e(fmtNum, 'profit_factor'), riskClass(m1.profit_factor - 1), me ? riskClass(me.profit_factor - 1) : ''],
                 [t('metricAvgTrades'),
                     metricsData.avg_trades_per_year != null ? metricsData.avg_trades_per_year.toFixed(1) : '—',
-                    metricsData.avg_trades_per_year_sym != null ? metricsData.avg_trades_per_year_sym.toFixed(1) : '—',
-                    me && me.avg_trades_per_year != null ? me.avg_trades_per_year.toFixed(1) : '—', '', '', '', t('metricAvgTradesHint')],
+                    me && me.avg_trades_per_year != null ? me.avg_trades_per_year.toFixed(1) : '—', '', '', t('metricAvgTradesHint')],
                 [t('metricAvgHold'),
                     metricsData.avg_hold_days != null ? metricsData.avg_hold_days.toFixed(1) : '—',
-                    metricsData.avg_hold_days_sym != null ? metricsData.avg_hold_days_sym.toFixed(1) : '—',
-                    me && me.avg_hold_days != null ? me.avg_hold_days.toFixed(1) : '—', '', '', '', t('metricAvgHoldHint')],
+                    me && me.avg_hold_days != null ? me.avg_hold_days.toFixed(1) : '—', '', '', t('metricAvgHoldHint')],
                 [t('metricStdHold'),
                     metricsData.std_hold_days != null ? metricsData.std_hold_days.toFixed(1) : '—',
-                    metricsData.std_hold_days_sym != null ? metricsData.std_hold_days_sym.toFixed(1) : '—',
-                    me && me.std_hold_days != null ? me.std_hold_days.toFixed(1) : '—', '', '', ''],
+                    me && me.std_hold_days != null ? me.std_hold_days.toFixed(1) : '—', '', ''],
             ];
             html += `<div class="model-perf-block">`;
             html += `<table class="model-perf-table" style="width:100%">`;
-            html += `<thead><tr><th style="text-align:left;width:40%">${t('metricColumn')}</th><th style="text-align:right;width:20%">${highRiskLabel}</th><th style="text-align:right;width:20%">${lowRiskLabel}</th><th style="text-align:right;width:20%">${expLabel}</th></tr></thead><tbody>`;
+            html += `<thead><tr><th style="text-align:left;width:40%">${t('metricColumn')}</th><th style="text-align:right;width:30%">${lowRiskLabel}</th><th style="text-align:right;width:30%">${highRiskLabel}</th></tr></thead><tbody>`;
             rows.forEach(r => {
-                const hint = r[7] || r[6] || '';
-                html += `<tr><td${hint ? ` title="${hint.replace(/"/g,'&quot;')}"` : ''}>${r[0]}</td><td class="${r[4]}" style="text-align:right">${r[1]}</td><td class="${r[5]}" style="text-align:right">${r[2]}</td><td class="${r[6] || ''}" style="text-align:right">${r[3]}</td></tr>`;
+                const hint = r[5] || r[4] || '';
+                html += `<tr><td${hint ? ` title="${hint.replace(/"/g,'&quot;')}"` : ''}>${r[0]}</td><td class="${r[3]}" style="text-align:right">${r[1]}</td><td class="${r[4]}" style="text-align:right">${r[2]}</td></tr>`;
             });
             html += `</tbody></table></div>`;
         }
 
-        // ── Per-commodity table with tabs ──
+        // ── Per-commodity table ──
         if (commData && commData.commodities && commData.commodities.length > 0) {
             const riskTabPanelHigh = 'riskPanelHigh';
-            const riskTabPanelLow = 'riskPanelLow';
 
             html += `<h4 style="margin:0.75rem 0 0.4rem;color:var(--text-primary);font-size:0.95rem">${t('perCommoditySummary')}</h4>`;
 
-            // High risk table
+            // Lågriskmodell table
             html += `<div id="${riskTabPanelHigh}" class="risk-panel">`;
             html += `<div class="comm-perf-table-wrap"><table class="comm-perf-table">
                 <thead><tr><th>${t('thCommodity')}</th><th>${t('thCumRet')}</th><th>${t('thAnnRet')}</th><th title="${sharpeHint}">${t('thSharpe')}</th><th title="${t('thMaxDDTitle')}">${t('thMaxDD')}</th><th title="${t('thTradesTitle')}">${t('thTrades')}</th><th title="${t('thAvgHoldTitle')}">${t('thAvgHold')}</th><th title="${t('thStdHoldTitle')}">${t('thStdHold')}</th></tr></thead><tbody>`;
@@ -2652,25 +2621,6 @@ async function loadModelPerformance() {
                     <td>${c.trades != null ? c.trades : '—'}</td>
                     <td>${c.avg_hold != null ? c.avg_hold : '—'}</td>
                     <td>${c.std_hold != null ? c.std_hold : '—'}</td>
-                </tr>`;
-            });
-            html += `</tbody></table></div></div>`;
-
-            // Low risk table
-            html += `<div id="${riskTabPanelLow}" class="risk-panel" style="display:none">`;
-            html += `<div class="comm-perf-table-wrap"><table class="comm-perf-table">
-                <thead><tr><th>${t('thCommodity')}</th><th>${t('thCumRet')}</th><th>${t('thAnnRet')}</th><th title="${sharpeHint}">${t('thSharpe')}</th><th title="${t('thMaxDDTitle')}">${t('thMaxDD')}</th><th title="${t('thTradesTitle')}">${t('thTrades')}</th><th title="${t('thAvgHoldTitle')}">${t('thAvgHold')}</th><th title="${t('thStdHoldTitle')}">${t('thStdHold')}</th></tr></thead><tbody>`;
-            commData.commodities.forEach(c => {
-                const sym = c.symmetric_vol || {};
-                html += `<tr>
-                    <td class="comm-name">${tCommodity(c.label)}</td>
-                    <td class="${riskClass(sym.cum_ret)}">${fmtPct(sym.cum_ret)}</td>
-                    <td class="${riskClass(sym.ann_ret)}">${fmtPct(sym.ann_ret)}</td>
-                    <td class="${riskClass(sym.sharpe)}">${fmtNum(sym.sharpe)}</td>
-                    <td class="${riskClass(sym.max_dd)}">${fmtPct(sym.max_dd)}</td>
-                    <td>${c.trades_sym != null ? c.trades_sym : (c.trades != null ? c.trades : '—')}</td>
-                    <td>${c.avg_hold_sym != null ? c.avg_hold_sym : (c.avg_hold != null ? c.avg_hold : '—')}</td>
-                    <td>${c.std_hold_sym != null ? c.std_hold_sym : (c.std_hold != null ? c.std_hold : '—')}</td>
                 </tr>`;
             });
             html += `</tbody></table></div></div>`;
@@ -2698,8 +2648,8 @@ function switchRiskModel(model) {
     document.querySelectorAll('.risk-panel').forEach(p => {
         p.style.display = 'none';
     });
-    if (model === 'high' || model === 'low') {
-        const panel = document.getElementById(model === 'high' ? 'riskPanelHigh' : 'riskPanelLow');
+    if (model === 'high') {
+        const panel = document.getElementById('riskPanelHigh');
         if (panel) panel.style.display = '';
     }
     renderSignalDots();
@@ -2724,12 +2674,10 @@ function setupRiskModelBar() {
     }
 
     const isSv = window.I18n && I18n.getLang() === 'sv';
-    const highLabel = isSv ? 'Högriskmodell' : 'High risk model';
     const lowLabel = isSv ? 'Lågriskmodell' : 'Low risk model';
-    const expLabel = t('riskModelExperimental');
+    const highLabel = isSv ? 'Högriskmodell' : 'High risk model';
     bar.innerHTML = `
-        <button class="risk-tab ${currentRiskModel === 'high' ? 'risk-tab-active' : ''}" data-model="high" onclick="switchRiskModel('high')">${highLabel}</button>
-        <button class="risk-tab ${currentRiskModel === 'low' ? 'risk-tab-active' : ''}" data-model="low" onclick="switchRiskModel('low')">${lowLabel}</button>
-        <button class="risk-tab ${currentRiskModel === 'exp' ? 'risk-tab-active' : ''}" data-model="exp" onclick="switchRiskModel('exp')">${expLabel}</button>
+        <button class="risk-tab ${currentRiskModel === 'high' ? 'risk-tab-active' : ''}" data-model="high" onclick="switchRiskModel('high')">${lowLabel}</button>
+        <button class="risk-tab ${currentRiskModel === 'exp' ? 'risk-tab-active' : ''}" data-model="exp" onclick="switchRiskModel('exp')">${highLabel}</button>
     `;
 }
