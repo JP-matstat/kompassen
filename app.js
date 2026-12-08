@@ -1212,14 +1212,10 @@ function renderPerformanceStats() {
     const container = document.getElementById('performanceStats');
     container.innerHTML = '';
 
-    if (currentRiskModel === 'exp') {
-        renderExperimentalPerformanceStats(container);
-        drawPerformanceChart();
-        loadExperimentalData();
-        return;
-    }
-
-    const activeData = getActiveHistoricalData();
+    // This summary always describes the Lågriskmodell (semi-vol). The
+    // Högriskmodell has its own block below, so switching risk model must not
+    // change these numbers.
+    const activeData = historicalData;
     // Live statistics (date >= LIVE_DATE)
     let liveTotalPredictions = 0;
     let liveCorrectPredictions = 0;
@@ -1298,38 +1294,6 @@ function renderPerformanceStats() {
 
     drawPerformanceChart();
     loadExperimentalData();
-}
-
-// Summary cards for the experimental model (from experimental_live.json)
-async function renderExperimentalPerformanceStats(container) {
-    try {
-        const resp = await fetch('experimental_live.json?v=' + Date.now());
-        if (!resp.ok) {
-            container.innerHTML = `<p class="no-stock">${t('modelNotAvailable')}</p>`;
-            return;
-        }
-        const live = await resp.json();
-
-        const accVal = live.live_total_predictions > 0 ? live.live_accuracy.toFixed(1) + '%' : '-';
-        const accClass = live.live_accuracy >= 50 ? 'success' : 'danger';
-        const accCard = createStatCard(t('experimentalAccuracy'), accVal, accClass, live.live_total_predictions > 0 ? live.live_accuracy : null);
-        accCard.querySelector('.stat-label').title = t('liveAccuracyHint');
-        container.appendChild(accCard);
-
-        const pvCard = createStatCard(t('experimentalPortfolioValue', { date: EXPERIMENTAL_LIVE_DATE }), live.live_portfolio_value.toFixed(2), live.live_portfolio_value >= 100 ? 'success' : 'danger', null, t('experimentalPortfolioValueHint', { date: EXPERIMENTAL_LIVE_DATE }));
-        container.appendChild(pvCard);
-
-        const annPct = live.live_annualized_return_pct;
-        const annStr = annPct != null ? `${annPct >= 0 ? '+' : ''}${annPct.toFixed(1)}%` : '—';
-        const annClass = annPct >= 0 ? 'success' : 'danger';
-        container.appendChild(createStatCard(t('experimentalAnnualizedReturn'), annStr, annClass, null));
-
-        container.appendChild(createStatCard(t('experimentalDaysSinceLive'), String(live.live_days), '', live.live_days));
-        container.appendChild(createStatCard(t('experimentalTotalPredictions'), String(live.live_total_predictions), '', live.live_total_predictions));
-    } catch (e) {
-        console.warn('Failed to load experimental_live.json:', e);
-        container.innerHTML = `<p class="no-stock">${t('modelNotAvailable')}</p>`;
-    }
 }
 
 // Load experimental model data and render its stats
@@ -2673,9 +2637,8 @@ function setupRiskModelBar() {
         return;
     }
 
-    const isSv = window.I18n && I18n.getLang() === 'sv';
-    const lowLabel = isSv ? 'Lågriskmodell' : 'Low risk model';
-    const highLabel = isSv ? 'Högriskmodell' : 'High risk model';
+    const lowLabel = t('riskModelLow');
+    const highLabel = t('riskModelHigh');
     bar.innerHTML = `
         <button class="risk-tab ${currentRiskModel === 'high' ? 'risk-tab-active' : ''}" data-model="high" onclick="switchRiskModel('high')">${lowLabel}</button>
         <button class="risk-tab ${currentRiskModel === 'exp' ? 'risk-tab-active' : ''}" data-model="exp" onclick="switchRiskModel('exp')">${highLabel}</button>
