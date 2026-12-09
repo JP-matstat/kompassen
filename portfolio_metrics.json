@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-08",
-  "timestamp": "2026-12-08T16:41:30Z",
-  "window_days": 1457,
-  "avg_trades_per_year": 114.3,
+  "date": "2026-12-09",
+  "timestamp": "2026-12-09T16:41:38Z",
+  "window_days": 1458,
+  "avg_trades_per_year": 114.2,
   "avg_trades_per_year_sym": 25.1,
   "avg_hold_days": 89.2,
   "std_hold_days": 123.1,
   "avg_hold_days_sym": 102.7,
   "std_hold_days_sym": 132.3,
   "metrics": {
-    "cumulative_return": 17.8179,
-    "annualized_return": 0.6613,
-    "sharpe_ratio": 3.8763,
-    "sharpe_ci_95_lo": 3.2356,
-    "sharpe_ci_95_hi": 4.6493,
+    "cumulative_return": 17.6547,
+    "annualized_return": 0.6582,
+    "sharpe_ratio": 3.8648,
+    "sharpe_ci_95_lo": 3.2478,
+    "sharpe_ci_95_hi": 4.6726,
     "max_drawdown": -0.0768,
-    "win_rate": 0.617,
-    "profit_factor": 1.8724
+    "win_rate": 0.6166,
+    "profit_factor": 1.869
   },
   "metrics_symmetric": {
-    "cumulative_return": 12.7376,
-    "annualized_return": 0.5733,
-    "sharpe_ratio": 3.8851,
-    "sharpe_sym_ci_95_lo": 3.2265,
-    "sharpe_sym_ci_95_hi": 4.6795,
+    "cumulative_return": 12.6351,
+    "annualized_return": 0.5708,
+    "sharpe_ratio": 3.8738,
+    "sharpe_sym_ci_95_lo": 3.2418,
+    "sharpe_sym_ci_95_hi": 4.6827,
     "max_drawdown": -0.0732,
-    "win_rate": 0.617,
-    "profit_factor": 1.8722
+    "win_rate": 0.6166,
+    "profit_factor": 1.8689
   },
   "metrics_long_only": {
-    "cumulative_return": 19.02,
-    "annualized_return": 0.6792,
-    "sharpe_ratio": 2.9478,
-    "sharpe_long_ci_95_lo": 2.234,
-    "sharpe_long_ci_95_hi": 3.7272,
+    "cumulative_return": 19.1224,
+    "annualized_return": 0.6801,
+    "sharpe_ratio": 2.9502,
+    "sharpe_long_ci_95_lo": 2.2239,
+    "sharpe_long_ci_95_hi": 3.7328,
     "max_drawdown": -0.1404,
-    "win_rate": 0.6086,
-    "profit_factor": 1.6485
+    "win_rate": 0.6089,
+    "profit_factor": 1.649
   },
-  "avg_trades_per_year_long": 14.4,
-  "avg_hold_days_long": 123.12048192771084,
-  "std_hold_days_long": 160.4352812195893
+  "avg_trades_per_year_long": 14.3,
+  "avg_hold_days_long": 123.24096385542168,
+  "std_hold_days_long": 160.42275402420174
 }
