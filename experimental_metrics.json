@@ -1,12 +1,12 @@
 {
-  "cumulative_return": 50.043172554298806,
-  "annualized_return": 0.973327197878066,
-  "sharpe_ratio": 3.654361117175073,
-  "max_drawdown": -0.16941018802012942,
-  "win_rate": 0.6238846945778997,
-  "profit_factor": 1.8691102322087643,
-  "window_days": 1458,
+  "cumulative_return": 51.82289831544655,
+  "annualized_return": 0.9841186979516521,
+  "sharpe_ratio": 3.672357954233342,
+  "max_drawdown": -0.16968405018574165,
+  "win_rate": 0.6241426611796982,
+  "profit_factor": 1.876174121616425,
+  "window_days": 1459,
   "avg_trades_per_year": 24.2,
-  "avg_hold_days": 68.5,
-  "std_hold_days": 84.6
+  "avg_hold_days": 68.6,
+  "std_hold_days": 84.5
 }
