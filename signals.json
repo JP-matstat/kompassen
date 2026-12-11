@@ -1,41 +1,41 @@
 {
-  "date": "2026-12-10",
-  "timestamp": "2026-12-10T16:41:39Z",
+  "date": "2026-12-11",
+  "timestamp": "2026-12-11T16:41:23Z",
   "signals": {
     "Oil Brent": 0.0,
     "Gold": 0.0,
-    "Silver": -0.7256,
-    "Copper": -0.7817,
+    "Silver": -0.7561,
+    "Copper": -0.8239,
     "Aluminium": -0.6836,
     "Cocoa": 0.0,
     "Cotton": 0.7823,
     "Coffee": -0.7172,
-    "Natural Gas": 0.8255,
-    "Sugar": 0.0
+    "Natural Gas": 0.8205,
+    "Sugar": 0.3718
   },
   "signals_low_risk": {
     "Oil Brent": 0.0,
     "Gold": 0.0,
-    "Silver": -0.4175,
-    "Copper": -0.7155,
-    "Aluminium": -0.5649,
+    "Silver": -0.4333,
+    "Copper": -0.7524,
+    "Aluminium": -0.5651,
     "Cocoa": 0.0,
-    "Cotton": 0.7322,
-    "Coffee": -0.6874,
-    "Natural Gas": 0.82,
-    "Sugar": 0.0
+    "Cotton": 0.7436,
+    "Coffee": -0.6898,
+    "Natural Gas": 0.8153,
+    "Sugar": 0.2949
   },
   "as_of": {
-    "Oil Brent": "2026-12-10",
-    "Gold": "2026-12-10",
-    "Silver": "2026-12-10",
-    "Copper": "2026-12-10",
-    "Aluminium": "2026-12-10",
-    "Cocoa": "2026-12-10",
-    "Cotton": "2026-12-10",
-    "Coffee": "2026-12-10",
-    "Natural Gas": "2026-12-10",
-    "Sugar": "2026-12-10"
+    "Oil Brent": "2026-12-11",
+    "Gold": "2026-12-11",
+    "Silver": "2026-12-11",
+    "Copper": "2026-12-11",
+    "Aluminium": "2026-12-11",
+    "Cocoa": "2026-12-11",
+    "Cotton": "2026-12-11",
+    "Coffee": "2026-12-11",
+    "Natural Gas": "2026-12-11",
+    "Sugar": "2026-12-11"
   },
   "market_open": {
     "Oil Brent": true,
@@ -53,13 +53,13 @@
   "signals_experimental": {
     "Oil Brent": 0.0,
     "Gold": 0.0,
-    "Silver": -0.1477,
-    "Copper": -0.2481,
+    "Silver": -0.1984,
+    "Copper": -0.3459,
     "Aluminium": -0.0922,
     "Cocoa": 0.0,
     "Cotton": 0.5243,
     "Coffee": -0.1353,
-    "Natural Gas": 0.6113,
+    "Natural Gas": 0.601,
     "Sugar": 0.0
   }
 }
