@@ -2505,6 +2505,20 @@ body.dark .strip-cell.strip-correct {
 .comm-perf-table td.positive { color: var(--success-color); }
 .comm-perf-table td.negative { color: var(--danger-color); }
 
+.mode-bar-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-top: 6px;
+}
+.mode-bar-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+
 .risk-tab {
     padding: 6px 18px;
     border: 1px solid var(--border-color, #e2e8f0);

@@ -548,10 +548,11 @@ function updateAllocModeLabel() {
     updateModeBar();
 }
 
-// Sticky-bar toggles are rendered into #modeBar. They control whether the
-// portfolio and history statistics include short positions or only longs.
+// Sticky-bar toggles are rendered into #modeBar. The risk-model row (portfolio
+// tab) picks Lågriskmodell/Högriskmodell; the allocation row controls whether
+// short positions are included or only longs.
 function updateModeBar() {
-    document.querySelectorAll('#modeBar .risk-tab').forEach(btn => {
+    document.querySelectorAll('#modeBar .risk-tab[data-mode]').forEach(btn => {
         const isActive = longOnlyMode
             ? btn.dataset.mode === 'long_only'
             : btn.dataset.mode === 'long_short';
@@ -2671,7 +2672,9 @@ function renderCommoditySummary(commData) {
 
 function switchRiskModel(model) {
     currentRiskModel = model;
-    document.querySelectorAll('#riskModelBar .risk-tab').forEach(btn => {
+    // The same two model buttons can live in the sticky #modeBar (portfolio)
+    // and in #riskModelBar (history); keep every instance in sync.
+    document.querySelectorAll('.risk-tab[data-model]').forEach(btn => {
         btn.classList.toggle('risk-tab-active', btn.dataset.model === model);
     });
     document.querySelectorAll('.risk-panel').forEach(p => {
@@ -2697,14 +2700,28 @@ function setupRiskModelBar() {
     const riskBar = document.getElementById('riskModelBar');
     const activeTab = document.querySelector('.tab-btn.active')?.dataset.tab;
     const showModeBar = activeTab === 'portfolio' || activeTab === 'history';
+    const lowLabel = t('riskModelLow');
+    const highLabel = t('riskModelHigh');
+    const riskModelButtons = `
+        <button class="risk-tab ${currentRiskModel === 'high' ? 'risk-tab-active' : ''}" data-model="high" onclick="switchRiskModel('high')">${lowLabel}</button>
+        <button class="risk-tab ${currentRiskModel === 'exp' ? 'risk-tab-active' : ''}" data-model="exp" onclick="switchRiskModel('exp')">${highLabel}</button>
+    `;
 
     if (modeBar) {
         if (!showModeBar) {
             modeBar.innerHTML = '';
         } else {
+            // On the portfolio tab both risk models can be selected directly
+            // in the sticky bar, above the long/short allocation buttons.
+            const riskRow = activeTab === 'portfolio'
+                ? `<div class="mode-bar-row risk-model-row" id="portfolioRiskModelBar">${riskModelButtons}</div>`
+                : '';
             modeBar.innerHTML = `
-                <button class="risk-tab ${!longOnlyMode ? 'risk-tab-active' : ''}" data-mode="long_short" onclick="switchTradingMode('long_short')">${t('allocModeLongShort')}</button>
-                <button class="risk-tab ${longOnlyMode ? 'risk-tab-active' : ''}" data-mode="long_only" onclick="switchTradingMode('long_only')">${t('allocModeLongOnly')}</button>
+                ${riskRow}
+                <div class="mode-bar-row alloc-mode-row">
+                    <button class="risk-tab ${!longOnlyMode ? 'risk-tab-active' : ''}" data-mode="long_short" onclick="switchTradingMode('long_short')">${t('allocModeLongShort')}</button>
+                    <button class="risk-tab ${longOnlyMode ? 'risk-tab-active' : ''}" data-mode="long_only" onclick="switchTradingMode('long_only')">${t('allocModeLongOnly')}</button>
+                </div>
             `;
         }
     }
@@ -2713,12 +2730,7 @@ function setupRiskModelBar() {
         if (activeTab !== 'history') {
             riskBar.innerHTML = '';
         } else {
-            const lowLabel = t('riskModelLow');
-            const highLabel = t('riskModelHigh');
-            riskBar.innerHTML = `
-                <button class="risk-tab ${currentRiskModel === 'high' ? 'risk-tab-active' : ''}" data-model="high" onclick="switchRiskModel('high')">${lowLabel}</button>
-                <button class="risk-tab ${currentRiskModel === 'exp' ? 'risk-tab-active' : ''}" data-model="exp" onclick="switchRiskModel('exp')">${highLabel}</button>
-            `;
+            riskBar.innerHTML = riskModelButtons;
         }
     }
 }
