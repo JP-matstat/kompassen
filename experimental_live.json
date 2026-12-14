@@ -4,5 +4,13 @@
   "live_annualized_return_pct": 117.7,
   "live_days": 106,
   "live_total_predictions": 570,
-  "live_date": "2026-07-20"
+  "live_date": "2026-07-20",
+  "long_only": {
+    "live_accuracy": 55.3,
+    "live_portfolio_value": 136.5,
+    "live_annualized_return_pct": 109.5,
+    "live_days": 106,
+    "live_total_predictions": 358,
+    "live_date": "2026-07-20"
+  }
 }

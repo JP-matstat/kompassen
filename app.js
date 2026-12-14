@@ -565,6 +565,7 @@ function switchTradingMode(mode) {
     updateAllocModeLabel();
     renderAllocation();
     renderHistoryAllocations();
+    renderHistoryTable();
     renderPerformanceStats();
     // Re-render the per-commodity summary from the already loaded JSON.
     const summaryEl = document.getElementById('commoditySummary');
@@ -1006,7 +1007,7 @@ function groupEntriesByYearMonth(entries) {
 }
 
 // Compute accuracy for a set of entries (flat/no-trend predictions excluded)
-function computeAccuracy(entries) {
+function computeAccuracy(entries, longOnly = longOnlyMode) {
     let total = 0, correct = 0;
     entries.forEach(entry => {
         if (!entry.actuals) return;
@@ -1015,6 +1016,7 @@ function computeAccuracy(entries) {
             const act = entry.actuals[c];
             if (act == null) return;
             if (pred === 0) return; // skip flat predictions
+            if (longOnly && pred < 0) return; // long-only ignores short signals
             total++;
             if (Math.sign(pred) === Math.sign(act)) {
                 correct++;
@@ -1036,7 +1038,7 @@ function getFilteredHistoricalData(data) {
 }
 
 // Build the day-by-day strip table for one month (called lazily on expansion)
-function buildMonthStrip(monthGroup) {
+function buildMonthStrip(monthGroup, longOnly = longOnlyMode) {
     const stripWrapper = document.createElement('div');
     stripWrapper.className = 'hist-strip-wrapper';
 
@@ -1074,11 +1076,21 @@ function buildMonthStrip(monthGroup) {
 
         COMMODITIES.forEach(c => {
             const cell = document.createElement('td');
-            const prediction = entry.predictions[c] || 0;
+            const rawPrediction = entry.predictions[c] || 0;
+            const ignoredShort = longOnly && rawPrediction < 0;
+            const prediction = ignoredShort ? 0 : rawPrediction;
             const actual = entry.actuals != null ? entry.actuals[c] : null;
             const predStr = `${prediction >= 0 ? '+' : ''}${prediction.toFixed(2)}`;
 
-            if (prediction === 0 && (actual === null || actual === undefined)) {
+            if (ignoredShort) {
+                cell.className = 'strip-cell strip-zero';
+                const actStr = actual != null ? `${actual >= 0 ? '+' : ''}${actual.toFixed(2)}%` : '';
+                cell.innerHTML = `
+                    <span class="strip-arrow">–</span>
+                    <span class="strip-pred">–</span>
+                    ${actual != null ? `<span class="strip-act">${actStr}</span>` : ''}
+                `;
+            } else if (prediction === 0 && (actual === null || actual === undefined)) {
                 cell.className = 'strip-cell strip-na';
                 cell.innerHTML = `<span class="strip-pred">0.00</span>`;
             } else if (prediction === 0) {
@@ -1144,7 +1156,8 @@ function renderHistoryTable() {
         yearDiv.className = 'history-year';
 
         const yearAcc = computeAccuracy(
-            yearGroup.months.reduce((acc, m) => acc.concat(m.entries), [])
+            yearGroup.months.reduce((acc, m) => acc.concat(m.entries), []),
+            longOnlyMode
         );
         const yearHeader = document.createElement('div');
         yearHeader.className = 'history-year-header';
@@ -1161,7 +1174,7 @@ function renderHistoryTable() {
             const monthDiv = document.createElement('div');
             monthDiv.className = 'history-month';
 
-            const monthAcc = computeAccuracy(monthGroup.entries);
+            const monthAcc = computeAccuracy(monthGroup.entries, longOnlyMode);
             const monthName = new Date(yearGroup.year, monthGroup.month).toLocaleDateString(
                 window.I18n && I18n.getLang() === 'sv' ? 'sv-SE' : 'en-US',
                 { month: 'long' }
@@ -1183,7 +1196,7 @@ function renderHistoryTable() {
             const ensureStripBuilt = () => {
                 if (stripBuilt) return;
                 stripBuilt = true;
-                dayContainer.appendChild(buildMonthStrip(monthGroup));
+                dayContainer.appendChild(buildMonthStrip(monthGroup, longOnlyMode));
             };
 
             // Accordion expand/collapse
@@ -1287,22 +1300,35 @@ function renderPerformanceStats() {
     const annRetCard = createStatCard(t('liveAnnualizedReturn'), '...', '', null, t('liveAnnualizedReturnHint'));
     container.appendChild(annRetCard);
 
+    const requestedLongOnly = longOnlyMode;
     (async () => {
         try {
             const resp = await fetch('portfolio_value.json?v=' + Date.now());
             if (resp.ok) {
                 const pv = await resp.json();
-                // The published file carries both the long/short curve and the
-                // long-only curve, so the live value matches the selected mode.
-                const curve = longOnlyMode && pv.long_only ? pv.long_only : pv;
+                // A fast toggle can resolve an older request last; drop stale renders.
+                if (requestedLongOnly !== longOnlyMode) return;
+                // Prefer the pipeline-rebased curve (vol sizing + courtage, same
+                // methodology as the backtest table); fall back to the derived
+                // curve for older publications.
+                const pipelineCurve = requestedLongOnly
+                    ? pv.long_only_pipeline
+                    : pv.long_short_pipeline;
+                const curve = pipelineCurve
+                    || (requestedLongOnly && pv.long_only ? pv.long_only : pv);
                 const val = curve.latest_value;
                 const cssClass = val >= 100 ? 'success' : 'danger';
                 liveValCard.querySelector('.stat-value').textContent = val.toFixed(2);
                 liveValCard.querySelector('.stat-value').className = `stat-value ${cssClass}`;
                 liveValCard._numericTarget = val;
 
-                if (liveDaysCount > 0 && val > 0) {
-                    const annPct = (Math.pow(val / 100, 252 / liveDaysCount) - 1) * 100;
+                // Annualise over the curve's own day count, not the daily
+                // prediction count, so the implied annual return matches the curve.
+                const curveDays = (Array.isArray(curve.dates) && curve.dates.length > 0)
+                    ? curve.dates.length
+                    : liveDaysCount;
+                if (curveDays > 0 && val > 0) {
+                    const annPct = (Math.pow(val / 100, 252 / curveDays) - 1) * 100;
                     const annStr = `${annPct >= 0 ? '+' : ''}${annPct.toFixed(1)}%`;
                     const annClass = annPct >= 0 ? 'success' : 'danger';
                     annRetCard.querySelector('.stat-value').textContent = annStr;
@@ -1333,6 +1359,7 @@ async function loadExperimentalData() {
     const container = document.getElementById('experimentalStats');
     if (!container) return;
 
+    const requestedLongOnly = longOnlyMode;
     try {
         const [eqResp, liveResp] = await Promise.all([
             fetch('experimental_equity_curve.json?v=' + Date.now()),
@@ -1344,7 +1371,12 @@ async function loadExperimentalData() {
         }
 
         if (!liveResp.ok) return;
-        const live = await liveResp.json();
+        const liveData = await liveResp.json();
+        // A fast toggle can resolve an older request last; drop stale renders.
+        if (requestedLongOnly !== longOnlyMode) return;
+        const live = (requestedLongOnly && liveData.long_only)
+            ? liveData.long_only
+            : liveData;
 
         container.innerHTML = '';
 
@@ -1480,7 +1512,10 @@ function drawPerformanceChart() {
     }
 
     const dates = equityCurveData.dates;
-    const lowRisk = equityCurveData.high_risk;
+    const lowRisk = (longOnlyMode && Array.isArray(equityCurveData.long_only)
+        && equityCurveData.long_only.length === dates.length)
+        ? equityCurveData.long_only
+        : equityCurveData.high_risk;
 
     const isNarrow = w < 500;
     const pad = isNarrow
@@ -1489,7 +1524,11 @@ function drawPerformanceChart() {
     const chartW = w - pad.left - pad.right;
     const chartH = h - pad.top - pad.bottom;
 
-    const expValues = experimentalEquityCurveData?.values || [];
+    const expLongOnly = experimentalEquityCurveData?.long_only?.values;
+    const expValues = (longOnlyMode && Array.isArray(expLongOnly)
+        && expLongOnly.length === dates.length)
+        ? expLongOnly
+        : (experimentalEquityCurveData?.values || []);
     const expNonNull = expValues.filter(v => v != null);
     const expShown = (showExperimentalModel || currentRiskModel === 'exp') && expNonNull.length > 0;
     let minVal = expShown
@@ -2556,21 +2595,20 @@ async function loadModelPerformance() {
         const lowRiskLabel = longOnlyMode
             ? t('allocModeLongOnly')
             : (isSv ? 'Lågriskmodell' : 'Low risk model');
-        const highRiskLabel = longOnlyMode
-            ? '—'
-            : (isSv ? 'Högriskmodell' : 'High risk model');
+        const highRiskLabel = isSv ? 'Högriskmodell' : 'High risk model';
         const sharpeHint = isSv
             ? 'Sharpe-kvot: riskjusterad avkastning. Högre är bättre, >1 är bra, >2 är utmärkt'
             : 'Sharpe ratio: risk-adjusted return. Higher is better, >1 is good, >2 is excellent';
 
         let html = '';
 
-        // In long-only mode the models table shows the pipeline's long-only
-        // portfolio metrics; there is no corresponding high-risk long-only run.
+        // In long-only mode both models use their parallel long-only runs.
         const m1 = longOnlyMode
             ? (metricsData.metrics_long_only || metricsData.metrics)
             : metricsData.metrics;
-        const me = longOnlyMode ? null : expMetrics;
+        const me = longOnlyMode
+            ? (expMetrics && expMetrics.long_only ? expMetrics.long_only : null)
+            : expMetrics;
         const avgTrades = longOnlyMode
             ? metricsData.avg_trades_per_year_long
             : metricsData.avg_trades_per_year;
@@ -2592,7 +2630,9 @@ async function loadModelPerformance() {
                     fmtPct(m1.max_drawdown), e(fmtPct, 'max_drawdown'), riskClass(m1.max_drawdown), ec('max_drawdown')],
                 [t('metricWinRate'), fmtPct(m1.win_rate), e(fmtPct, 'win_rate'), '', ''],
                 [t('metricProfitFactor'),
-                    fmtNum(m1.profit_factor), e(fmtNum, 'profit_factor'), riskClass(m1.profit_factor - 1), me ? riskClass(me.profit_factor - 1) : ''],
+                    fmtNum(m1.profit_factor), e(fmtNum, 'profit_factor'),
+                    m1.profit_factor != null ? riskClass(m1.profit_factor - 1) : '',
+                    me && me.profit_factor != null ? riskClass(me.profit_factor - 1) : ''],
                 [t('metricAvgTrades'),
                     avgTrades != null ? avgTrades.toFixed(1) : '—',
                     me && me.avg_trades_per_year != null ? me.avg_trades_per_year.toFixed(1) : '—', '', '', t('metricAvgTradesHint')],
