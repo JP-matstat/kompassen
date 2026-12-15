@@ -309,6 +309,39 @@ html[data-theme="light"] .cv-preview-root .rail {
     gap: 0.55rem;
 }
 
+.cv-preview-root .skill-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.cv-preview-root .skill-list li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    font-size: 0.68rem;
+    line-height: 1.35;
+}
+
+.cv-preview-root .skill-name {
+    color: var(--text);
+    font-weight: 600;
+}
+
+.cv-preview-root .skill-level {
+    color: var(--muted);
+}
+
+.cv-preview-root .skill-note {
+    font-size: 0.62rem;
+    color: var(--muted);
+}
+
+.cv-preview-root a.skill-note {
+    color: var(--accent);
+}
+
 .cv-preview-root .skill {
     display: grid;
     grid-template-columns: 3.2rem 1fr 2rem;
@@ -843,6 +876,27 @@ html[data-theme="light"] .cv-preview-root .rail {
         </section>
 
         <section class="sidebar-block">
+            <h2 data-i18n="cv_agents_heading">Agent harnesses &amp; AI</h2>
+            <ul class="skill-list">
+                <li>
+                    <span class="skill-name">OpenCode, Pi</span>
+                    <span class="skill-level" data-i18n="cv_level_excellent">excellent knowledge</span>
+                    <a class="skill-note" href="../blog/index.html" data-i18n="cv_skill_pi_note">I prefer Pi, and here you can read why.</a>
+                </li>
+                <li>
+                    <span class="skill-name">Claude Code</span>
+                    <span class="skill-level" data-i18n="cv_level_excellent">excellent knowledge</span>
+                    <span class="skill-note" data-i18n="cv_skill_claude_note">I use it daily in my work through Herdr.</span>
+                </li>
+                <li>
+                    <span class="skill-name">AI skills</span>
+                    <span class="skill-level" data-i18n="cv_level_excellent">excellent knowledge</span>
+                    <a class="skill-note" href="https://github.com/JP-matstat/jp-skills" data-i18n="cv_skill_ai_note">Here you can find some of my skills.</a>
+                </li>
+            </ul>
+        </section>
+
+        <section class="sidebar-block">
             <h2 data-i18n="cv_programming_heading">Programming</h2>
             <div class="skill-bars">
                 <div class="skill"><span>Python</span><div class="bar"><div style="width:95%"></div></div><span>95%</span></div>
@@ -1060,6 +1114,11 @@ html[data-theme="light"] .cv-preview-root .rail {
         cv_lang_german: 'German',
         cv_lang_italian: 'Italian',
         cv_lang_dutch: 'Dutch',
+        cv_agents_heading: 'Agent harnesses & AI',
+        cv_level_excellent: 'excellent knowledge',
+        cv_skill_pi_note: 'I prefer Pi, and here you can read why.',
+        cv_skill_claude_note: 'I use it daily in my work through Herdr.',
+        cv_skill_ai_note: 'Here you can find some of my skills.',
         cv_programming_heading: 'Programming',
         cv_misc_heading: 'Miscellaneous',
         cv_hero_title: 'Discover my work in data & AI',
@@ -1134,6 +1193,11 @@ html[data-theme="light"] .cv-preview-root .rail {
         cv_lang_german: 'Tyska',
         cv_lang_italian: 'Italienska',
         cv_lang_dutch: 'Holl\u00e4ndska',
+        cv_agents_heading: 'Agentharnessar & AI',
+        cv_level_excellent: 'utm\u00e4rkt kunskap',
+        cv_skill_pi_note: 'Jag f\u00f6redrar Pi, och h\u00e4r kan du l\u00e4sa varf\u00f6r.',
+        cv_skill_claude_note: 'Jag anv\u00e4nder det dagligen i mitt arbete via Herdr.',
+        cv_skill_ai_note: 'H\u00e4r kan du hitta n\u00e5gra av mina f\u00e4rdigheter.',
         cv_programming_heading: 'Programmering',
         cv_misc_heading: 'Övrigt',
         cv_hero_title: 'Uppt\u00e4ck mitt arbete inom data & AI',
