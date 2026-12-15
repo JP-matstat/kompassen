@@ -21781,8 +21781,8 @@
       "date": "2026-12-01",
       "signal": {
         "Oil Brent": 0.0,
-        "Gold": -0.1833,
-        "Silver": -0.2576,
+        "Gold": -0.1362,
+        "Silver": -0.2188,
         "Copper": -0.3666,
         "Aluminium": -0.0922,
         "Cocoa": 0.0,
@@ -21796,8 +21796,8 @@
       "date": "2026-12-02",
       "signal": {
         "Oil Brent": 0.0,
-        "Gold": -0.162,
-        "Silver": -0.2557,
+        "Gold": -0.1168,
+        "Silver": -0.2169,
         "Copper": -0.3696,
         "Aluminium": -0.0922,
         "Cocoa": 0.0,
@@ -21811,8 +21811,8 @@
       "date": "2026-12-03",
       "signal": {
         "Oil Brent": 0.0,
-        "Gold": -0.0969,
-        "Silver": -0.2504,
+        "Gold": -0.0625,
+        "Silver": -0.2119,
         "Copper": -0.3657,
         "Aluminium": -0.0922,
         "Cocoa": 0.0,
@@ -21826,8 +21826,8 @@
       "date": "2026-12-04",
       "signal": {
         "Oil Brent": 0.0,
-        "Gold": -0.0905,
-        "Silver": -0.2493,
+        "Gold": -0.0574,
+        "Silver": -0.2107,
         "Copper": -0.3618,
         "Aluminium": -0.0922,
         "Cocoa": 0.0,
@@ -21841,8 +21841,8 @@
       "date": "2026-12-07",
       "signal": {
         "Oil Brent": 0.0,
-        "Gold": -0.0852,
-        "Silver": -0.2495,
+        "Gold": 0.0,
+        "Silver": -0.2109,
         "Copper": -0.3595,
         "Aluminium": -0.0922,
         "Cocoa": 0.0,
@@ -21856,8 +21856,8 @@
       "date": "2026-12-08",
       "signal": {
         "Oil Brent": 0.0,
-        "Gold": -0.0575,
-        "Silver": -0.2433,
+        "Gold": 0.0,
+        "Silver": -0.2049,
         "Copper": -0.3452,
         "Aluminium": -0.0922,
         "Cocoa": 0.0,
@@ -21872,7 +21872,7 @@
       "signal": {
         "Oil Brent": 0.0,
         "Gold": 0.0,
-        "Silver": -0.2423,
+        "Silver": -0.2042,
         "Copper": -0.3483,
         "Aluminium": -0.0922,
         "Cocoa": 0.0,
@@ -21887,7 +21887,7 @@
       "signal": {
         "Oil Brent": 0.0,
         "Gold": 0.0,
-        "Silver": -0.2437,
+        "Silver": -0.2053,
         "Copper": -0.3527,
         "Aluminium": -0.0922,
         "Cocoa": 0.0,
@@ -21901,8 +21901,8 @@
       "date": "2026-12-11",
       "signal": {
         "Oil Brent": 0.0,
-        "Gold": -0.0599,
-        "Silver": -0.2395,
+        "Gold": 0.0,
+        "Silver": -0.2015,
         "Copper": -0.3459,
         "Aluminium": -0.0922,
         "Cocoa": 0.0,
@@ -21916,14 +21916,29 @@
       "date": "2026-12-14",
       "signal": {
         "Oil Brent": 0.0,
-        "Gold": -0.0798,
-        "Silver": -0.2405,
+        "Gold": 0.0,
+        "Silver": -0.2025,
         "Copper": -0.3554,
         "Aluminium": -0.0922,
         "Cocoa": 0.0,
         "Cotton": 0.5243,
         "Coffee": -0.1353,
         "Natural Gas": 0.5986,
+        "Sugar": 0.0
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "signal": {
+        "Oil Brent": 0.0,
+        "Gold": -0.0622,
+        "Silver": -0.2045,
+        "Copper": -0.355,
+        "Aluminium": -0.0922,
+        "Cocoa": 0.0,
+        "Cotton": 0.5243,
+        "Coffee": -0.1353,
+        "Natural Gas": 0.5977,
         "Sugar": 0.0
       }
     }
