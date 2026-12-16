@@ -103,7 +103,6 @@ let equityCurveData = null;
 let metricsDataGlobal = null; // cached portfolio_metrics.json for risk model switching
 let commodityMetricsData = null; // cached commodity_metrics.json for long/short table
 let experimentalEquityCurveData = null;
-let showExperimentalModel = false;
 
 // Load signal history from localStorage
 function loadSignalHistory() {
@@ -476,14 +475,6 @@ function refreshLanguageUI() {
     const closeBtn = document.getElementById('modalCloseBtn');
     if (closeBtn) closeBtn.setAttribute('aria-label', t('modalCancel'));
     updateAllocModeLabel();
-
-    // Update toggle button text
-    const toggleBtn = document.getElementById('toggleExperimentalBtn');
-    if (toggleBtn) {
-        toggleBtn.textContent = showExperimentalModel
-            ? t('experimentalModelLabel') + ' ✓'
-            : t('includeExperimental');
-    }
 }
 
 async function init() {
@@ -1410,15 +1401,6 @@ async function loadExperimentalData() {
     }
 }
 
-// Toggle experimental model visibility on the performance chart
-document.getElementById('toggleExperimentalBtn')?.addEventListener('click', function() {
-    showExperimentalModel = !showExperimentalModel;
-    this.textContent = showExperimentalModel
-        ? (window.I18n ? I18n.t('experimentalModelLabel') + ' ✓' : 'High risk model ✓')
-        : (window.I18n ? I18n.t('includeExperimental') : 'Include High risk model');
-    drawPerformanceChart();
-});
-
 // Create a stat card element with optional counter animation
 function createStatCard(label, displayValue, valueClass, numericTarget, tooltip) {
     const card = document.createElement('div');
@@ -1477,7 +1459,10 @@ function createStatCard(label, displayValue, valueClass, numericTarget, tooltip)
     return card;
 }
 
-// Draw portfolio performance line chart (Lågriskmodell + optional Högriskmodell)
+// Draw portfolio performance line chart with all four model combinations:
+// Lågrisk/Högrisk × Lång & kort/Endast lång. The selected combination (risk
+// model toggle + allocation mode toggle) is drawn highlighted; the other
+// three stay visible for comparison.
 function drawPerformanceChart() {
     const canvas = document.getElementById('performanceChart');
     if (!canvas) return;
@@ -1486,7 +1471,9 @@ function drawPerformanceChart() {
     const textColor = isDark ? '#94a3b8' : '#64748b';
     const gridColor = isDark ? 'rgba(255,255,255,0.06)' : 'rgba(0,0,0,0.06)';
     const LOW_RISK_COLOR = '#4682B4';
+    const LOW_RISK_LONG_COLOR = '#0ea5e9';
     const HIGH_RISK_COLOR = '#22c55e';
+    const HIGH_RISK_LONG_COLOR = '#f59e0b';
     const zeroLineColor = isDark ? 'rgba(255,255,255,0.12)' : 'rgba(0,0,0,0.08)';
 
     const parentStyle = getComputedStyle(canvas.parentElement);
@@ -1512,10 +1499,48 @@ function drawPerformanceChart() {
     }
 
     const dates = equityCurveData.dates;
-    const lowRisk = (longOnlyMode && Array.isArray(equityCurveData.long_only)
-        && equityCurveData.long_only.length === dates.length)
-        ? equityCurveData.long_only
-        : equityCurveData.high_risk;
+    const curveForDates = (arr) => (
+        Array.isArray(arr) && arr.length === dates.length ? arr : null
+    );
+    const lowRiskShort = curveForDates(equityCurveData.high_risk) || [];
+    const lowRiskLong = curveForDates(equityCurveData.long_only) || lowRiskShort;
+    const expData = experimentalEquityCurveData || {};
+    const expShort = curveForDates(expData.values) || [];
+    const expLong = curveForDates(expData.long_only && expData.long_only.values) || expShort;
+
+    const isSv = window.I18n && I18n.getLang() === 'sv';
+    const riskLowLabel = window.I18n ? I18n.t('riskModelLow') : (isSv ? 'Lågriskmodell' : 'Low risk model');
+    const riskHighLabel = window.I18n ? I18n.t('riskModelHigh') : (isSv ? 'Högriskmodell' : 'High risk model');
+    const longShortLabel = window.I18n ? I18n.t('allocModeLongShort') : (isSv ? 'Lång & kort' : 'Long & Short');
+    const longOnlyLabel = window.I18n ? I18n.t('allocModeLongOnly') : (isSv ? 'Endast lång' : 'Long Only');
+
+    const SERIES = [
+        { key: 'low_short', label: riskLowLabel + ' – ' + longShortLabel,
+          color: LOW_RISK_COLOR, data: lowRiskShort,
+          active: currentRiskModel !== 'exp' && !longOnlyMode },
+        { key: 'low_long', label: riskLowLabel + ' – ' + longOnlyLabel,
+          color: LOW_RISK_LONG_COLOR, data: lowRiskLong,
+          active: currentRiskModel !== 'exp' && longOnlyMode },
+        { key: 'exp_short', label: riskHighLabel + ' – ' + longShortLabel,
+          color: HIGH_RISK_COLOR, data: expShort,
+          active: currentRiskModel === 'exp' && !longOnlyMode },
+        { key: 'exp_long', label: riskHighLabel + ' – ' + longOnlyLabel,
+          color: HIGH_RISK_LONG_COLOR, data: expLong,
+          active: currentRiskModel === 'exp' && longOnlyMode },
+    ].filter(s => s.data.some(v => v != null && isFinite(v)));
+
+    if (SERIES.length === 0) {
+        ctx.fillStyle = textColor;
+        ctx.font = '14px system-ui, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText(t('noHistoryData'), w / 2, h / 2);
+        return;
+    }
+
+    // Active curves kept for the hover tooltip/_chartState/back-compat.
+    const lowRisk = longOnlyMode ? lowRiskLong : lowRiskShort;
+    const expValues = longOnlyMode ? expLong : expShort;
+    const hasExpSeries = SERIES.some(s => s.key === 'exp_short' || s.key === 'exp_long');
 
     const isNarrow = w < 500;
     const pad = isNarrow
@@ -1524,19 +1549,17 @@ function drawPerformanceChart() {
     const chartW = w - pad.left - pad.right;
     const chartH = h - pad.top - pad.bottom;
 
-    const expLongOnly = experimentalEquityCurveData?.long_only?.values;
-    const expValues = (longOnlyMode && Array.isArray(expLongOnly)
-        && expLongOnly.length === dates.length)
-        ? expLongOnly
-        : (experimentalEquityCurveData?.values || []);
-    const expNonNull = expValues.filter(v => v != null);
-    const expShown = (showExperimentalModel || currentRiskModel === 'exp') && expNonNull.length > 0;
-    let minVal = expShown
-        ? Math.min(...lowRisk, ...expNonNull)
-        : Math.min(...lowRisk);
-    let maxVal = expShown
-        ? Math.max(...lowRisk, ...expNonNull)
-        : Math.max(...lowRisk);
+    let minVal = Infinity;
+    let maxVal = -Infinity;
+    SERIES.forEach(s => s.data.forEach(v => {
+        if (v == null || !isFinite(v)) return;
+        if (v < minVal) minVal = v;
+        if (v > maxVal) maxVal = v;
+    }));
+    if (!isFinite(minVal) || !isFinite(maxVal)) {
+        minVal = 100;
+        maxVal = 100;
+    }
     const range = maxVal - minVal || 1;
     const yPadding = range * 0.1;
     const yMin = minVal - yPadding;
@@ -1603,9 +1626,9 @@ function drawPerformanceChart() {
         ctx.restore();
     }
 
-    // Experimental model went live — dark green dashed line (only when shown)
+    // Experimental model went live — dark green dashed line
     let expLiveX = null;
-    if (expShown) {
+    if (hasExpSeries) {
         const expLiveIdx = dates.indexOf(EXPERIMENTAL_LIVE_DATE);
         if (expLiveIdx !== -1) {
             expLiveX = xScale(expLiveIdx);
@@ -1635,7 +1658,8 @@ function drawPerformanceChart() {
         return bestDiff < 86400000 * 14 ? best : -1;
     }
     const YEAR_BOUNDARY_DATES = ['2022-02-22', '2023-02-22', '2024-02-22', '2025-02-22', '2026-02-22'];
-    const activeCurveRet = currentRiskModel === 'exp' ? expValues : lowRisk;
+    const activeSeries = SERIES.find(s => s.active) || SERIES[0];
+    const activeCurveRet = activeSeries.data;
     const dataStartIdx = 0;
     const yearRetLabels = [];
     YEAR_BOUNDARY_DATES.forEach((bd, bi) => {
@@ -1688,13 +1712,16 @@ function drawPerformanceChart() {
         ctx.restore();
     }
 
-    function drawCurve(data, color, skipNull) {
+    function drawCurve(data, color, { alpha = 1, width = 2.5, dash = null } = {}) {
         const points = [];
         for (let i = 0; i < data.length; i++) {
-            if (skipNull && data[i] == null) continue;
-            points.push({ x: xScale(i), y: yScale(data[i]) });
+            const v = data[i];
+            if (v == null || !isFinite(v)) continue;
+            points.push({ x: xScale(i), y: yScale(v) });
         }
         if (points.length < 2) return;
+        ctx.save();
+        ctx.globalAlpha = alpha;
         ctx.beginPath();
         ctx.moveTo(points[0].x, points[0].y);
         for (let i = 1; i < points.length - 1; i++) {
@@ -1704,10 +1731,12 @@ function drawPerformanceChart() {
         }
         ctx.lineTo(points[points.length - 1].x, points[points.length - 1].y);
         ctx.strokeStyle = color;
-        ctx.lineWidth = 2.5;
+        ctx.lineWidth = width;
         ctx.lineJoin = 'round';
         ctx.lineCap = 'round';
+        if (dash) ctx.setLineDash(dash);
         ctx.stroke();
+        ctx.setLineDash([]);
 
         const last = points[points.length - 1];
         ctx.beginPath();
@@ -1718,27 +1747,25 @@ function drawPerformanceChart() {
         ctx.arc(last.x, last.y, 2, 0, Math.PI * 2);
         ctx.fillStyle = '#fff';
         ctx.fill();
+        ctx.restore();
     }
 
-    const isSv = window.I18n && I18n.getLang() === 'sv';
-    const lowAlpha = currentRiskModel === 'high' ? 1 : 0.5;
-    const expAlpha = currentRiskModel === 'exp' ? 0.85 : 0.5;
-    ctx.globalAlpha = lowAlpha;
-    drawCurve(lowRisk, LOW_RISK_COLOR);
-    ctx.globalAlpha = 1;
+    // Inactive curves first so the active (selected) combination sits on top.
+    const drawOrder = [...SERIES].sort((a, b) => Number(a.active) - Number(b.active));
+    drawOrder.forEach(s => {
+        drawCurve(s.data, s.color, {
+            alpha: s.active ? 1 : 0.6,
+            width: s.active ? 3 : 2.2,
+            dash: s.key.endsWith('_long') ? [7, 4] : null,
+        });
+    });
 
-    // Högriskmodell (experimental) curve (filter out nulls) — when toggled on or selected
-    if (expShown) {
-        ctx.globalAlpha = expAlpha;
-        drawCurve(expValues, HIGH_RISK_COLOR, true);
-        ctx.globalAlpha = 1;
-    }
-
-    const legendEntries = [];
-    legendEntries.push({ label: isSv ? 'Lågriskmodell' : 'Low risk model', color: LOW_RISK_COLOR, alpha: lowAlpha });
-    if (expShown) {
-        legendEntries.push({ label: isSv ? 'Högriskmodell' : 'High risk model', color: HIGH_RISK_COLOR, alpha: expAlpha });
-    }
+    const legendEntries = SERIES.map(s => ({
+        label: s.label,
+        color: s.color,
+        alpha: s.active ? 1 : 0.6,
+        dash: s.key.endsWith('_long') ? [7, 4] : null,
+    }));
 
     const legendX = pad.left + 8;
     const legendY = pad.top + 8;
@@ -1749,13 +1776,15 @@ function drawPerformanceChart() {
 
     legendEntries.forEach((entry, idx) => {
         const ly = legendY + idx * 16;
+        ctx.save();
         ctx.globalAlpha = entry.alpha;
         ctx.strokeStyle = entry.color;
+        if (entry.dash) ctx.setLineDash(entry.dash);
         ctx.beginPath();
         ctx.moveTo(legendX, ly + 6);
         ctx.lineTo(legendX + 20, ly + 6);
         ctx.stroke();
-        ctx.globalAlpha = 1;
+        ctx.restore();
         ctx.fillStyle = textColor;
         ctx.textAlign = 'left';
         ctx.fillText(entry.label, legendX + 24, ly + 10);
@@ -1768,7 +1797,16 @@ function drawPerformanceChart() {
     ctx.fillText(yLabel, pad.left + chartW / 2, h - 1);
 
     // Store chart state for hover
-    canvas._chartState = { dates, lowRisk, expValues, xScale, yScale, pad, h, w,
+    canvas._chartState = { dates, lowRisk, expValues,
+        series: SERIES.map(s => ({
+            key: s.key,
+            label: s.label,
+            color: s.color,
+            data: s.data,
+            dash: s.key.endsWith('_long') ? [7, 4] : null,
+            active: s.active,
+        })),
+        xScale, yScale, pad, h, w,
         liveX, expLiveX, yearRetLabels };
     setupPerformanceChartHover(canvas);
 }
@@ -1856,23 +1894,21 @@ function drawPerformanceChart() {
         }
 
         const xVal = state.xScale(closest);
-        const isSv = window.I18n && I18n.getLang() === 'sv';
-        const lowLabel = isSv ? 'Lågriskmodell' : 'Low risk model';
-        const highLabel = isSv ? 'Högriskmodell' : 'High risk model';
-        const lVal = state.lowRisk[closest];
-        const eVal = state.expValues && state.expValues[closest];
-        const expShown = showExperimentalModel || currentRiskModel === 'exp';
-        let expHtml = '';
-        if (expShown && eVal != null) {
-            expHtml = '<div style="color:#22c55e">' + highLabel + ': ' + eVal.toFixed(2) + '</div>';
+        const rows = [];
+        let maxDisplay = -Infinity;
+        (state.series || []).forEach(s => {
+            const v = s.data[closest];
+            if (v == null || !isFinite(v)) return;
+            if (v > maxDisplay) maxDisplay = v;
+            rows.push('<div style="color:' + s.color + '">' + s.label + ': ' + v.toFixed(2) + '</div>');
+        });
+        if (rows.length === 0) {
+            tooltip.style.display = 'none';
+            return;
         }
-        const maxDisplay = Math.max(...[lVal, expShown && eVal != null ? eVal : -Infinity].filter(v => v != null && isFinite(v)));
-        tooltip.innerHTML =
-            '<div>' + state.dates[closest] + '</div>'
-            + '<div style="color:#4682B4">' + lowLabel + ': ' + lVal.toFixed(2) + '</div>'
-            + expHtml;
+        tooltip.innerHTML = '<div>' + state.dates[closest] + '</div>' + rows.join('');
         tooltip.style.display = 'block';
-        tooltip.style.left = Math.min(xVal + 12, state.w - 130) + 'px';
+        tooltip.style.left = Math.min(xVal + 12, state.w - 190) + 'px';
         tooltip.style.top = Math.max(0, state.yScale(maxDisplay) - 8) + 'px';
     }
 
@@ -2591,67 +2627,143 @@ async function loadModelPerformance() {
         function fmtNum(v) { return v != null ? v.toFixed(2) : '—'; }
         function riskClass(v) { return v >= 0 ? 'positive' : 'negative'; }
 
-        const isSv = window.I18n && I18n.getLang() === 'sv';
-        const lowRiskLabel = longOnlyMode
-            ? t('allocModeLongOnly')
-            : (isSv ? 'Lågriskmodell' : 'Low risk model');
-        const highRiskLabel = isSv ? 'Högriskmodell' : 'High risk model';
-        const sharpeHint = isSv
-            ? 'Sharpe-kvot: riskjusterad avkastning. Högre är bättre, >1 är bra, >2 är utmärkt'
-            : 'Sharpe ratio: risk-adjusted return. Higher is better, >1 is good, >2 is excellent';
+        const combos = [
+            {
+                key: 'low_short',
+                riskLabel: t('riskModelLow'),
+                modeLabel: t('allocModeLongShort'),
+                metrics: metricsData.metrics || null,
+                trades: {
+                    avg: metricsData.avg_trades_per_year,
+                    hold: metricsData.avg_hold_days,
+                    std: metricsData.std_hold_days,
+                },
+                windowDays: metricsData.window_days,
+            },
+            {
+                key: 'low_long',
+                riskLabel: t('riskModelLow'),
+                modeLabel: t('allocModeLongOnly'),
+                metrics: metricsData.metrics_long_only || metricsData.metrics || null,
+                trades: {
+                    avg: metricsData.avg_trades_per_year_long,
+                    hold: metricsData.avg_hold_days_long,
+                    std: metricsData.std_hold_days_long,
+                },
+                windowDays: metricsData.window_days,
+            },
+            {
+                key: 'exp_short',
+                riskLabel: t('riskModelHigh'),
+                modeLabel: t('allocModeLongShort'),
+                metrics: expMetrics || null,
+                trades: {
+                    avg: expMetrics && expMetrics.avg_trades_per_year,
+                    hold: expMetrics && expMetrics.avg_hold_days,
+                    std: expMetrics && expMetrics.std_hold_days,
+                },
+                windowDays: expMetrics && expMetrics.window_days,
+            },
+            {
+                key: 'exp_long',
+                riskLabel: t('riskModelHigh'),
+                modeLabel: t('allocModeLongOnly'),
+                metrics: (expMetrics && expMetrics.long_only) || null,
+                trades: {
+                    avg: expMetrics && expMetrics.long_only && expMetrics.long_only.avg_trades_per_year,
+                    hold: expMetrics && expMetrics.long_only && expMetrics.long_only.avg_hold_days,
+                    std: expMetrics && expMetrics.long_only && expMetrics.long_only.std_hold_days,
+                },
+                windowDays: expMetrics && expMetrics.long_only && expMetrics.long_only.window_days,
+            },
+        ];
+
+        const activeKey = (currentRiskModel === 'exp' ? 'exp' : 'low')
+            + '_' + (longOnlyMode ? 'long' : 'short');
+        const valCls = (v, fn) => (v != null ? fn(v) : '');
+        const rowDefs = [
+            {
+                label: t('metricCumRet'), hint: t('metricCumRetHint'),
+                value: c => fmtPct(c.metrics && c.metrics.cumulative_return),
+                cls: c => valCls(c.metrics && c.metrics.cumulative_return, riskClass),
+            },
+            {
+                label: t('metricAnnRet'), hint: t('metricAnnRetHint'),
+                value: c => fmtPct(c.metrics && c.metrics.annualized_return),
+                cls: c => valCls(c.metrics && c.metrics.annualized_return, riskClass),
+            },
+            {
+                label: t('metricTestPeriod'), hint: '',
+                value: c => (c.windowDays != null
+                    ? (c.windowDays / 252).toFixed(2) + ' ' + t('years')
+                    : '—'),
+                cls: () => '',
+            },
+            {
+                label: t('metricSharpe'), hint: t('metricSharpeHint'),
+                value: c => fmtNum(c.metrics && c.metrics.sharpe_ratio),
+                cls: c => valCls(c.metrics && c.metrics.sharpe_ratio, riskClass),
+            },
+            {
+                label: t('metricMaxDD'), hint: t('metricMaxDD'),
+                value: c => fmtPct(c.metrics && c.metrics.max_drawdown),
+                cls: c => valCls(c.metrics && c.metrics.max_drawdown, riskClass),
+            },
+            {
+                label: t('metricWinRate'), hint: t('metricWinRate'),
+                value: c => fmtPct(c.metrics && c.metrics.win_rate),
+                cls: () => '',
+            },
+            {
+                label: t('metricProfitFactor'), hint: t('metricProfitFactor'),
+                value: c => fmtNum(c.metrics && c.metrics.profit_factor),
+                cls: c => (c.metrics && c.metrics.profit_factor != null
+                    ? riskClass(c.metrics.profit_factor - 1) : ''),
+            },
+            {
+                label: t('metricAvgTrades'), hint: t('metricAvgTradesHint'),
+                value: c => (c.trades.avg != null ? c.trades.avg.toFixed(1) : '—'),
+                cls: () => '',
+            },
+            {
+                label: t('metricAvgHold'), hint: t('metricAvgHoldHint'),
+                value: c => (c.trades.hold != null ? c.trades.hold.toFixed(1) : '—'),
+                cls: () => '',
+            },
+            {
+                label: t('metricStdHold'), hint: t('metricStdHold'),
+                value: c => (c.trades.std != null ? c.trades.std.toFixed(1) : '—'),
+                cls: () => '',
+            },
+        ];
+
+        const comboClass = c => `combo-${c.key}` + (c.key === activeKey ? ' model-col-active' : '');
 
         let html = '';
-
-        // In long-only mode both models use their parallel long-only runs.
-        const m1 = longOnlyMode
-            ? (metricsData.metrics_long_only || metricsData.metrics)
-            : metricsData.metrics;
-        const me = longOnlyMode
-            ? (expMetrics && expMetrics.long_only ? expMetrics.long_only : null)
-            : expMetrics;
-        const avgTrades = longOnlyMode
-            ? metricsData.avg_trades_per_year_long
-            : metricsData.avg_trades_per_year;
-        const avgHold = longOnlyMode
-            ? metricsData.avg_hold_days_long
-            : metricsData.avg_hold_days;
-        const stdHold = longOnlyMode
-            ? metricsData.std_hold_days_long
-            : metricsData.std_hold_days;
-        if (m1) {
-            const e = (fn, key) => me ? fn(me[key]) : '—';
-            const ec = (key) => me ? riskClass(me[key]) : '';
-            const rows = [
-                [t('metricCumRet'), fmtPct(m1.cumulative_return), e(fmtPct, 'cumulative_return'), riskClass(m1.cumulative_return), ec('cumulative_return'), t('metricCumRetHint')],
-                [t('metricAnnRet'), fmtPct(m1.annualized_return), e(fmtPct, 'annualized_return'), riskClass(m1.annualized_return), ec('annualized_return'), t('metricAnnRetHint')],
-                [t('metricTestPeriod'), (metricsData.window_days / 252).toFixed(2) + ' ' + t('years'), me ? (me.window_days / 252).toFixed(2) + ' ' + t('years') : '—', '', ''],
-                [t('metricSharpe'), fmtNum(m1.sharpe_ratio), e(fmtNum, 'sharpe_ratio'), riskClass(m1.sharpe_ratio), ec('sharpe_ratio'), t('metricSharpeHint')],
-                [t('metricMaxDD'),
-                    fmtPct(m1.max_drawdown), e(fmtPct, 'max_drawdown'), riskClass(m1.max_drawdown), ec('max_drawdown')],
-                [t('metricWinRate'), fmtPct(m1.win_rate), e(fmtPct, 'win_rate'), '', ''],
-                [t('metricProfitFactor'),
-                    fmtNum(m1.profit_factor), e(fmtNum, 'profit_factor'),
-                    m1.profit_factor != null ? riskClass(m1.profit_factor - 1) : '',
-                    me && me.profit_factor != null ? riskClass(me.profit_factor - 1) : ''],
-                [t('metricAvgTrades'),
-                    avgTrades != null ? avgTrades.toFixed(1) : '—',
-                    me && me.avg_trades_per_year != null ? me.avg_trades_per_year.toFixed(1) : '—', '', '', t('metricAvgTradesHint')],
-                [t('metricAvgHold'),
-                    avgHold != null ? avgHold.toFixed(1) : '—',
-                    me && me.avg_hold_days != null ? me.avg_hold_days.toFixed(1) : '—', '', '', t('metricAvgHoldHint')],
-                [t('metricStdHold'),
-                    stdHold != null ? stdHold.toFixed(1) : '—',
-                    me && me.std_hold_days != null ? me.std_hold_days.toFixed(1) : '—', '', ''],
-            ];
-            html += `<div class="model-perf-block">`;
-            html += `<table class="model-perf-table" style="width:100%">`;
-            html += `<thead><tr><th style="text-align:left;width:40%">${t('metricColumn')}</th><th style="text-align:right;width:30%">${lowRiskLabel}</th><th style="text-align:right;width:30%">${highRiskLabel}</th></tr></thead><tbody>`;
-            rows.forEach(r => {
-                const hint = r[5] || r[4] || '';
-                html += `<tr><td${hint ? ` title="${hint.replace(/"/g,'&quot;')}"` : ''}>${r[0]}</td><td class="${r[3]}" style="text-align:right">${r[1]}</td><td class="${r[4]}" style="text-align:right">${r[2]}</td></tr>`;
+        html += `<div class="model-perf-block">`;
+        html += `<table class="model-perf-table model-perf-table-4col">`;
+        html += `<thead>`;
+        html += `<tr class="model-group-row">`;
+        html += `<th rowspan="2" class="metric-head">${t('metricColumn')}</th>`;
+        html += `<th colspan="2" class="model-group model-group-low">${t('riskModelLow')}</th>`;
+        html += `<th colspan="2" class="model-group model-group-high">${t('riskModelHigh')}</th>`;
+        html += `</tr>`;
+        html += `<tr>`;
+        combos.forEach(c => {
+            html += `<th class="mode-head ${comboClass(c)}">${c.modeLabel}</th>`;
+        });
+        html += `</tr>`;
+        html += `</thead><tbody>`;
+        rowDefs.forEach(r => {
+            const hint = r.hint ? r.hint.replace(/"/g, '&quot;') : '';
+            html += `<tr><td${hint ? ` title="${hint}"` : ''}>${r.label}</td>`;
+            combos.forEach(c => {
+                const cls = [comboClass(c), r.cls(c)].filter(Boolean).join(' ');
+                html += `<td class="${cls}">${r.value(c)}</td>`;
             });
-            html += `</tbody></table></div>`;
-        }
+            html += `</tr>`;
+        });
+        html += `</tbody></table></div>`;
 
         // ── Per-commodity table ──
         if (commData && commData.commodities && commData.commodities.length > 0) {

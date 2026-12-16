@@ -1783,26 +1783,79 @@ body.dark .strip-cell.strip-correct {
 
 .model-perf-table {
     width: 100%;
+    border-collapse: collapse;
+}
+
+.model-perf-table th {
+    border: none;
 }
 
 .model-perf-table td {
-    padding: 0.4rem 0;
+    padding: 0.25rem 0.3rem;
     border: none;
-    font-size: 0.875rem;
+    font-size: 0.8rem;
 }
 
 .model-perf-table td:first-child {
     color: var(--text-secondary);
 }
 
-.model-perf-table td:nth-child(2),
-.model-perf-table td:nth-child(3),
-.model-perf-table td:nth-child(4) {
+.model-perf-table td:nth-child(n+2) {
     text-align: right;
     font-weight: 600;
-    font-size: 0.875rem;
+    font-size: 0.8rem;
     font-family: 'SF Mono', 'Cascadia Code', 'JetBrains Mono', 'Consolas', 'Courier New', monospace;
     font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.model-perf-table-4col .metric-head {
+    text-align: left;
+    vertical-align: bottom;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    padding: 0 0.3rem 0.35rem 0;
+}
+
+.model-perf-table-4col .model-group {
+    text-align: center;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    padding: 0.1rem 0.3rem 0.25rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.model-perf-table-4col .mode-head {
+    text-align: right;
+    font-size: 0.72rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    white-space: nowrap;
+    padding: 0.2rem 0.3rem 0.35rem;
+}
+
+.model-perf-table-4col .combo-low_short { --combo-color: #4682B4; }
+.model-perf-table-4col .combo-low_long { --combo-color: #0ea5e9; }
+.model-perf-table-4col .combo-exp_short { --combo-color: #22c55e; }
+.model-perf-table-4col .combo-exp_long { --combo-color: #f59e0b; }
+
+.model-perf-table-4col td.model-col-active {
+    background: color-mix(in srgb, var(--combo-color) 12%, transparent);
+}
+
+.model-perf-table-4col .mode-head.model-col-active {
+    color: var(--text-primary);
+    box-shadow: inset 0 -2px 0 var(--combo-color);
+}
+
+.model-perf-table-4col td.positive {
+    color: var(--success-color);
+}
+
+.model-perf-table-4col td.negative {
+    color: var(--danger-color);
 }
 
 .metric-cell {
@@ -2679,7 +2732,7 @@ body.dark .strip-cell.strip-correct {
     }
 
     .model-perf-table {
-        min-width: 420px;
+        min-width: 560px;
         font-size: 0.82rem;
     }
 
