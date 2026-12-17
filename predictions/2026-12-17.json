@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-17",
+  "prediction_based_on": "2026-12-17",
+  "market_closed": [],
+  "as_of": {
+    "Oil Brent": "2026-12-17",
+    "Gold": "2026-12-17",
+    "Silver": "2026-12-17",
+    "Copper": "2026-12-17",
+    "Aluminium": "2026-12-17",
+    "Cocoa": "2026-12-17",
+    "Cotton": "2026-12-17",
+    "Coffee": "2026-12-17",
+    "Natural Gas": "2026-12-17",
+    "Sugar": "2026-12-17"
+  },
+  "signals": [
+    {
+      "commodity": "Oil Brent",
+      "signal": 0.0,
+      "signal_low_risk": 0.0,
+      "dom_prob": 0.0,
+      "actual_yesterday": 3.778756,
+      "as_of": "2026-12-17",
+      "market_open": true,
+      "signal_experimental": 0.0
+    },
+    {
+      "commodity": "Gold",
+      "signal": -0.6663,
+      "signal_low_risk": -0.4031,
+      "dom_prob": 0.6852,
+      "actual_yesterday": 1.554813,
+      "as_of": "2026-12-17",
+      "market_open": true,
+      "signal_experimental": -0.0915
+    },
+    {
+      "commodity": "Silver",
+      "signal": -0.7506,
+      "signal_low_risk": -0.4231,
+      "dom_prob": 0.7506,
+      "actual_yesterday": 3.794587,
+      "as_of": "2026-12-17",
+      "market_open": true,
+      "signal_experimental": -0.1886
+    },
+    {
+      "commodity": "Copper",
+      "signal": -0.8033,
+      "signal_low_risk": -0.7243,
+      "dom_prob": 0.8033,
+      "actual_yesterday": 3.381504,
+      "as_of": "2026-12-17",
+      "market_open": true,
+      "signal_experimental": -0.2955
+    },
+    {
+      "commodity": "Aluminium",
+      "signal": -0.6823,
+      "signal_low_risk": -0.5518,
+      "dom_prob": 0.6823,
+      "actual_yesterday": 2.151131,
+      "as_of": "2026-12-17",
+      "market_open": true,
+      "signal_experimental": -0.0907
+    },
+    {
+      "commodity": "Cocoa",
+      "signal": 0.0,
+      "signal_low_risk": 0.0,
+      "dom_prob": 0.0,
+      "actual_yesterday": 3.412377,
+      "as_of": "2026-12-17",
+      "market_open": true,
+      "signal_experimental": 0.0
+    },
+    {
+      "commodity": "Cotton",
+      "signal": 0.7823,
+      "signal_low_risk": 0.7521,
+      "dom_prob": 0.7823,
+      "actual_yesterday": -0.123291,
+      "as_of": "2026-12-17",
+      "market_open": true,
+      "signal_experimental": 0.5243
+    },
+    {
+      "commodity": "Coffee",
+      "signal": -0.7172,
+      "signal_low_risk": -0.6928,
+      "dom_prob": 0.7172,
+      "actual_yesterday": 2.02377,
+      "as_of": "2026-12-17",
+      "market_open": true,
+      "signal_experimental": -0.1353
+    },
+    {
+      "commodity": "Natural Gas",
+      "signal": 0.7437,
+      "signal_low_risk": 0.6882,
+      "dom_prob": 0.7437,
+      "actual_yesterday": -9.461498,
+      "as_of": "2026-12-17",
+      "market_open": true,
+      "signal_experimental": 0.4497
+    },
+    {
+      "commodity": "Sugar",
+      "signal": 0.3891,
+      "signal_low_risk": 0.3384,
+      "dom_prob": 0.3891,
+      "actual_yesterday": 1.487416,
+      "as_of": "2026-12-17",
+      "market_open": true,
+      "signal_experimental": 0.0
+    }
+  ]
+}

@@ -1,41 +1,41 @@
 {
-  "date": "2026-12-16",
-  "timestamp": "2026-12-16T16:41:20Z",
+  "date": "2026-12-17",
+  "timestamp": "2026-12-17T16:41:36Z",
   "signals": {
     "Oil Brent": 0.0,
-    "Gold": -0.7182,
-    "Silver": -0.7922,
-    "Copper": -0.8232,
-    "Aluminium": -0.6836,
+    "Gold": -0.6663,
+    "Silver": -0.7506,
+    "Copper": -0.8033,
+    "Aluminium": -0.6823,
     "Cocoa": 0.0,
     "Cotton": 0.7823,
     "Coffee": -0.7172,
-    "Natural Gas": 0.8176,
-    "Sugar": 0.0
+    "Natural Gas": 0.7437,
+    "Sugar": 0.3891
   },
   "signals_low_risk": {
     "Oil Brent": 0.0,
-    "Gold": -0.4465,
-    "Silver": -0.4542,
-    "Copper": -0.7649,
-    "Aluminium": -0.567,
+    "Gold": -0.4031,
+    "Silver": -0.4231,
+    "Copper": -0.7243,
+    "Aluminium": -0.5518,
     "Cocoa": 0.0,
-    "Cotton": 0.7451,
-    "Coffee": -0.6973,
-    "Natural Gas": 0.804,
-    "Sugar": 0.0
+    "Cotton": 0.7521,
+    "Coffee": -0.6928,
+    "Natural Gas": 0.6882,
+    "Sugar": 0.3384
   },
   "as_of": {
-    "Oil Brent": "2026-12-16",
-    "Gold": "2026-12-16",
-    "Silver": "2026-12-16",
-    "Copper": "2026-12-16",
-    "Aluminium": "2026-12-16",
-    "Cocoa": "2026-12-16",
-    "Cotton": "2026-12-16",
-    "Coffee": "2026-12-16",
-    "Natural Gas": "2026-12-16",
-    "Sugar": "2026-12-16"
+    "Oil Brent": "2026-12-17",
+    "Gold": "2026-12-17",
+    "Silver": "2026-12-17",
+    "Copper": "2026-12-17",
+    "Aluminium": "2026-12-17",
+    "Cocoa": "2026-12-17",
+    "Cotton": "2026-12-17",
+    "Coffee": "2026-12-17",
+    "Natural Gas": "2026-12-17",
+    "Sugar": "2026-12-17"
   },
   "market_open": {
     "Oil Brent": true,
@@ -52,14 +52,14 @@
   "market_closed": [],
   "signals_experimental": {
     "Oil Brent": 0.0,
-    "Gold": -0.1819,
-    "Silver": -0.2706,
-    "Copper": -0.3441,
-    "Aluminium": -0.0922,
+    "Gold": -0.0915,
+    "Silver": -0.1886,
+    "Copper": -0.2955,
+    "Aluminium": -0.0907,
     "Cocoa": 0.0,
     "Cotton": 0.5243,
     "Coffee": -0.1353,
-    "Natural Gas": 0.5951,
+    "Natural Gas": 0.4497,
     "Sugar": 0.0
   }
 }
