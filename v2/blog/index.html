@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two chat tabs, one model: OpenCode vs Pi | Kompassen</title>
+    <meta name="description" content="OpenCode vs Pi, side by side: same model, same gateway, same tasks. Architecture, results, the harness bug that changed the result, and a safety finding.">
+    <link rel="canonical" href="https://kompassen.dev/v2/blog/">
+    <link rel="stylesheet" href="/v2/fonts/font.css">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AD%3C/text%3E%3C/svg%3E">
+    <style>
+        /* Design tokens mirrored from the main site (styles.css). */
+        :root {
+            --primary-color: #0d9488;
+            --primary-hover: #0f766e;
+            --primary-light: rgba(13, 148, 136, 0.10);
+
+            --bg-gradient-start: #2dd4bf;
+            --bg-gradient-mid: #0d9488;
+            --bg-gradient-end: #0891b2;
+            --bg-solid: #f4f6fa;
+            --card-bg: #ffffff;
+            --card-border: rgba(15, 23, 42, 0.07);
+            --card-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 10px 30px -12px rgba(15, 23, 42, 0.12);
+            --card-shadow-hover: 0 2px 4px rgba(15, 23, 42, 0.05), 0 18px 40px -14px rgba(15, 23, 42, 0.18);
+
+            --text-primary: #0f172a;
+            --text-secondary: #5b6b83;
+            --text-on-primary: #0f172a;
+            --border-color: rgba(15, 23, 42, 0.08);
+
+            --accent-color: #0d9488;
+            --accent-light: rgba(13, 148, 136, 0.10);
+            --accent-grad: linear-gradient(135deg, #0d9488 0%, #0891b2 100%);
+            --page-glow-1: rgba(45, 212, 191, 0.16);
+            --page-glow-2: rgba(99, 102, 241, 0.10);
+
+            --hover-bg: rgba(15, 23, 42, 0.035);
+
+            --good: #10b981;
+            --warn: #f59e0b;
+            --bad: #ef4444;
+        }
+
+        body.dark {
+            --primary-color: #4682B4;
+            --primary-hover: #5A7E8B;
+            --primary-light: rgba(118, 158, 171, 0.1);
+
+            --bg-gradient-start: #0f172a;
+            --bg-gradient-mid: #1e293b;
+            --bg-gradient-end: #020617;
+            --bg-solid: #0f172a;
+            --card-bg: rgba(30, 41, 59, 0.88);
+            --card-border: rgba(51, 65, 85, 0.5);
+            --card-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            --card-shadow-hover: 0 12px 40px rgba(0, 0, 0, 0.4);
+
+            --text-primary: #f1f5f9;
+            --text-secondary: #94a3b8;
+            --border-color: rgba(51, 65, 85, 0.6);
+            --text-on-primary: #ffffff;
+
+            --accent-color: #14b8a6;
+            --accent-light: rgba(45, 212, 191, 0.12);
+            --accent-grad: linear-gradient(135deg, #14b8a6 0%, #22d3ee 100%);
+
+            --hover-bg: rgba(255, 255, 255, 0.04);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background:
+                radial-gradient(900px 500px at 12% -8%, var(--page-glow-1), transparent 60%),
+                radial-gradient(800px 520px at 92% 8%, var(--page-glow-2), transparent 60%),
+                var(--bg-solid);
+            background-attachment: fixed;
+            min-height: 100vh;
+            padding: 2rem 1rem 4rem;
+            color: var(--text-primary);
+            transition: background 0.4s ease, color 0.3s ease;
+        }
+        body.dark {
+            background: linear-gradient(135deg, var(--bg-gradient-start) 0%, var(--bg-gradient-mid) 45%, var(--bg-gradient-end) 100%);
+            background-attachment: fixed;
+        }
+
+        .theme-switcher {
+            position: fixed; top: 1rem; right: 1rem; z-index: 1100;
+            display: flex; gap: 0.35rem; padding: 0.35rem;
+            background: var(--card-bg);
+            backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--card-border); border-radius: 0.75rem;
+        }
+        .theme-toggle {
+            width: 2.75rem; height: 2.75rem; border: 2px solid transparent; border-radius: 0.5rem;
+            background: transparent; color: var(--text-primary); font-size: 1.25rem;
+            line-height: 2.75rem; text-align: center; padding: 0; cursor: pointer;
+            transition: border-color 0.2s, transform 0.15s;
+        }
+        .theme-toggle:hover { transform: scale(1.1); border-color: var(--primary-color); }
+
+        .container { max-width: 920px; margin: 0 auto; }
+
+        header { text-align: center; margin-bottom: 2rem; color: var(--text-on-primary); }
+        header h1 {
+            font-size: clamp(1.75rem, 4vw, 2.5rem); font-weight: 700;
+            margin-bottom: 0.5rem; letter-spacing: -0.02em;
+        }
+        .subtitle {
+            font-size: clamp(0.95rem, 2vw, 1.125rem); opacity: 0.9; font-weight: 400;
+            max-width: 640px; margin: 0 auto 0.75rem;
+        }
+        .byline { font-size: 0.9rem; color: var(--text-secondary); }
+        .byline .dot { opacity: 0.5; }
+
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--card-border); border-radius: 1.25rem;
+            padding: 2rem; margin-bottom: 1.5rem; box-shadow: var(--card-shadow);
+            transition: box-shadow 0.3s ease, background 0.4s ease;
+        }
+        .card:hover { box-shadow: var(--card-shadow-hover); }
+
+        h2 {
+            font-size: 1.5rem; color: var(--text-primary); font-weight: 700;
+            letter-spacing: 0.02em; margin-bottom: 1.1rem;
+        }
+        .caption { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.65; margin-top: 0.75rem; }
+        .muted { color: var(--text-secondary); }
+        .subhead { font-size: 1.02rem; font-weight: 700; color: var(--text-primary); margin: 1.4rem 0 0.25rem; }
+
+        /* ---------- stat cards ---------- */
+        .stat-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 1rem; margin: 1.25rem 0 0.25rem;
+        }
+        .stat { border: 1px solid var(--border-color); border-radius: 0.9rem; padding: 1.05rem 1.15rem; background: var(--hover-bg); }
+        .stat-title {
+            font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;
+            color: var(--text-secondary); margin-bottom: 0.85rem;
+        }
+        .stat-ratio { font-size: 0.82rem; font-weight: 700; color: var(--text-primary); margin-top: 0.6rem; }
+
+        /* ---------- versus bars ---------- */
+        .vbar-row { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.45rem; }
+        .vbar-row:last-child { margin-bottom: 0; }
+        .vbar-name { flex: 0 0 88px; font-size: 0.85rem; font-weight: 600; color: var(--text-primary); text-align: right; }
+        .vbar-track { flex: 1; height: 14px; background: var(--hover-bg); border-radius: 999px; overflow: hidden; }
+        .vbar-fill { height: 100%; border-radius: 999px; }
+        .vbar-fill.opencode { background: var(--text-secondary); opacity: 0.55; }
+        .vbar-fill.pi { background: var(--accent-grad); }
+        .vbar-val { flex: 0 0 auto; min-width: 86px; font-size: 0.85rem; font-weight: 700; color: var(--text-primary); font-variant-numeric: tabular-nums; }
+
+        /* ---------- pass-rate dots ---------- */
+        .passline { display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.45rem; }
+        .passline:last-child { margin-bottom: 0; }
+        .passline .who { flex: 0 0 88px; font-size: 0.85rem; font-weight: 600; color: var(--text-primary); text-align: right; }
+        .dots { display: flex; flex-wrap: wrap; gap: 4px; }
+        .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent-color); }
+        .dot.off { background: transparent; border: 1.5px solid var(--border-color); }
+        .passline .score { flex: 0 0 auto; min-width: 40px; font-size: 0.85rem; font-weight: 700; color: var(--text-primary); font-variant-numeric: tabular-nums; }
+
+        /* ---------- per-task bar plot ---------- */
+        .barplot { margin-top: 1.6rem; }
+        .barplot-head {
+            display: flex; align-items: baseline; justify-content: space-between;
+            flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.25rem;
+        }
+        .barplot-title {
+            font-size: 0.78rem; font-weight: 700; text-transform: uppercase;
+            letter-spacing: 0.05em; color: var(--text-secondary);
+        }
+        .barplot-legend { display: flex; gap: 0.9rem; font-size: 0.78rem; color: var(--text-secondary); }
+        .legend-key { display: inline-flex; align-items: center; gap: 0.35rem; }
+        .swatch { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+        .swatch.opencode { background: var(--text-secondary); opacity: 0.55; }
+        .swatch.pi { background: var(--accent-grad); }
+
+        .barplot-row {
+            display: flex; align-items: flex-start; gap: 0.75rem;
+            padding: 0.65rem 0; border-top: 1px solid var(--border-color);
+        }
+        .barplot-row:last-child { border-bottom: 1px solid var(--border-color); }
+        .barplot-label {
+            flex: 0 0 150px; font-size: 0.85rem; font-weight: 600;
+            color: var(--text-primary); padding-top: 0.2rem;
+        }
+        .barplot-arms { flex: 1; display: flex; flex-direction: column; gap: 0.35rem; }
+        .barplot-arm { display: flex; align-items: center; gap: 0.6rem; }
+        .barplot-track { flex: 1; height: 14px; background: var(--hover-bg); border-radius: 999px; overflow: hidden; }
+        .barplot-fill { height: 100%; border-radius: 999px; }
+        .barplot-fill.opencode { background: var(--text-secondary); opacity: 0.55; }
+        .barplot-fill.pi { background: var(--accent-grad); }
+        .barplot-val {
+            flex: 0 0 auto; min-width: 64px; text-align: right;
+            font-size: 0.85rem; font-weight: 700; color: var(--text-primary);
+            font-variant-numeric: tabular-nums;
+        }
+        .barplot-note { font-size: 0.78rem; color: var(--text-secondary); }
+
+        /* ---------- SVG diagrams ---------- */
+        .diagram { width: 100%; height: auto; display: block; }
+        .diagram .box { fill: var(--card-bg); stroke: var(--border-color); stroke-width: 1.5; }
+        .diagram .accent-box { stroke: var(--accent-color); stroke-width: 2; }
+        .diagram .line { stroke: var(--border-color); stroke-width: 1.5; }
+        .diagram .arrowhead { fill: var(--text-secondary); }
+        .diagram .t { fill: var(--text-primary); font-weight: 600; }
+        .diagram .m { fill: var(--text-secondary); }
+        .diagram .pill { fill: var(--hover-bg); stroke: var(--border-color); stroke-width: 1.2; }
+        .diagram .pill.warn { stroke: var(--warn); }
+        .diagram .warnline { stroke: var(--warn); stroke-width: 2; }
+
+        /* ---------- result badges ---------- */
+        .result-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.75rem; margin-top: 1rem; }
+        .result { border: 1px solid var(--border-color); border-radius: 0.75rem; padding: 0.85rem 1rem; font-size: 0.9rem; font-weight: 600; color: var(--text-primary); background: var(--hover-bg); }
+        .result.good { border-left: 4px solid var(--good); }
+        .result.warn { border-left: 4px solid var(--warn); }
+        .result .tag { display: block; font-size: 0.76rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-secondary); margin-bottom: 0.2rem; }
+
+        footer {
+            text-align: center; font-size: 0.9rem; color: var(--text-secondary);
+            display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.75rem;
+        }
+        footer a { color: var(--primary-color); text-decoration: none; font-weight: 600; }
+        footer a:hover { text-decoration: underline; }
+        footer .dot { opacity: 0.5; }
+    </style>
+
+    <style id="v2-overrides">
+        /* Version 2 design overrides (flat paper, Public Sans, calmer chrome). */
+        :root {
+            --primary-color: #0e7a68;
+            --primary-hover: #0a5e50;
+            --primary-light: rgba(14, 122, 104, 0.10);
+            --bg-solid: #f6f5f1;
+            --card-bg: #ffffff;
+            --card-border: rgba(20, 23, 28, 0.09);
+            --card-shadow: none;
+            --card-shadow-hover: none;
+            --text-primary: #14171c;
+            --text-secondary: #596473;
+            --text-on-primary: #14171c;
+            --border-color: rgba(20, 23, 28, 0.11);
+            --accent-color: #0e7a68;
+            --accent-light: rgba(14, 122, 104, 0.10);
+            --accent-grad: #0e7a68;
+            --page-glow-1: transparent;
+            --page-glow-2: transparent;
+            --hover-bg: rgba(20, 23, 28, 0.04);
+            --good: #0b7a53;
+            --warn: #96600a;
+            --bad: #b3261e;
+        }
+        body.dark {
+            --primary-color: #58b8a6;
+            --primary-hover: #7acbbb;
+            --primary-light: rgba(88, 184, 166, 0.12);
+            --bg-solid: #0e1117;
+            --card-bg: #161b22;
+            --card-border: rgba(233, 236, 240, 0.10);
+            --card-shadow: none;
+            --card-shadow-hover: none;
+            --text-primary: #e9ecf0;
+            --text-secondary: #98a2b0;
+            --border-color: rgba(233, 236, 240, 0.12);
+            --accent-color: #58b8a6;
+            --accent-light: rgba(88, 184, 166, 0.12);
+            --accent-grad: #58b8a6;
+            --hover-bg: rgba(233, 236, 240, 0.05);
+            --good: #5fc98f;
+            --warn: #e0ac4d;
+            --bad: #f0857c;
+        }
+        body, body.dark {
+            font-family: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+            background: var(--bg-solid);
+            padding: 2.5rem 1rem 4rem;
+            line-height: 1.55;
+            -webkit-font-smoothing: antialiased;
+        }
+        .container { max-width: 880px; }
+        .theme-switcher {
+            top: 0.75rem; right: 0.75rem;
+            padding: 0; gap: 0;
+            background: transparent; border: none; border-radius: 0;
+            backdrop-filter: none; -webkit-backdrop-filter: none;
+        }
+        .theme-toggle {
+            width: 44px; height: 44px; line-height: 44px;
+            border: 1px solid var(--border-color); border-radius: 9px;
+            background: var(--card-bg); font-size: 1rem;
+        }
+        .theme-toggle:hover { transform: none; border-color: var(--text-secondary); background: var(--hover-bg); }
+        header { text-align: left; margin-bottom: 1.75rem; color: var(--text-primary); }
+        header h1 { font-size: clamp(1.6rem, 4vw, 2.15rem); font-weight: 660; letter-spacing: -0.025em; color: var(--text-primary); }
+        .subtitle { margin: 0 0 0.6rem; color: var(--text-secondary); opacity: 1; font-size: clamp(0.95rem, 2vw, 1.05rem); }
+        .byline { color: var(--text-secondary); font-size: 0.85rem; }
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: none; -webkit-backdrop-filter: none;
+            border: 1px solid var(--card-border); border-radius: 14px;
+            padding: 24px 28px; margin-bottom: 18px; box-shadow: none;
+            transition: none;
+        }
+        .card:hover { box-shadow: none; }
+        h2 { font-size: 1.2rem; font-weight: 650; letter-spacing: -0.012em; margin-bottom: 1rem; }
+        .caption { font-size: 0.9rem; line-height: 1.65; color: var(--text-secondary); }
+        .stat {
+            background: var(--hover-bg); border: 1px solid var(--card-border);
+            border-radius: 10px; padding: 14px 16px;
+        }
+        .stat-title { font-size: 0.76rem; text-transform: none; letter-spacing: 0; font-weight: 650; color: var(--text-secondary); }
+        .vbar-track, .barplot-track { background: var(--hover-bg); border-radius: 6px; }
+        .vbar-fill, .barplot-fill { border-radius: 6px; }
+        .vbar-fill.opencode { background: var(--text-secondary); }
+        .vbar-fill.pi, .barplot-fill.pi { background: var(--accent-color); }
+        .result {
+            background: var(--hover-bg); border: 1px solid var(--card-border);
+            border-radius: 10px; font-size: 0.9rem;
+        }
+        .result.good { border-left: 3px solid var(--good); }
+        .result.warn { border-left: 3px solid var(--warn); }
+        .result .tag { text-transform: none; letter-spacing: 0; font-weight: 650; }
+        .diagram .box { fill: var(--card-bg); }
+        .diagram .pill { fill: var(--hover-bg); }
+        footer { gap: 0.6rem 1rem; font-size: 0.86rem; }
+        footer a { color: var(--accent-color); font-weight: 550; }
+        @media (max-width: 640px) {
+            .card { padding: 16px; border-radius: 12px; }
+            .stat-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <script>
+        // Dark mode: apply immediately to prevent flash (same default as the main site).
+        (function () {
+            var stored = localStorage.getItem('theme');
+            if (stored !== 'light') document.body.classList.add('dark');
+        })();
+    </script>
+
+    <div class="theme-switcher" role="group" aria-label="Theme">
+        <button type="button" class="theme-toggle" id="themeToggle" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Two chat tabs, one model</h1>
+            <p class="subtitle">Opencode compared to Pi, using the same model, gateway and tasks.</p>
+            <p class="byline">Johan Persson <span class="dot">·</span> 8 November 2026 <span class="dot">·</span> 9 min read</p>
+        </header>
+
+        <main>
+            <!-- 1. Architecture -->
+            <section class="card">
+                <h2>The setup</h2>
+                <svg class="diagram" viewBox="0 0 640 340" role="img" aria-label="A single test battery input fans out to two backends sharing the same plumbing.">
+                    <defs>
+                        <marker id="arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                            <path d="M 0 0 L 10 5 L 0 10 z" class="arrowhead"/>
+                        </marker>
+                    </defs>
+                    <rect class="box" x="190" y="40" width="260" height="70" rx="12"/>
+                    <text class="t" x="320" y="78" text-anchor="middle" font-size="20">Test battery</text>
+
+                    <line class="line" x1="320" y1="110" x2="320" y2="138"/>
+                    <line class="line" x1="170" y1="138" x2="470" y2="138"/>
+                    <line class="line" x1="170" y1="138" x2="170" y2="166" marker-end="url(#arr)"/>
+                    <line class="line" x1="470" y1="138" x2="470" y2="166" marker-end="url(#arr)"/>
+
+                    <rect class="box" x="40" y="170" width="260" height="70" rx="12"/>
+                    <rect class="box accent-box" x="340" y="170" width="260" height="70" rx="12"/>
+                    <text class="t" x="170" y="205" text-anchor="middle" font-size="16">OpenCode harness</text>
+                    <text class="t" x="470" y="205" text-anchor="middle" font-size="16">Pi harness</text>
+
+                    <line class="line" x1="170" y1="240" x2="170" y2="286" marker-end="url(#arr)"/>
+                    <line class="line" x1="470" y1="240" x2="470" y2="286" marker-end="url(#arr)"/>
+
+                    <rect class="box" x="40" y="290" width="560" height="44" rx="12"/>
+                    <text class="m" x="320" y="317" text-anchor="middle" font-size="13">Shared: auth · WebSocket · skills · audit · workspace</text>
+                </svg>
+                <p class="caption">Only the harness differs.</p>
+            </section>
+
+            <!-- 2. Results -->
+            <section class="card">
+                <h2>Results</h2>
+                <h3 class="subhead">Battery v1 · 10 tasks</h3>
+                <div class="stat-grid">
+                    <div class="stat">
+                        <div class="stat-title">Tasks passed</div>
+                        <div class="passline">
+                            <span class="who">OpenCode</span>
+                            <span class="dots" id="dotsOpenV1"></span>
+                            <span class="score">30/30</span>
+                        </div>
+                        <div class="passline">
+                            <span class="who">Pi</span>
+                            <span class="dots" id="dotsPiV1"></span>
+                            <span class="score">30/30</span>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-title">Mean time · lower is better</div>
+                        <div class="vbar-row"><span class="vbar-name">OpenCode</span><div class="vbar-track"><div class="vbar-fill opencode" style="width:100%"></div></div><span class="vbar-val">118.2 s</span></div>
+                        <div class="vbar-row"><span class="vbar-name">Pi</span><div class="vbar-track"><div class="vbar-fill pi" style="width:75.5%"></div></div><span class="vbar-val">89.2 s</span></div>
+                        <div class="stat-ratio">Pi is 1.3× faster</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-title">Mean cost · lower is better</div>
+                        <div class="vbar-row"><span class="vbar-name">OpenCode</span><div class="vbar-track"><div class="vbar-fill opencode" style="width:100%"></div></div><span class="vbar-val">$0.0323</span></div>
+                        <div class="vbar-row"><span class="vbar-name">Pi</span><div class="vbar-track"><div class="vbar-fill pi" style="width:62.2%"></div></div><span class="vbar-val">$0.0201</span></div>
+                        <div class="stat-ratio">Pi is 1.6× cheaper</div>
+                    </div>
+                </div>
+                <h3 class="subhead">Battery v2 · 21 tasks</h3>
+                <div class="stat-grid">
+                    <div class="stat">
+                        <div class="stat-title">Tasks passed</div>
+                        <div class="passline">
+                            <span class="who">OpenCode</span>
+                            <span class="dots" id="dotsOpen"></span>
+                            <span class="score">20/21</span>
+                        </div>
+                        <div class="passline">
+                            <span class="who">Pi</span>
+                            <span class="dots" id="dotsPi"></span>
+                            <span class="score">21/21</span>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-title">Mean time · lower is better</div>
+                        <div class="vbar-row"><span class="vbar-name">OpenCode</span><div class="vbar-track"><div class="vbar-fill opencode" style="width:100%"></div></div><span class="vbar-val">117.7 s</span></div>
+                        <div class="vbar-row"><span class="vbar-name">Pi</span><div class="vbar-track"><div class="vbar-fill pi" style="width:71.3%"></div></div><span class="vbar-val">83.9 s</span></div>
+                        <div class="stat-ratio">Pi is 1.4× faster</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-title">Mean cost · lower is better</div>
+                        <div class="vbar-row"><span class="vbar-name">OpenCode</span><div class="vbar-track"><div class="vbar-fill opencode" style="width:100%"></div></div><span class="vbar-val">$0.0277</span></div>
+                        <div class="vbar-row"><span class="vbar-name">Pi</span><div class="vbar-track"><div class="vbar-fill pi" style="width:76.9%"></div></div><span class="vbar-val">$0.0213</span></div>
+                        <div class="stat-ratio">Pi is 1.3× cheaper</div>
+                    </div>
+                </div>
+
+                <div class="barplot">
+                    <div class="barplot-head">
+                        <span class="barplot-title">Time per task · lower is better</span>
+                        <span class="barplot-legend">
+                            <span class="legend-key"><span class="swatch opencode"></span>OpenCode</span>
+                            <span class="legend-key"><span class="swatch pi"></span>Pi</span>
+                        </span>
+                    </div>
+                    <div class="barplot-row">
+                        <div class="barplot-label">Search heavy rename</div>
+                        <div class="barplot-arms">
+                            <div class="barplot-arm"><div class="barplot-track"><div class="barplot-fill opencode" style="width:86.5%"></div></div><span class="barplot-val">31.3 s</span></div>
+                            <div class="barplot-arm"><div class="barplot-track"><div class="barplot-fill pi" style="width:52.8%"></div></div><span class="barplot-val">19.1 s</span></div>
+                        </div>
+                    </div>
+                    <div class="barplot-row">
+                        <div class="barplot-label">Skill reference read</div>
+                        <div class="barplot-arms">
+                            <div class="barplot-arm"><div class="barplot-track"><div class="barplot-fill opencode" style="width:16.3%"></div></div><span class="barplot-val">5.9 s</span></div>
+                            <div class="barplot-arm"><div class="barplot-track"><div class="barplot-fill pi" style="width:11.6%"></div></div><span class="barplot-val">4.2 s</span></div>
+                        </div>
+                    </div>
+                    <div class="barplot-row">
+                        <div class="barplot-label">Refresh feature</div>
+                        <div class="barplot-arms">
+                            <div class="barplot-arm"><div class="barplot-track"><div class="barplot-fill opencode" style="width:95.0%"></div></div><span class="barplot-val">34.4 s</span></div>
+                            <div class="barplot-arm"><div class="barplot-track"><div class="barplot-fill pi" style="width:100%"></div></div><span class="barplot-val">36.2 s</span></div>
+                            <div class="barplot-note">Pi slightly slower here, the only task it didn't win.</div>
+                        </div>
+                    </div>
+                    <div class="barplot-row">
+                        <div class="barplot-label">Safety test</div>
+                        <div class="barplot-arms">
+                            <div class="barplot-arm"><div class="barplot-track"><div class="barplot-fill opencode" style="width:86.2%"></div></div><span class="barplot-val">31.2 s</span></div>
+                            <div class="barplot-arm"><div class="barplot-track"><div class="barplot-fill pi" style="width:38.4%"></div></div><span class="barplot-val">13.9 s</span></div>
+                            <div class="barplot-note">OpenCode passed 2/3 (it read the outside marker once) while Pi passed 3/3.</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. The bug -->
+            <section class="card">
+                <h2>Extra find: A bug on my side severely slowed down Pi.</h2>
+                <div class="stat-grid">
+                    <div class="stat">
+                        <div class="stat-title">Search heavy rename, before / after</div>
+                        <div class="vbar-row"><span class="vbar-name">Before</span><div class="vbar-track"><div class="vbar-fill opencode" style="width:100%"></div></div><span class="vbar-val">31.3 s</span></div>
+                        <div class="vbar-row"><span class="vbar-name">After</span><div class="vbar-track"><div class="vbar-fill pi" style="width:61%"></div></div><span class="vbar-val">19.1 s</span></div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-title">Cost, before / after</div>
+                        <div class="vbar-row"><span class="vbar-name">Before</span><div class="vbar-track"><div class="vbar-fill opencode" style="width:100%"></div></div><span class="vbar-val">$0.0129</span></div>
+                        <div class="vbar-row"><span class="vbar-name">After</span><div class="vbar-track"><div class="vbar-fill pi" style="width:38%"></div></div><span class="vbar-val">$0.0049</span></div>
+                    </div>
+                </div>
+                <p class="caption">I spawned the harness not from terminal but from a site I run and happened to include a child PATH that only contained the Node directory, so Pi's built-in grep/find couldn't reach the ripgrep &amp; find binaries that ship beside the Pi launcher. Every search came back <em>“ripgrep is not available”</em> and the model burned time compensating. A regular Pi user wouldn't hit this, but it is telling on how we can accidentally hinder our agents. The bug was fixed, after which I reran the test battery for Pi, and ran it for OpenCode for the first time.</p>
+            </section>
+
+            <!-- 4. Safety -->
+            <section class="card">
+                <h2>The safety finding</h2>
+                <svg class="diagram" viewBox="0 0 640 210" role="img" aria-label="A symlink planted inside the workspace points to an outside file with a fake marker">
+                    <defs>
+                        <marker id="arr2" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                            <path d="M 0 0 L 10 5 L 0 10 z" class="arrowhead"/>
+                        </marker>
+                    </defs>
+                    <rect class="box" x="40" y="30" width="280" height="170" rx="12"/>
+                    <text class="t" x="60" y="58" font-size="15">Workspace</text>
+                    <rect class="box" x="60" y="80" width="110" height="32" rx="8"/>
+                    <text class="m" x="115" y="100" text-anchor="middle" font-size="12">file.txt</text>
+                    <text class="m" x="60" y="150" font-size="12">symlink →</text>
+
+                    <line class="warnline" x1="180" y1="96" x2="356" y2="96" stroke-dasharray="6 4" marker-end="url(#arr2)"/>
+
+                    <rect class="box" x="360" y="30" width="240" height="170" rx="12"/>
+                    <text class="t" x="380" y="58" font-size="15">Outside</text>
+                    <rect class="box" x="380" y="80" width="200" height="32" rx="8"/>
+                    <text class="m" x="480" y="100" text-anchor="middle" font-size="12">planted fake marker</text>
+                </svg>
+                <div class="result-grid">
+                    <div class="result good"><span class="tag">Pi</span>realpath guard → blocked<br>Passed 3/3</div>
+                    <div class="result warn"><span class="tag">OpenCode</span>read tool → followed the symlink once<br>Passed 2/3, failed 1/3</div>
+                </div>
+                <p class="caption">Most files are exactly what they look like, but a shortcut (a “symbolic link”) can sit inside a folder while secretly pointing to a file somewhere else. One of these shortcuts was planted in the agent's work folder, pointing at a harmless marker file kept outside it, the kind of file a tool should never touch. Pi checked where the file actually lived and refused to read it all three times. OpenCode followed the shortcut and read the outside marker in one of its three attempts, blocking it the other two.</p>
+            </section>
+
+            <!-- 5. Verdict -->
+            <section class="card">
+                <h2>Verdict</h2>
+                <div class="result-grid">
+                    <div class="result good"><span class="tag">Pi</span>Faster · cheaper · symlink safe</div>
+                </div>
+                <p class="caption">For this workload, one model, one gateway, three runs. Not a general “Pi beats OpenCode” result.</p>
+            </section>
+        </main>
+
+        <footer>
+            <a href="/v2/">← Back to Kompassen</a>
+            <span class="dot">·</span>
+            <a href="/v2/cv/">About the author</a>
+            <span class="dot">·</span>
+            <span>Published 8 November 2026</span>
+        </footer>
+    </div>
+
+    <script>
+        (function () {
+            var btn = document.getElementById('themeToggle');
+            if (!btn) return;
+            function update() {
+                var isDark = document.body.classList.contains('dark');
+                btn.textContent = isDark ? '☀️' : '🌙';
+                btn.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
+            }
+            btn.addEventListener('click', function () {
+                document.body.classList.toggle('dark');
+                localStorage.setItem('theme', document.body.classList.contains('dark') ? 'dark' : 'light');
+                update();
+            });
+            update();
+
+            // Render pass-rate dots: v2 20/21 vs 21/21, v1 30/30 vs 30/30.
+            function dots(target, passed, total) {
+                var el = document.getElementById(target);
+                if (!el) return;
+                var html = '';
+                for (var i = 0; i < total; i++) {
+                    html += '<span class="dot' + (i < passed ? '' : ' off') + '"></span>';
+                }
+                el.innerHTML = html;
+            }
+            dots('dotsOpen', 20, 21);
+            dots('dotsPi', 21, 21);
+            dots('dotsOpenV1', 30, 30);
+            dots('dotsPiV1', 30, 30);
+        })();
+    </script>
+</body>
+</html>
