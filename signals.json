@@ -1,41 +1,41 @@
 {
-  "date": "2026-12-22",
-  "timestamp": "2026-12-22T16:56:24Z",
+  "date": "2026-12-23",
+  "timestamp": "2026-12-23T16:41:17Z",
   "signals": {
     "Oil Brent": 0.0,
-    "Gold": -0.7542,
-    "Silver": -0.7929,
-    "Copper": -0.7837,
-    "Aluminium": -0.6836,
+    "Gold": -0.7699,
+    "Silver": -0.7975,
+    "Copper": -0.786,
+    "Aluminium": -0.8064,
     "Cocoa": 0.0,
     "Cotton": 0.7823,
     "Coffee": 0.0,
-    "Natural Gas": 0.681,
-    "Sugar": 0.0
+    "Natural Gas": 0.0,
+    "Sugar": 0.3764
   },
   "signals_low_risk": {
     "Oil Brent": 0.0,
-    "Gold": -0.4489,
-    "Silver": -0.4446,
-    "Copper": -0.7091,
-    "Aluminium": -0.5555,
+    "Gold": -0.4748,
+    "Silver": -0.4548,
+    "Copper": -0.7176,
+    "Aluminium": -0.6321,
     "Cocoa": 0.0,
-    "Cotton": 0.7479,
+    "Cotton": 0.7501,
     "Coffee": 0.0,
-    "Natural Gas": 0.6651,
-    "Sugar": 0.0
+    "Natural Gas": 0.0,
+    "Sugar": 0.3285
   },
   "as_of": {
-    "Oil Brent": "2026-12-22",
-    "Gold": "2026-12-22",
-    "Silver": "2026-12-22",
-    "Copper": "2026-12-22",
-    "Aluminium": "2026-12-22",
-    "Cocoa": "2026-12-22",
-    "Cotton": "2026-12-22",
-    "Coffee": "2026-12-22",
-    "Natural Gas": "2026-12-22",
-    "Sugar": "2026-12-22"
+    "Oil Brent": "2026-12-23",
+    "Gold": "2026-12-23",
+    "Silver": "2026-12-23",
+    "Copper": "2026-12-23",
+    "Aluminium": "2026-12-23",
+    "Cocoa": "2026-12-23",
+    "Cotton": "2026-12-23",
+    "Coffee": "2026-12-23",
+    "Natural Gas": "2026-12-23",
+    "Sugar": "2026-12-23"
   },
   "market_open": {
     "Oil Brent": true,
@@ -52,14 +52,14 @@
   "market_closed": [],
   "signals_experimental": {
     "Oil Brent": 0.0,
-    "Gold": -0.2178,
-    "Silver": -0.2721,
-    "Copper": -0.2522,
-    "Aluminium": -0.0922,
+    "Gold": -0.2496,
+    "Silver": -0.2823,
+    "Copper": -0.2572,
+    "Aluminium": -0.3028,
     "Cocoa": 0.0,
     "Cotton": 0.5243,
     "Coffee": 0.0,
-    "Natural Gas": 0.3344,
+    "Natural Gas": 0.0,
     "Sugar": 0.0
   }
 }

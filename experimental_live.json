@@ -1,16 +1,16 @@
 {
-  "live_accuracy": 55.1,
-  "live_portfolio_value": 136.12,
-  "live_annualized_return_pct": 98.9,
-  "live_days": 113,
-  "live_total_predictions": 604,
+  "live_accuracy": 55.6,
+  "live_portfolio_value": 136.79,
+  "live_annualized_return_pct": 99.9,
+  "live_days": 114,
+  "live_total_predictions": 592,
   "live_date": "2026-07-20",
   "long_only": {
-    "live_accuracy": 54.4,
-    "live_portfolio_value": 130.82,
-    "live_annualized_return_pct": 82.0,
+    "live_accuracy": 54.5,
+    "live_portfolio_value": 131.24,
+    "live_annualized_return_pct": 83.4,
     "live_days": 113,
-    "live_total_predictions": 371,
+    "live_total_predictions": 356,
     "live_date": "2026-07-20"
   }
 }
