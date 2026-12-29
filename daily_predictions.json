@@ -437810,7 +437810,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.802,
         "Coffee": 0.6746,
-        "Natural Gas": 0.493,
+        "Natural Gas": 0.4931,
         "Sugar": -0.712
       },
       "actuals": {
@@ -437834,7 +437834,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.802,
         "Coffee": 0.7358,
-        "Natural Gas": 0.7701,
+        "Natural Gas": 0.7702,
         "Sugar": 0.723
       },
       "market_open": {
@@ -437873,7 +437873,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.802,
         "Coffee": 0.7358,
-        "Natural Gas": 0.7347,
+        "Natural Gas": 0.7348,
         "Sugar": -0.726
       },
       "predictions_low_risk": {
@@ -437885,7 +437885,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.802,
         "Coffee": 0.677,
-        "Natural Gas": 0.4966,
+        "Natural Gas": 0.4967,
         "Sugar": -0.7175
       },
       "actuals": {
@@ -437909,7 +437909,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.802,
         "Coffee": 0.7358,
-        "Natural Gas": 0.7688,
+        "Natural Gas": 0.7689,
         "Sugar": 0.726
       },
       "market_open": {
@@ -437948,7 +437948,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.802,
         "Coffee": 0.7358,
-        "Natural Gas": 0.7179,
+        "Natural Gas": 0.7182,
         "Sugar": -0.7382
       },
       "predictions_low_risk": {
@@ -437960,7 +437960,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.802,
         "Coffee": 0.6778,
-        "Natural Gas": 0.4991,
+        "Natural Gas": 0.4993,
         "Sugar": -0.7299
       },
       "actuals": {
@@ -437984,7 +437984,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.802,
         "Coffee": 0.7358,
-        "Natural Gas": 0.7651,
+        "Natural Gas": 0.7654,
         "Sugar": 0.7382
       },
       "market_open": {
@@ -438023,7 +438023,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.802,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3428,
+        "Natural Gas": 0.3427,
         "Sugar": -0.7244
       },
       "predictions_low_risk": {
@@ -438035,7 +438035,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.802,
         "Coffee": 0.6735,
-        "Natural Gas": 0.242,
+        "Natural Gas": 0.2419,
         "Sugar": -0.708
       },
       "actuals": {
@@ -438059,7 +438059,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.802,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3583,
+        "Natural Gas": 0.3582,
         "Sugar": 0.7244
       },
       "market_open": {
@@ -438098,7 +438098,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.822,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3448,
+        "Natural Gas": 0.3446,
         "Sugar": -0.7142
       },
       "predictions_low_risk": {
@@ -438110,7 +438110,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.822,
         "Coffee": 0.6739,
-        "Natural Gas": 0.2484,
+        "Natural Gas": 0.2483,
         "Sugar": -0.6964
       },
       "actuals": {
@@ -438134,7 +438134,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.822,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3604,
+        "Natural Gas": 0.3602,
         "Sugar": 0.7142
       },
       "market_open": {
@@ -438173,7 +438173,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8206,
         "Coffee": 0.7358,
-        "Natural Gas": 0.343,
+        "Natural Gas": 0.3429,
         "Sugar": -0.7078
       },
       "predictions_low_risk": {
@@ -438185,7 +438185,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8206,
         "Coffee": 0.6763,
-        "Natural Gas": 0.2469,
+        "Natural Gas": 0.2468,
         "Sugar": -0.6899
       },
       "actuals": {
@@ -438209,7 +438209,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.8206,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3584,
+        "Natural Gas": 0.3583,
         "Sugar": 0.7078
       },
       "market_open": {
@@ -438248,7 +438248,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8201,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3521,
+        "Natural Gas": 0.3518,
         "Sugar": -0.6935
       },
       "predictions_low_risk": {
@@ -438260,7 +438260,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8201,
         "Coffee": 0.6537,
-        "Natural Gas": 0.2514,
+        "Natural Gas": 0.2512,
         "Sugar": -0.6734
       },
       "actuals": {
@@ -438284,7 +438284,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.8201,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3625,
+        "Natural Gas": 0.3622,
         "Sugar": 0.6935
       },
       "market_open": {
@@ -438323,7 +438323,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8188,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3627,
+        "Natural Gas": 0.3622,
         "Sugar": -0.7048
       },
       "predictions_low_risk": {
@@ -438335,7 +438335,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8188,
         "Coffee": 0.6205,
-        "Natural Gas": 0.2592,
+        "Natural Gas": 0.2588,
         "Sugar": -0.6872
       },
       "actuals": {
@@ -438359,7 +438359,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.8188,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3663,
+        "Natural Gas": 0.3658,
         "Sugar": 0.7048
       },
       "market_open": {
@@ -438398,7 +438398,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8185,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3688,
+        "Natural Gas": 0.3681,
         "Sugar": -0.7013
       },
       "predictions_low_risk": {
@@ -438410,7 +438410,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8185,
         "Coffee": 0.6203,
-        "Natural Gas": 0.2634,
+        "Natural Gas": 0.2629,
         "Sugar": -0.6789
       },
       "actuals": {
@@ -438434,7 +438434,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.8185,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3708,
+        "Natural Gas": 0.3701,
         "Sugar": 0.7013
       },
       "market_open": {
@@ -438473,7 +438473,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8189,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3682,
+        "Natural Gas": 0.3675,
         "Sugar": -0.6817
       },
       "predictions_low_risk": {
@@ -438485,7 +438485,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8189,
         "Coffee": 0.6218,
-        "Natural Gas": 0.2573,
+        "Natural Gas": 0.2568,
         "Sugar": -0.655
       },
       "actuals": {
@@ -438509,7 +438509,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.8189,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3702,
+        "Natural Gas": 0.3695,
         "Sugar": 0.6817
       },
       "market_open": {
@@ -438548,7 +438548,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8195,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3733,
+        "Natural Gas": 0.3725,
         "Sugar": -0.6863
       },
       "predictions_low_risk": {
@@ -438560,7 +438560,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8195,
         "Coffee": 0.622,
-        "Natural Gas": 0.2553,
+        "Natural Gas": 0.2547,
         "Sugar": -0.6578
       },
       "actuals": {
@@ -438584,7 +438584,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.8195,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3733,
+        "Natural Gas": 0.3725,
         "Sugar": 0.6863
       },
       "market_open": {
@@ -438623,7 +438623,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8202,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3699,
+        "Natural Gas": 0.3692,
         "Sugar": -0.6803
       },
       "predictions_low_risk": {
@@ -438635,7 +438635,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8202,
         "Coffee": 0.6102,
-        "Natural Gas": 0.2584,
+        "Natural Gas": 0.2579,
         "Sugar": -0.6523
       },
       "actuals": {
@@ -438659,7 +438659,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.8202,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3703,
+        "Natural Gas": 0.3696,
         "Sugar": 0.6803
       },
       "market_open": {
@@ -438698,7 +438698,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8197,
         "Coffee": 0.7592,
-        "Natural Gas": 0.3717,
+        "Natural Gas": 0.3709,
         "Sugar": -0.696
       },
       "predictions_low_risk": {
@@ -438710,7 +438710,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8197,
         "Coffee": 0.6295,
-        "Natural Gas": 0.2566,
+        "Natural Gas": 0.2561,
         "Sugar": -0.6704
       },
       "actuals": {
@@ -438734,7 +438734,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.8197,
         "Coffee": 0.7592,
-        "Natural Gas": 0.3717,
+        "Natural Gas": 0.3709,
         "Sugar": 0.696
       },
       "market_open": {
@@ -438773,7 +438773,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8197,
         "Coffee": 0.7563,
-        "Natural Gas": 0.3697,
+        "Natural Gas": 0.369,
         "Sugar": -0.6801
       },
       "predictions_low_risk": {
@@ -438785,7 +438785,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8197,
         "Coffee": 0.6246,
-        "Natural Gas": 0.2554,
+        "Natural Gas": 0.255,
         "Sugar": -0.6632
       },
       "actuals": {
@@ -438809,7 +438809,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.8197,
         "Coffee": 0.7563,
-        "Natural Gas": 0.3697,
+        "Natural Gas": 0.369,
         "Sugar": 0.6801
       },
       "market_open": {
@@ -438848,7 +438848,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8191,
         "Coffee": 0.7973,
-        "Natural Gas": 0.3669,
+        "Natural Gas": 0.3664,
         "Sugar": -0.668
       },
       "predictions_low_risk": {
@@ -438860,7 +438860,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8191,
         "Coffee": 0.6613,
-        "Natural Gas": 0.254,
+        "Natural Gas": 0.2537,
         "Sugar": -0.6498
       },
       "actuals": {
@@ -438884,7 +438884,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.8191,
         "Coffee": 0.7973,
-        "Natural Gas": 0.3669,
+        "Natural Gas": 0.3664,
         "Sugar": 0.668
       },
       "market_open": {
@@ -438923,7 +438923,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8184,
         "Coffee": 0.7972,
-        "Natural Gas": 0.3606,
+        "Natural Gas": 0.3604,
         "Sugar": -0.6827
       },
       "predictions_low_risk": {
@@ -438935,7 +438935,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8184,
         "Coffee": 0.6623,
-        "Natural Gas": 0.2516,
+        "Natural Gas": 0.2514,
         "Sugar": -0.6713
       },
       "actuals": {
@@ -438959,7 +438959,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.8184,
         "Coffee": 0.7972,
-        "Natural Gas": 0.3606,
+        "Natural Gas": 0.3604,
         "Sugar": 0.6827
       },
       "market_open": {
@@ -438998,7 +438998,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8189,
         "Coffee": 0.7951,
-        "Natural Gas": 0.3669,
+        "Natural Gas": 0.3664,
         "Sugar": -0.6895
       },
       "predictions_low_risk": {
@@ -439010,7 +439010,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8189,
         "Coffee": 0.6551,
-        "Natural Gas": 0.2563,
+        "Natural Gas": 0.2559,
         "Sugar": -0.6789
       },
       "actuals": {
@@ -439034,7 +439034,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.8189,
         "Coffee": 0.7951,
-        "Natural Gas": 0.3669,
+        "Natural Gas": 0.3664,
         "Sugar": 0.6895
       },
       "market_open": {
@@ -439073,7 +439073,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8179,
         "Coffee": 0.7932,
-        "Natural Gas": 0.3636,
+        "Natural Gas": 0.363,
         "Sugar": -0.7001
       },
       "predictions_low_risk": {
@@ -439085,7 +439085,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8179,
         "Coffee": 0.6476,
-        "Natural Gas": 0.2588,
+        "Natural Gas": 0.2584,
         "Sugar": -0.6968
       },
       "actuals": {
@@ -439109,7 +439109,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.8179,
         "Coffee": 0.7932,
-        "Natural Gas": 0.3678,
+        "Natural Gas": 0.3672,
         "Sugar": 0.7001
       },
       "market_open": {
@@ -439148,7 +439148,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8177,
         "Coffee": 0.7843,
-        "Natural Gas": 0.3625,
+        "Natural Gas": 0.362,
         "Sugar": -0.7087
       },
       "predictions_low_risk": {
@@ -439160,7 +439160,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8177,
         "Coffee": 0.6425,
-        "Natural Gas": 0.2611,
+        "Natural Gas": 0.2607,
         "Sugar": -0.7087
       },
       "actuals": {
@@ -439184,7 +439184,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.8177,
         "Coffee": 0.7843,
-        "Natural Gas": 0.3665,
+        "Natural Gas": 0.366,
         "Sugar": 0.7087
       },
       "market_open": {
@@ -439223,7 +439223,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8174,
         "Coffee": 0.7821,
-        "Natural Gas": 0.3709,
+        "Natural Gas": 0.3702,
         "Sugar": -0.7144
       },
       "predictions_low_risk": {
@@ -439235,7 +439235,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.8174,
         "Coffee": 0.6302,
-        "Natural Gas": 0.2637,
+        "Natural Gas": 0.2632,
         "Sugar": -0.7144
       },
       "actuals": {
@@ -439259,7 +439259,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.8174,
         "Coffee": 0.7821,
-        "Natural Gas": 0.3709,
+        "Natural Gas": 0.3702,
         "Sugar": 0.7144
       },
       "market_open": {
@@ -439298,7 +439298,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.802,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3685,
+        "Natural Gas": 0.3679,
         "Sugar": -0.7054
       },
       "predictions_low_risk": {
@@ -439310,7 +439310,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.802,
         "Coffee": 0.5934,
-        "Natural Gas": 0.2625,
+        "Natural Gas": 0.2621,
         "Sugar": -0.7054
       },
       "actuals": {
@@ -439334,7 +439334,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.802,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3685,
+        "Natural Gas": 0.3679,
         "Sugar": 0.7054
       },
       "market_open": {
@@ -439373,7 +439373,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.802,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3713,
+        "Natural Gas": 0.3706,
         "Sugar": -0.7001
       },
       "predictions_low_risk": {
@@ -439385,7 +439385,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.802,
         "Coffee": 0.5874,
-        "Natural Gas": 0.2648,
+        "Natural Gas": 0.2643,
         "Sugar": -0.7001
       },
       "actuals": {
@@ -439409,7 +439409,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.802,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3713,
+        "Natural Gas": 0.3706,
         "Sugar": 0.7001
       },
       "market_open": {
@@ -439448,7 +439448,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.802,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3728,
+        "Natural Gas": 0.372,
         "Sugar": -0.6943
       },
       "predictions_low_risk": {
@@ -439460,7 +439460,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.802,
         "Coffee": 0.5864,
-        "Natural Gas": 0.2652,
+        "Natural Gas": 0.2647,
         "Sugar": -0.6943
       },
       "actuals": {
@@ -439484,7 +439484,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.802,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3728,
+        "Natural Gas": 0.372,
         "Sugar": 0.6943
       },
       "market_open": {
@@ -439523,7 +439523,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.802,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3685,
+        "Natural Gas": 0.3679,
         "Sugar": -0.7089
       },
       "predictions_low_risk": {
@@ -439535,7 +439535,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.802,
         "Coffee": 0.5902,
-        "Natural Gas": 0.2623,
+        "Natural Gas": 0.2619,
         "Sugar": -0.7089
       },
       "actuals": {
@@ -439559,7 +439559,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.802,
         "Coffee": 0.7358,
-        "Natural Gas": 0.3685,
+        "Natural Gas": 0.3679,
         "Sugar": 0.7089
       },
       "market_open": {
@@ -439598,7 +439598,7 @@
         "Cocoa": 0.3829,
         "Cotton": -0.8105,
         "Coffee": 0.0,
-        "Natural Gas": 0.3975,
+        "Natural Gas": 0.3977,
         "Sugar": -0.8889
       },
       "predictions_low_risk": {
@@ -439610,7 +439610,7 @@
         "Cocoa": 0.2671,
         "Cotton": -0.8105,
         "Coffee": 0.0,
-        "Natural Gas": 0.3068,
+        "Natural Gas": 0.307,
         "Sugar": -0.8889
       },
       "actuals": {
@@ -439634,7 +439634,7 @@
         "Cocoa": 0.5927,
         "Cotton": 0.8105,
         "Coffee": 0.0,
-        "Natural Gas": 0.3975,
+        "Natural Gas": 0.3977,
         "Sugar": 0.8889
       },
       "market_open": {
@@ -439673,7 +439673,7 @@
         "Cocoa": 0.3783,
         "Cotton": -0.8105,
         "Coffee": 0.0,
-        "Natural Gas": 0.3992,
+        "Natural Gas": 0.3993,
         "Sugar": -0.8927
       },
       "predictions_low_risk": {
@@ -439685,7 +439685,7 @@
         "Cocoa": 0.2669,
         "Cotton": -0.8065,
         "Coffee": 0.0,
-        "Natural Gas": 0.3061,
+        "Natural Gas": 0.3062,
         "Sugar": -0.8927
       },
       "actuals": {
@@ -439709,7 +439709,7 @@
         "Cocoa": 0.5927,
         "Cotton": 0.8105,
         "Coffee": 0.0,
-        "Natural Gas": 0.3992,
+        "Natural Gas": 0.3993,
         "Sugar": 0.8927
       },
       "market_open": {
@@ -439748,7 +439748,7 @@
         "Cocoa": 0.3835,
         "Cotton": -0.8105,
         "Coffee": 0.0,
-        "Natural Gas": 0.3967,
+        "Natural Gas": 0.3969,
         "Sugar": -0.8953
       },
       "predictions_low_risk": {
@@ -439760,7 +439760,7 @@
         "Cocoa": 0.2651,
         "Cotton": -0.8065,
         "Coffee": 0.0,
-        "Natural Gas": 0.3157,
+        "Natural Gas": 0.3159,
         "Sugar": -0.8953
       },
       "actuals": {
@@ -439784,7 +439784,7 @@
         "Cocoa": 0.5927,
         "Cotton": 0.8105,
         "Coffee": 0.0,
-        "Natural Gas": 0.3967,
+        "Natural Gas": 0.3969,
         "Sugar": 0.8953
       },
       "market_open": {
@@ -439823,7 +439823,7 @@
         "Cocoa": 0.3823,
         "Cotton": -0.8105,
         "Coffee": 0.0,
-        "Natural Gas": 0.3967,
+        "Natural Gas": 0.397,
         "Sugar": -0.8959
       },
       "predictions_low_risk": {
@@ -439835,7 +439835,7 @@
         "Cocoa": 0.262,
         "Cotton": -0.7999,
         "Coffee": 0.0,
-        "Natural Gas": 0.3162,
+        "Natural Gas": 0.3164,
         "Sugar": -0.8959
       },
       "actuals": {
@@ -439859,7 +439859,7 @@
         "Cocoa": 0.5927,
         "Cotton": 0.8105,
         "Coffee": 0.0,
-        "Natural Gas": 0.3967,
+        "Natural Gas": 0.397,
         "Sugar": 0.8959
       },
       "market_open": {
@@ -439898,7 +439898,7 @@
         "Cocoa": 0.3766,
         "Cotton": -0.8105,
         "Coffee": 0.0,
-        "Natural Gas": 0.3994,
+        "Natural Gas": 0.3995,
         "Sugar": -0.8949
       },
       "predictions_low_risk": {
@@ -439910,7 +439910,7 @@
         "Cocoa": 0.2627,
         "Cotton": -0.7943,
         "Coffee": 0.0,
-        "Natural Gas": 0.317,
+        "Natural Gas": 0.3171,
         "Sugar": -0.8949
       },
       "actuals": {
@@ -439934,7 +439934,7 @@
         "Cocoa": 0.5927,
         "Cotton": 0.8105,
         "Coffee": 0.0,
-        "Natural Gas": 0.3994,
+        "Natural Gas": 0.3995,
         "Sugar": 0.8949
       },
       "market_open": {
@@ -439973,7 +439973,7 @@
         "Cocoa": 0.3745,
         "Cotton": -0.8105,
         "Coffee": 0.0,
-        "Natural Gas": 0.3949,
+        "Natural Gas": 0.3952,
         "Sugar": -0.8962
       },
       "predictions_low_risk": {
@@ -439985,7 +439985,7 @@
         "Cocoa": 0.2644,
         "Cotton": -0.7348,
         "Coffee": 0.0,
-        "Natural Gas": 0.3135,
+        "Natural Gas": 0.3138,
         "Sugar": -0.8962
       },
       "actuals": {
@@ -440009,7 +440009,7 @@
         "Cocoa": 0.5927,
         "Cotton": 0.8105,
         "Coffee": 0.0,
-        "Natural Gas": 0.3949,
+        "Natural Gas": 0.3952,
         "Sugar": 0.8962
       },
       "market_open": {
@@ -440048,7 +440048,7 @@
         "Cocoa": 0.3732,
         "Cotton": -0.8105,
         "Coffee": 0.0,
-        "Natural Gas": 0.3967,
+        "Natural Gas": 0.397,
         "Sugar": -0.8965
       },
       "predictions_low_risk": {
@@ -440060,7 +440060,7 @@
         "Cocoa": 0.2643,
         "Cotton": -0.7354,
         "Coffee": 0.0,
-        "Natural Gas": 0.3123,
+        "Natural Gas": 0.3125,
         "Sugar": -0.8961
       },
       "actuals": {
@@ -440084,7 +440084,7 @@
         "Cocoa": 0.5927,
         "Cotton": 0.8105,
         "Coffee": 0.0,
-        "Natural Gas": 0.3967,
+        "Natural Gas": 0.397,
         "Sugar": 0.8965
       },
       "market_open": {
@@ -440198,7 +440198,7 @@
         "Cocoa": 0.3678,
         "Cotton": -0.8105,
         "Coffee": 0.0,
-        "Natural Gas": 0.3979,
+        "Natural Gas": 0.3981,
         "Sugar": -0.89
       },
       "predictions_low_risk": {
@@ -440210,7 +440210,7 @@
         "Cocoa": 0.2585,
         "Cotton": -0.7412,
         "Coffee": 0.0,
-        "Natural Gas": 0.3135,
+        "Natural Gas": 0.3137,
         "Sugar": -0.8804
       },
       "actuals": {
@@ -440234,7 +440234,7 @@
         "Cocoa": 0.5927,
         "Cotton": 0.8105,
         "Coffee": 0.0,
-        "Natural Gas": 0.3979,
+        "Natural Gas": 0.3981,
         "Sugar": 0.89
       },
       "market_open": {
@@ -440273,7 +440273,7 @@
         "Cocoa": 0.3656,
         "Cotton": -0.8032,
         "Coffee": 0.0,
-        "Natural Gas": 0.4039,
+        "Natural Gas": 0.4038,
         "Sugar": -0.8939
       },
       "predictions_low_risk": {
@@ -440285,7 +440285,7 @@
         "Cocoa": 0.2591,
         "Cotton": -0.7322,
         "Coffee": 0.0,
-        "Natural Gas": 0.3158,
+        "Natural Gas": 0.3157,
         "Sugar": -0.8835
       },
       "actuals": {
@@ -440309,7 +440309,7 @@
         "Cocoa": 0.5936,
         "Cotton": 0.8032,
         "Coffee": 0.0,
-        "Natural Gas": 0.4039,
+        "Natural Gas": 0.4038,
         "Sugar": 0.8939
       },
       "market_open": {
@@ -440348,7 +440348,7 @@
         "Cocoa": 0.3657,
         "Cotton": -0.8032,
         "Coffee": 0.0,
-        "Natural Gas": 0.404,
+        "Natural Gas": 0.4039,
         "Sugar": -0.8939
       },
       "predictions_low_risk": {
@@ -440384,7 +440384,7 @@
         "Cocoa": 0.5936,
         "Cotton": 0.8032,
         "Coffee": 0.0,
-        "Natural Gas": 0.404,
+        "Natural Gas": 0.4039,
         "Sugar": 0.8939
       },
       "market_open": {
@@ -440423,7 +440423,7 @@
         "Cocoa": 0.3606,
         "Cotton": -0.8032,
         "Coffee": 0.0,
-        "Natural Gas": 0.4054,
+        "Natural Gas": 0.4053,
         "Sugar": -0.8911
       },
       "predictions_low_risk": {
@@ -440435,7 +440435,7 @@
         "Cocoa": 0.2569,
         "Cotton": -0.7332,
         "Coffee": 0.0,
-        "Natural Gas": 0.3166,
+        "Natural Gas": 0.3164,
         "Sugar": -0.8862
       },
       "actuals": {
@@ -440459,7 +440459,7 @@
         "Cocoa": 0.5936,
         "Cotton": 0.8032,
         "Coffee": 0.0,
-        "Natural Gas": 0.4054,
+        "Natural Gas": 0.4053,
         "Sugar": 0.8911
       },
       "market_open": {
@@ -440498,7 +440498,7 @@
         "Cocoa": 0.3606,
         "Cotton": -0.8032,
         "Coffee": 0.0,
-        "Natural Gas": 0.4066,
+        "Natural Gas": 0.4063,
         "Sugar": -0.8901
       },
       "predictions_low_risk": {
@@ -440510,7 +440510,7 @@
         "Cocoa": 0.2571,
         "Cotton": -0.7314,
         "Coffee": 0.0,
-        "Natural Gas": 0.3195,
+        "Natural Gas": 0.3194,
         "Sugar": -0.8863
       },
       "actuals": {
@@ -440534,7 +440534,7 @@
         "Cocoa": 0.5936,
         "Cotton": 0.8032,
         "Coffee": 0.0,
-        "Natural Gas": 0.4066,
+        "Natural Gas": 0.4063,
         "Sugar": 0.8901
       },
       "market_open": {
@@ -440573,7 +440573,7 @@
         "Cocoa": 0.361,
         "Cotton": -0.8032,
         "Coffee": 0.0,
-        "Natural Gas": 0.4124,
+        "Natural Gas": 0.4119,
         "Sugar": -0.8914
       },
       "predictions_low_risk": {
@@ -440585,7 +440585,7 @@
         "Cocoa": 0.2571,
         "Cotton": -0.7366,
         "Coffee": 0.0,
-        "Natural Gas": 0.317,
+        "Natural Gas": 0.3167,
         "Sugar": -0.8898
       },
       "actuals": {
@@ -440609,7 +440609,7 @@
         "Cocoa": 0.5936,
         "Cotton": 0.8032,
         "Coffee": 0.0,
-        "Natural Gas": 0.4124,
+        "Natural Gas": 0.4119,
         "Sugar": 0.8914
       },
       "market_open": {
@@ -440648,7 +440648,7 @@
         "Cocoa": 0.3611,
         "Cotton": -0.8032,
         "Coffee": 0.0,
-        "Natural Gas": 0.4128,
+        "Natural Gas": 0.4123,
         "Sugar": -0.8839
       },
       "predictions_low_risk": {
@@ -440660,7 +440660,7 @@
         "Cocoa": 0.2571,
         "Cotton": -0.7369,
         "Coffee": 0.0,
-        "Natural Gas": 0.3181,
+        "Natural Gas": 0.3177,
         "Sugar": -0.8794
       },
       "actuals": {
@@ -440684,7 +440684,7 @@
         "Cocoa": 0.5936,
         "Cotton": 0.8032,
         "Coffee": 0.0,
-        "Natural Gas": 0.4128,
+        "Natural Gas": 0.4123,
         "Sugar": 0.8839
       },
       "market_open": {
@@ -440723,7 +440723,7 @@
         "Cocoa": 0.4307,
         "Cotton": -0.8032,
         "Coffee": 0.0,
-        "Natural Gas": 0.4148,
+        "Natural Gas": 0.4142,
         "Sugar": -0.879
       },
       "predictions_low_risk": {
@@ -440735,7 +440735,7 @@
         "Cocoa": 0.2739,
         "Cotton": -0.7362,
         "Coffee": 0.0,
-        "Natural Gas": 0.319,
+        "Natural Gas": 0.3186,
         "Sugar": -0.8752
       },
       "actuals": {
@@ -440759,7 +440759,7 @@
         "Cocoa": 0.5936,
         "Cotton": 0.8032,
         "Coffee": 0.0,
-        "Natural Gas": 0.4148,
+        "Natural Gas": 0.4142,
         "Sugar": 0.879
       },
       "market_open": {
@@ -440798,7 +440798,7 @@
         "Cocoa": 0.4423,
         "Cotton": -0.8315,
         "Coffee": 0.0,
-        "Natural Gas": 0.4184,
+        "Natural Gas": 0.4176,
         "Sugar": -0.8893
       },
       "predictions_low_risk": {
@@ -440810,7 +440810,7 @@
         "Cocoa": 0.2768,
         "Cotton": -0.7621,
         "Coffee": 0.0,
-        "Natural Gas": 0.3249,
+        "Natural Gas": 0.3243,
         "Sugar": -0.8864
       },
       "actuals": {
@@ -440834,7 +440834,7 @@
         "Cocoa": 0.5936,
         "Cotton": 0.8315,
         "Coffee": 0.0,
-        "Natural Gas": 0.4184,
+        "Natural Gas": 0.4176,
         "Sugar": 0.8893
       },
       "market_open": {
@@ -440873,7 +440873,7 @@
         "Cocoa": 0.4411,
         "Cotton": -0.8308,
         "Coffee": 0.0,
-        "Natural Gas": 0.4109,
+        "Natural Gas": 0.4105,
         "Sugar": -0.8911
       },
       "predictions_low_risk": {
@@ -440885,7 +440885,7 @@
         "Cocoa": 0.2787,
         "Cotton": -0.7616,
         "Coffee": 0.0,
-        "Natural Gas": 0.3215,
+        "Natural Gas": 0.3212,
         "Sugar": -0.8911
       },
       "actuals": {
@@ -440909,7 +440909,7 @@
         "Cocoa": 0.5936,
         "Cotton": 0.8308,
         "Coffee": 0.0,
-        "Natural Gas": 0.4109,
+        "Natural Gas": 0.4105,
         "Sugar": 0.8911
       },
       "market_open": {
@@ -440948,7 +440948,7 @@
         "Cocoa": 0.4445,
         "Cotton": -0.8318,
         "Coffee": 0.0,
-        "Natural Gas": 0.412,
+        "Natural Gas": 0.4116,
         "Sugar": -0.8855
       },
       "predictions_low_risk": {
@@ -440960,7 +440960,7 @@
         "Cocoa": 0.2818,
         "Cotton": -0.7637,
         "Coffee": 0.0,
-        "Natural Gas": 0.3237,
+        "Natural Gas": 0.3233,
         "Sugar": -0.8855
       },
       "actuals": {
@@ -440984,7 +440984,7 @@
         "Cocoa": 0.5936,
         "Cotton": 0.8318,
         "Coffee": 0.0,
-        "Natural Gas": 0.412,
+        "Natural Gas": 0.4116,
         "Sugar": 0.8855
       },
       "market_open": {
@@ -441023,7 +441023,7 @@
         "Cocoa": 0.4424,
         "Cotton": -0.831,
         "Coffee": 0.0,
-        "Natural Gas": 0.4092,
+        "Natural Gas": 0.4089,
         "Sugar": -0.8866
       },
       "predictions_low_risk": {
@@ -441035,7 +441035,7 @@
         "Cocoa": 0.277,
         "Cotton": -0.7622,
         "Coffee": 0.0,
-        "Natural Gas": 0.3088,
+        "Natural Gas": 0.3086,
         "Sugar": -0.8866
       },
       "actuals": {
@@ -441059,7 +441059,7 @@
         "Cocoa": 0.5936,
         "Cotton": 0.831,
         "Coffee": 0.0,
-        "Natural Gas": 0.4092,
+        "Natural Gas": 0.4089,
         "Sugar": 0.8866
       },
       "market_open": {
@@ -441098,7 +441098,7 @@
         "Cocoa": 0.4386,
         "Cotton": -0.831,
         "Coffee": 0.0,
-        "Natural Gas": 0.41,
+        "Natural Gas": 0.4096,
         "Sugar": -0.8917
       },
       "predictions_low_risk": {
@@ -441110,7 +441110,7 @@
         "Cocoa": 0.27,
         "Cotton": -0.7697,
         "Coffee": 0.0,
-        "Natural Gas": 0.3097,
+        "Natural Gas": 0.3094,
         "Sugar": -0.8917
       },
       "actuals": {
@@ -441134,7 +441134,7 @@
         "Cocoa": 0.5936,
         "Cotton": 0.831,
         "Coffee": 0.0,
-        "Natural Gas": 0.41,
+        "Natural Gas": 0.4096,
         "Sugar": 0.8917
       },
       "market_open": {
@@ -441173,7 +441173,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7829,
         "Coffee": 0.0,
-        "Natural Gas": 0.3907,
+        "Natural Gas": 0.3903,
         "Sugar": -0.8874
       },
       "predictions_low_risk": {
@@ -441185,7 +441185,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.721,
         "Coffee": 0.0,
-        "Natural Gas": 0.2957,
+        "Natural Gas": 0.2954,
         "Sugar": -0.8874
       },
       "actuals": {
@@ -441209,7 +441209,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7829,
         "Coffee": 0.0,
-        "Natural Gas": 0.3907,
+        "Natural Gas": 0.3903,
         "Sugar": 0.8874
       },
       "market_open": {
@@ -441248,7 +441248,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7827,
         "Coffee": 0.0,
-        "Natural Gas": 0.3873,
+        "Natural Gas": 0.387,
         "Sugar": -0.8921
       },
       "predictions_low_risk": {
@@ -441260,7 +441260,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7418,
         "Coffee": 0.0,
-        "Natural Gas": 0.2969,
+        "Natural Gas": 0.2968,
         "Sugar": -0.8921
       },
       "actuals": {
@@ -441284,7 +441284,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7827,
         "Coffee": 0.0,
-        "Natural Gas": 0.3873,
+        "Natural Gas": 0.387,
         "Sugar": 0.8921
       },
       "market_open": {
@@ -441323,7 +441323,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7818,
         "Coffee": 0.0,
-        "Natural Gas": 0.3844,
+        "Natural Gas": 0.3843,
         "Sugar": -0.8865
       },
       "predictions_low_risk": {
@@ -441335,7 +441335,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7362,
         "Coffee": 0.0,
-        "Natural Gas": 0.2956,
+        "Natural Gas": 0.2955,
         "Sugar": -0.8865
       },
       "actuals": {
@@ -441359,7 +441359,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7818,
         "Coffee": 0.0,
-        "Natural Gas": 0.3844,
+        "Natural Gas": 0.3843,
         "Sugar": 0.8865
       },
       "market_open": {
@@ -441398,7 +441398,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7811,
         "Coffee": 0.0,
-        "Natural Gas": 0.3784,
+        "Natural Gas": 0.3786,
         "Sugar": -0.8894
       },
       "predictions_low_risk": {
@@ -441410,7 +441410,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7458,
         "Coffee": 0.0,
-        "Natural Gas": 0.2921,
+        "Natural Gas": 0.2923,
         "Sugar": -0.8894
       },
       "actuals": {
@@ -441434,7 +441434,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7811,
         "Coffee": 0.0,
-        "Natural Gas": 0.3784,
+        "Natural Gas": 0.3786,
         "Sugar": 0.8894
       },
       "market_open": {
@@ -441473,7 +441473,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7813,
         "Coffee": 0.0,
-        "Natural Gas": 0.3838,
+        "Natural Gas": 0.3837,
         "Sugar": -0.8948
       },
       "predictions_low_risk": {
@@ -441509,7 +441509,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7813,
         "Coffee": 0.0,
-        "Natural Gas": 0.3838,
+        "Natural Gas": 0.3837,
         "Sugar": 0.8948
       },
       "market_open": {
@@ -441548,7 +441548,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.78,
         "Coffee": 0.0,
-        "Natural Gas": 0.3799,
+        "Natural Gas": 0.38,
         "Sugar": -0.8956
       },
       "predictions_low_risk": {
@@ -441560,7 +441560,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7544,
         "Coffee": 0.0,
-        "Natural Gas": 0.2918,
+        "Natural Gas": 0.2919,
         "Sugar": -0.8956
       },
       "actuals": {
@@ -441584,7 +441584,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.78,
         "Coffee": 0.0,
-        "Natural Gas": 0.3799,
+        "Natural Gas": 0.38,
         "Sugar": 0.8956
       },
       "market_open": {
@@ -441623,7 +441623,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7796,
         "Coffee": 0.0,
-        "Natural Gas": 0.3797,
+        "Natural Gas": 0.3799,
         "Sugar": -0.8953
       },
       "predictions_low_risk": {
@@ -441635,7 +441635,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7527,
         "Coffee": 0.0,
-        "Natural Gas": 0.291,
+        "Natural Gas": 0.2911,
         "Sugar": -0.8953
       },
       "actuals": {
@@ -441659,7 +441659,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7796,
         "Coffee": 0.0,
-        "Natural Gas": 0.3797,
+        "Natural Gas": 0.3799,
         "Sugar": 0.8953
       },
       "market_open": {
@@ -441698,7 +441698,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.78,
         "Coffee": 0.0,
-        "Natural Gas": 0.379,
+        "Natural Gas": 0.3791,
         "Sugar": -0.9025
       },
       "predictions_low_risk": {
@@ -441710,7 +441710,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7576,
         "Coffee": 0.0,
-        "Natural Gas": 0.2994,
+        "Natural Gas": 0.2995,
         "Sugar": -0.9025
       },
       "actuals": {
@@ -441734,7 +441734,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.78,
         "Coffee": 0.0,
-        "Natural Gas": 0.379,
+        "Natural Gas": 0.3791,
         "Sugar": 0.9025
       },
       "market_open": {
@@ -441773,7 +441773,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7809,
         "Coffee": 0.0,
-        "Natural Gas": 0.3737,
+        "Natural Gas": 0.3741,
         "Sugar": -0.9006
       },
       "predictions_low_risk": {
@@ -441785,7 +441785,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7588,
         "Coffee": 0.0,
-        "Natural Gas": 0.2953,
+        "Natural Gas": 0.2956,
         "Sugar": -0.9006
       },
       "actuals": {
@@ -441809,7 +441809,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7809,
         "Coffee": 0.0,
-        "Natural Gas": 0.3737,
+        "Natural Gas": 0.3741,
         "Sugar": 0.9006
       },
       "market_open": {
@@ -441848,7 +441848,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7805,
         "Coffee": 0.0,
-        "Natural Gas": 0.3708,
+        "Natural Gas": 0.3713,
         "Sugar": -0.9014
       },
       "predictions_low_risk": {
@@ -441860,7 +441860,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7615,
         "Coffee": 0.0,
-        "Natural Gas": 0.292,
+        "Natural Gas": 0.2924,
         "Sugar": -0.9014
       },
       "actuals": {
@@ -441884,7 +441884,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7805,
         "Coffee": 0.0,
-        "Natural Gas": 0.3708,
+        "Natural Gas": 0.3713,
         "Sugar": 0.9014
       },
       "market_open": {
@@ -441923,7 +441923,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7812,
         "Coffee": 0.0,
-        "Natural Gas": 0.3716,
+        "Natural Gas": 0.372,
         "Sugar": -0.8989
       },
       "predictions_low_risk": {
@@ -441935,7 +441935,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7629,
         "Coffee": 0.0,
-        "Natural Gas": 0.2903,
+        "Natural Gas": 0.2906,
         "Sugar": -0.8989
       },
       "actuals": {
@@ -441959,7 +441959,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7812,
         "Coffee": 0.0,
-        "Natural Gas": 0.3716,
+        "Natural Gas": 0.372,
         "Sugar": 0.8989
       },
       "market_open": {
@@ -441998,7 +441998,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7808,
         "Coffee": 0.0,
-        "Natural Gas": 0.3692,
+        "Natural Gas": 0.3698,
         "Sugar": -0.8946
       },
       "predictions_low_risk": {
@@ -442010,7 +442010,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7629,
         "Coffee": 0.0,
-        "Natural Gas": 0.2875,
+        "Natural Gas": 0.288,
         "Sugar": -0.8946
       },
       "actuals": {
@@ -442034,7 +442034,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7808,
         "Coffee": 0.0,
-        "Natural Gas": 0.3692,
+        "Natural Gas": 0.3698,
         "Sugar": 0.8946
       },
       "market_open": {
@@ -442073,7 +442073,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7813,
         "Coffee": 0.0,
-        "Natural Gas": 0.3669,
+        "Natural Gas": 0.3676,
         "Sugar": -0.8958
       },
       "predictions_low_risk": {
@@ -442085,7 +442085,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7634,
         "Coffee": 0.0,
-        "Natural Gas": 0.287,
+        "Natural Gas": 0.2875,
         "Sugar": -0.8958
       },
       "actuals": {
@@ -442109,7 +442109,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7813,
         "Coffee": 0.0,
-        "Natural Gas": 0.3669,
+        "Natural Gas": 0.3676,
         "Sugar": 0.8958
       },
       "market_open": {
@@ -442148,7 +442148,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7798,
         "Coffee": 0.0,
-        "Natural Gas": 0.3683,
+        "Natural Gas": 0.3689,
         "Sugar": -0.9046
       },
       "predictions_low_risk": {
@@ -442160,7 +442160,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7593,
         "Coffee": 0.0,
-        "Natural Gas": 0.2921,
+        "Natural Gas": 0.2926,
         "Sugar": -0.9046
       },
       "actuals": {
@@ -442184,7 +442184,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7798,
         "Coffee": 0.0,
-        "Natural Gas": 0.3683,
+        "Natural Gas": 0.3689,
         "Sugar": 0.9046
       },
       "market_open": {
@@ -442223,7 +442223,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7805,
         "Coffee": 0.0,
-        "Natural Gas": 0.3698,
+        "Natural Gas": 0.3704,
         "Sugar": -0.9093
       },
       "predictions_low_risk": {
@@ -442235,7 +442235,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7629,
         "Coffee": 0.0,
-        "Natural Gas": 0.2913,
+        "Natural Gas": 0.2918,
         "Sugar": -0.9093
       },
       "actuals": {
@@ -442259,7 +442259,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7805,
         "Coffee": 0.0,
-        "Natural Gas": 0.3698,
+        "Natural Gas": 0.3704,
         "Sugar": 0.9093
       },
       "market_open": {
@@ -442298,7 +442298,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7799,
         "Coffee": 0.0,
-        "Natural Gas": 0.375,
+        "Natural Gas": 0.3753,
         "Sugar": -0.9057
       },
       "predictions_low_risk": {
@@ -442310,7 +442310,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7428,
         "Coffee": 0.0,
-        "Natural Gas": 0.2932,
+        "Natural Gas": 0.2935,
         "Sugar": -0.9057
       },
       "actuals": {
@@ -442334,7 +442334,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7799,
         "Coffee": 0.0,
-        "Natural Gas": 0.375,
+        "Natural Gas": 0.3753,
         "Sugar": 0.9057
       },
       "market_open": {
@@ -442373,7 +442373,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7802,
         "Coffee": 0.0,
-        "Natural Gas": 0.3803,
+        "Natural Gas": 0.3804,
         "Sugar": -0.9034
       },
       "predictions_low_risk": {
@@ -442385,7 +442385,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7428,
         "Coffee": 0.0,
-        "Natural Gas": 0.2961,
+        "Natural Gas": 0.2962,
         "Sugar": -0.9034
       },
       "actuals": {
@@ -442409,7 +442409,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7802,
         "Coffee": 0.0,
-        "Natural Gas": 0.3803,
+        "Natural Gas": 0.3804,
         "Sugar": 0.9034
       },
       "market_open": {
@@ -442460,7 +442460,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.715,
         "Coffee": 0.0,
-        "Natural Gas": 0.2942,
+        "Natural Gas": 0.2943,
         "Sugar": -0.906
       },
       "actuals": {
@@ -442523,7 +442523,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7514,
         "Coffee": 0.0,
-        "Natural Gas": 0.3975,
+        "Natural Gas": 0.3964,
         "Sugar": -0.9044
       },
       "predictions_low_risk": {
@@ -442535,7 +442535,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7222,
         "Coffee": 0.0,
-        "Natural Gas": 0.2852,
+        "Natural Gas": 0.2844,
         "Sugar": -0.9044
       },
       "actuals": {
@@ -442559,7 +442559,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7514,
         "Coffee": 0.0,
-        "Natural Gas": 0.3975,
+        "Natural Gas": 0.3964,
         "Sugar": 0.9044
       },
       "market_open": {
@@ -442598,7 +442598,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.7514,
         "Coffee": 0.0,
-        "Natural Gas": 0.399,
+        "Natural Gas": 0.3977,
         "Sugar": -0.9041
       },
       "predictions_low_risk": {
@@ -442610,7 +442610,7 @@
         "Cocoa": 0.0,
         "Cotton": -0.716,
         "Coffee": 0.0,
-        "Natural Gas": 0.2811,
+        "Natural Gas": 0.2802,
         "Sugar": -0.9041
       },
       "actuals": {
@@ -442634,7 +442634,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7514,
         "Coffee": 0.0,
-        "Natural Gas": 0.399,
+        "Natural Gas": 0.3977,
         "Sugar": 0.9041
       },
       "market_open": {
@@ -444398,7 +444398,7 @@
         "Cocoa": -0.5634,
         "Cotton": -0.7621,
         "Coffee": 0.7121,
-        "Natural Gas": -0.6579,
+        "Natural Gas": -0.6582,
         "Sugar": -0.7559
       },
       "predictions_low_risk": {
@@ -444410,7 +444410,7 @@
         "Cocoa": -0.3021,
         "Cotton": -0.7621,
         "Coffee": 0.7034,
-        "Natural Gas": -0.5355,
+        "Natural Gas": -0.5356,
         "Sugar": -0.7559
       },
       "actuals": {
@@ -444434,7 +444434,7 @@
         "Cocoa": 0.681,
         "Cotton": 0.7621,
         "Coffee": 0.7121,
-        "Natural Gas": 0.6579,
+        "Natural Gas": 0.6582,
         "Sugar": 0.7559
       },
       "market_open": {
@@ -444473,7 +444473,7 @@
         "Cocoa": -0.5634,
         "Cotton": -0.7617,
         "Coffee": 0.7121,
-        "Natural Gas": -0.6577,
+        "Natural Gas": -0.6579,
         "Sugar": -0.7508
       },
       "predictions_low_risk": {
@@ -444485,7 +444485,7 @@
         "Cocoa": -0.3042,
         "Cotton": -0.7617,
         "Coffee": 0.7007,
-        "Natural Gas": -0.5308,
+        "Natural Gas": -0.531,
         "Sugar": -0.7508
       },
       "actuals": {
@@ -444509,7 +444509,7 @@
         "Cocoa": 0.681,
         "Cotton": 0.7617,
         "Coffee": 0.7121,
-        "Natural Gas": 0.6577,
+        "Natural Gas": 0.6579,
         "Sugar": 0.7508
       },
       "market_open": {
@@ -444548,7 +444548,7 @@
         "Cocoa": -0.5678,
         "Cotton": -0.7596,
         "Coffee": 0.7121,
-        "Natural Gas": -0.6577,
+        "Natural Gas": -0.6578,
         "Sugar": -0.7507
       },
       "predictions_low_risk": {
@@ -444560,7 +444560,7 @@
         "Cocoa": -0.3059,
         "Cotton": -0.7596,
         "Coffee": 0.6828,
-        "Natural Gas": -0.5299,
+        "Natural Gas": -0.5301,
         "Sugar": -0.7507
       },
       "actuals": {
@@ -444584,7 +444584,7 @@
         "Cocoa": 0.681,
         "Cotton": 0.7596,
         "Coffee": 0.7121,
-        "Natural Gas": 0.6577,
+        "Natural Gas": 0.6578,
         "Sugar": 0.7507
       },
       "market_open": {
@@ -444623,7 +444623,7 @@
         "Cocoa": -0.588,
         "Cotton": -0.759,
         "Coffee": 0.7121,
-        "Natural Gas": -0.6578,
+        "Natural Gas": -0.658,
         "Sugar": -0.7512
       },
       "predictions_low_risk": {
@@ -444635,7 +444635,7 @@
         "Cocoa": -0.3212,
         "Cotton": -0.759,
         "Coffee": 0.6814,
-        "Natural Gas": -0.5341,
+        "Natural Gas": -0.5342,
         "Sugar": -0.7512
       },
       "actuals": {
@@ -444659,7 +444659,7 @@
         "Cocoa": 0.7133,
         "Cotton": 0.759,
         "Coffee": 0.7121,
-        "Natural Gas": 0.6578,
+        "Natural Gas": 0.658,
         "Sugar": 0.7512
       },
       "market_open": {
@@ -444698,7 +444698,7 @@
         "Cocoa": -0.5941,
         "Cotton": -0.7582,
         "Coffee": 0.7121,
-        "Natural Gas": -0.658,
+        "Natural Gas": -0.6582,
         "Sugar": -0.7514
       },
       "predictions_low_risk": {
@@ -444710,7 +444710,7 @@
         "Cocoa": -0.3198,
         "Cotton": -0.7582,
         "Coffee": 0.6779,
-        "Natural Gas": -0.5343,
+        "Natural Gas": -0.5345,
         "Sugar": -0.7514
       },
       "actuals": {
@@ -444734,7 +444734,7 @@
         "Cocoa": 0.7113,
         "Cotton": 0.7582,
         "Coffee": 0.7121,
-        "Natural Gas": 0.658,
+        "Natural Gas": 0.6582,
         "Sugar": 0.7514
       },
       "market_open": {
@@ -444773,7 +444773,7 @@
         "Cocoa": -0.5904,
         "Cotton": -0.7595,
         "Coffee": 0.7121,
-        "Natural Gas": -0.6578,
+        "Natural Gas": -0.658,
         "Sugar": -0.7497
       },
       "predictions_low_risk": {
@@ -444785,7 +444785,7 @@
         "Cocoa": -0.3193,
         "Cotton": -0.7595,
         "Coffee": 0.6582,
-        "Natural Gas": -0.5417,
+        "Natural Gas": -0.5418,
         "Sugar": -0.7497
       },
       "actuals": {
@@ -444809,7 +444809,7 @@
         "Cocoa": 0.71,
         "Cotton": 0.7595,
         "Coffee": 0.7121,
-        "Natural Gas": 0.6578,
+        "Natural Gas": 0.658,
         "Sugar": 0.7497
       },
       "market_open": {
@@ -444848,7 +444848,7 @@
         "Cocoa": -0.6005,
         "Cotton": -0.7607,
         "Coffee": 0.7121,
-        "Natural Gas": -0.6579,
+        "Natural Gas": -0.6581,
         "Sugar": -0.7532
       },
       "predictions_low_risk": {
@@ -444860,7 +444860,7 @@
         "Cocoa": -0.3178,
         "Cotton": -0.7607,
         "Coffee": 0.6542,
-        "Natural Gas": -0.5451,
+        "Natural Gas": -0.5452,
         "Sugar": -0.7532
       },
       "actuals": {
@@ -444884,7 +444884,7 @@
         "Cocoa": 0.7098,
         "Cotton": 0.7607,
         "Coffee": 0.7121,
-        "Natural Gas": 0.6579,
+        "Natural Gas": 0.6581,
         "Sugar": 0.7532
       },
       "market_open": {
@@ -444923,7 +444923,7 @@
         "Cocoa": -0.6571,
         "Cotton": -0.7603,
         "Coffee": 0.7121,
-        "Natural Gas": -0.6577,
+        "Natural Gas": -0.6579,
         "Sugar": -0.7539
       },
       "predictions_low_risk": {
@@ -444935,7 +444935,7 @@
         "Cocoa": -0.3297,
         "Cotton": -0.7603,
         "Coffee": 0.6529,
-        "Natural Gas": -0.5391,
+        "Natural Gas": -0.5393,
         "Sugar": -0.7539
       },
       "actuals": {
@@ -444959,7 +444959,7 @@
         "Cocoa": 0.7089,
         "Cotton": 0.7603,
         "Coffee": 0.7121,
-        "Natural Gas": 0.6577,
+        "Natural Gas": 0.6579,
         "Sugar": 0.7539
       },
       "market_open": {
@@ -444998,7 +444998,7 @@
         "Cocoa": -0.6556,
         "Cotton": -0.7463,
         "Coffee": 0.7791,
-        "Natural Gas": -0.6576,
+        "Natural Gas": -0.6578,
         "Sugar": -0.7449
       },
       "predictions_low_risk": {
@@ -445010,7 +445010,7 @@
         "Cocoa": -0.328,
         "Cotton": -0.7463,
         "Coffee": 0.7188,
-        "Natural Gas": -0.5429,
+        "Natural Gas": -0.543,
         "Sugar": -0.7449
       },
       "actuals": {
@@ -445034,7 +445034,7 @@
         "Cocoa": 0.7073,
         "Cotton": 0.7463,
         "Coffee": 0.7791,
-        "Natural Gas": 0.6576,
+        "Natural Gas": 0.6578,
         "Sugar": 0.7449
       },
       "market_open": {
@@ -445073,7 +445073,7 @@
         "Cocoa": -0.6522,
         "Cotton": -0.7465,
         "Coffee": 0.7763,
-        "Natural Gas": -0.6575,
+        "Natural Gas": -0.6576,
         "Sugar": -0.7399
       },
       "predictions_low_risk": {
@@ -445085,7 +445085,7 @@
         "Cocoa": -0.326,
         "Cotton": -0.7465,
         "Coffee": 0.7212,
-        "Natural Gas": -0.546,
+        "Natural Gas": -0.5461,
         "Sugar": -0.7399
       },
       "actuals": {
@@ -445109,7 +445109,7 @@
         "Cocoa": 0.707,
         "Cotton": 0.7465,
         "Coffee": 0.7763,
-        "Natural Gas": 0.6575,
+        "Natural Gas": 0.6576,
         "Sugar": 0.7399
       },
       "market_open": {
@@ -445148,7 +445148,7 @@
         "Cocoa": -0.6629,
         "Cotton": -0.7466,
         "Coffee": 0.7725,
-        "Natural Gas": -0.6574,
+        "Natural Gas": -0.6575,
         "Sugar": -0.7306
       },
       "predictions_low_risk": {
@@ -445160,7 +445160,7 @@
         "Cocoa": -0.3338,
         "Cotton": -0.7466,
         "Coffee": 0.6974,
-        "Natural Gas": -0.5439,
+        "Natural Gas": -0.544,
         "Sugar": -0.7306
       },
       "actuals": {
@@ -445184,7 +445184,7 @@
         "Cocoa": 0.7083,
         "Cotton": 0.7466,
         "Coffee": 0.7725,
-        "Natural Gas": 0.6574,
+        "Natural Gas": 0.6575,
         "Sugar": 0.7306
       },
       "market_open": {
@@ -445223,7 +445223,7 @@
         "Cocoa": -0.6654,
         "Cotton": -0.7473,
         "Coffee": 0.7718,
-        "Natural Gas": -0.6578,
+        "Natural Gas": -0.658,
         "Sugar": -0.7337
       },
       "predictions_low_risk": {
@@ -445235,7 +445235,7 @@
         "Cocoa": -0.3337,
         "Cotton": -0.7473,
         "Coffee": 0.6962,
-        "Natural Gas": -0.5566,
+        "Natural Gas": -0.5567,
         "Sugar": -0.7337
       },
       "actuals": {
@@ -445259,7 +445259,7 @@
         "Cocoa": 0.709,
         "Cotton": 0.7473,
         "Coffee": 0.7718,
-        "Natural Gas": 0.6578,
+        "Natural Gas": 0.658,
         "Sugar": 0.7337
       },
       "market_open": {
@@ -445298,7 +445298,7 @@
         "Cocoa": -0.6655,
         "Cotton": -0.7464,
         "Coffee": 0.7694,
-        "Natural Gas": -0.6577,
+        "Natural Gas": -0.6578,
         "Sugar": -0.733
       },
       "predictions_low_risk": {
@@ -445310,7 +445310,7 @@
         "Cocoa": -0.3339,
         "Cotton": -0.7464,
         "Coffee": 0.6829,
-        "Natural Gas": -0.5808,
+        "Natural Gas": -0.5809,
         "Sugar": -0.733
       },
       "actuals": {
@@ -445334,7 +445334,7 @@
         "Cocoa": 0.7091,
         "Cotton": 0.7464,
         "Coffee": 0.7694,
-        "Natural Gas": 0.6577,
+        "Natural Gas": 0.6578,
         "Sugar": 0.733
       },
       "market_open": {
@@ -445373,7 +445373,7 @@
         "Cocoa": -0.6659,
         "Cotton": -0.7457,
         "Coffee": 0.7706,
-        "Natural Gas": -0.6581,
+        "Natural Gas": -0.6583,
         "Sugar": -0.7184
       },
       "predictions_low_risk": {
@@ -445385,7 +445385,7 @@
         "Cocoa": -0.3316,
         "Cotton": -0.7457,
         "Coffee": 0.6827,
-        "Natural Gas": -0.5818,
+        "Natural Gas": -0.582,
         "Sugar": -0.7184
       },
       "actuals": {
@@ -445409,7 +445409,7 @@
         "Cocoa": 0.7094,
         "Cotton": 0.7457,
         "Coffee": 0.7706,
-        "Natural Gas": 0.6581,
+        "Natural Gas": 0.6583,
         "Sugar": 0.7184
       },
       "market_open": {
@@ -445448,7 +445448,7 @@
         "Cocoa": -0.6656,
         "Cotton": -0.7461,
         "Coffee": 0.7697,
-        "Natural Gas": -0.6579,
+        "Natural Gas": -0.6581,
         "Sugar": -0.7138
       },
       "predictions_low_risk": {
@@ -445460,7 +445460,7 @@
         "Cocoa": -0.3326,
         "Cotton": -0.7461,
         "Coffee": 0.6724,
-        "Natural Gas": -0.5822,
+        "Natural Gas": -0.5824,
         "Sugar": -0.7138
       },
       "actuals": {
@@ -445484,7 +445484,7 @@
         "Cocoa": 0.709,
         "Cotton": 0.7461,
         "Coffee": 0.7697,
-        "Natural Gas": 0.6579,
+        "Natural Gas": 0.6581,
         "Sugar": 0.7138
       },
       "market_open": {
@@ -445523,7 +445523,7 @@
         "Cocoa": -0.6756,
         "Cotton": -0.7463,
         "Coffee": 0.7695,
-        "Natural Gas": -0.6574,
+        "Natural Gas": -0.6575,
         "Sugar": -0.7183
       },
       "predictions_low_risk": {
@@ -445535,7 +445535,7 @@
         "Cocoa": -0.3356,
         "Cotton": -0.7463,
         "Coffee": 0.6578,
-        "Natural Gas": -0.5781,
+        "Natural Gas": -0.5782,
         "Sugar": -0.7183
       },
       "actuals": {
@@ -445559,7 +445559,7 @@
         "Cocoa": 0.7091,
         "Cotton": 0.7463,
         "Coffee": 0.7695,
-        "Natural Gas": 0.6574,
+        "Natural Gas": 0.6575,
         "Sugar": 0.7183
       },
       "market_open": {
@@ -445598,7 +445598,7 @@
         "Cocoa": -0.6726,
         "Cotton": -0.7456,
         "Coffee": 0.77,
-        "Natural Gas": -0.6575,
+        "Natural Gas": -0.6576,
         "Sugar": -0.7269
       },
       "predictions_low_risk": {
@@ -445610,7 +445610,7 @@
         "Cocoa": -0.33,
         "Cotton": -0.7456,
         "Coffee": 0.6582,
-        "Natural Gas": -0.5797,
+        "Natural Gas": -0.5798,
         "Sugar": -0.7269
       },
       "actuals": {
@@ -445634,7 +445634,7 @@
         "Cocoa": 0.7076,
         "Cotton": 0.7456,
         "Coffee": 0.77,
-        "Natural Gas": 0.6575,
+        "Natural Gas": 0.6576,
         "Sugar": 0.7269
       },
       "market_open": {
@@ -445673,7 +445673,7 @@
         "Cocoa": -0.6718,
         "Cotton": -0.7468,
         "Coffee": 0.77,
-        "Natural Gas": -0.6577,
+        "Natural Gas": -0.6578,
         "Sugar": -0.7301
       },
       "predictions_low_risk": {
@@ -445685,7 +445685,7 @@
         "Cocoa": -0.3252,
         "Cotton": -0.7468,
         "Coffee": 0.6632,
-        "Natural Gas": -0.5899,
+        "Natural Gas": -0.59,
         "Sugar": -0.7301
       },
       "actuals": {
@@ -445709,7 +445709,7 @@
         "Cocoa": 0.7067,
         "Cotton": 0.7468,
         "Coffee": 0.77,
-        "Natural Gas": 0.6577,
+        "Natural Gas": 0.6578,
         "Sugar": 0.7301
       },
       "market_open": {
@@ -445748,7 +445748,7 @@
         "Cocoa": -0.6609,
         "Cotton": -0.7472,
         "Coffee": 0.7676,
-        "Natural Gas": -0.6577,
+        "Natural Gas": -0.6579,
         "Sugar": -0.7403
       },
       "predictions_low_risk": {
@@ -445760,7 +445760,7 @@
         "Cocoa": -0.3178,
         "Cotton": -0.7472,
         "Coffee": 0.6574,
-        "Natural Gas": -0.6127,
+        "Natural Gas": -0.6129,
         "Sugar": -0.7403
       },
       "actuals": {
@@ -445784,7 +445784,7 @@
         "Cocoa": 0.6837,
         "Cotton": 0.7472,
         "Coffee": 0.7676,
-        "Natural Gas": 0.6577,
+        "Natural Gas": 0.6579,
         "Sugar": 0.7403
       },
       "market_open": {
@@ -445823,7 +445823,7 @@
         "Cocoa": -0.6837,
         "Cotton": -0.7455,
         "Coffee": 0.7655,
-        "Natural Gas": -0.6578,
+        "Natural Gas": -0.658,
         "Sugar": -0.7473
       },
       "predictions_low_risk": {
@@ -445835,7 +445835,7 @@
         "Cocoa": -0.3277,
         "Cotton": -0.7455,
         "Coffee": 0.6561,
-        "Natural Gas": -0.6108,
+        "Natural Gas": -0.611,
         "Sugar": -0.7473
       },
       "actuals": {
@@ -445859,7 +445859,7 @@
         "Cocoa": 0.6837,
         "Cotton": 0.7455,
         "Coffee": 0.7655,
-        "Natural Gas": 0.6578,
+        "Natural Gas": 0.658,
         "Sugar": 0.7473
       },
       "market_open": {
@@ -445898,7 +445898,7 @@
         "Cocoa": -0.6837,
         "Cotton": -0.7463,
         "Coffee": 0.7645,
-        "Natural Gas": -0.6578,
+        "Natural Gas": -0.658,
         "Sugar": -0.7458
       },
       "predictions_low_risk": {
@@ -445910,7 +445910,7 @@
         "Cocoa": -0.3291,
         "Cotton": -0.7463,
         "Coffee": 0.6515,
-        "Natural Gas": -0.6298,
+        "Natural Gas": -0.63,
         "Sugar": -0.7458
       },
       "actuals": {
@@ -445934,7 +445934,7 @@
         "Cocoa": 0.6837,
         "Cotton": 0.7463,
         "Coffee": 0.7645,
-        "Natural Gas": 0.6578,
+        "Natural Gas": 0.658,
         "Sugar": 0.7458
       },
       "market_open": {
@@ -447548,7 +447548,7 @@
         "Cocoa": -0.8147,
         "Cotton": 0.0,
         "Coffee": 0.7433,
-        "Natural Gas": 0.7522,
+        "Natural Gas": 0.7532,
         "Sugar": -0.8974
       },
       "predictions_low_risk": {
@@ -447560,7 +447560,7 @@
         "Cocoa": -0.4749,
         "Cotton": 0.0,
         "Coffee": 0.5507,
-        "Natural Gas": 0.7522,
+        "Natural Gas": 0.7532,
         "Sugar": -0.8974
       },
       "actuals": {
@@ -447584,7 +447584,7 @@
         "Cocoa": 0.8147,
         "Cotton": 0.0,
         "Coffee": 0.7433,
-        "Natural Gas": 0.7522,
+        "Natural Gas": 0.7532,
         "Sugar": 0.8974
       },
       "market_open": {
@@ -447623,7 +447623,7 @@
         "Cocoa": -0.8135,
         "Cotton": 0.0,
         "Coffee": 0.7431,
-        "Natural Gas": 0.7529,
+        "Natural Gas": 0.7538,
         "Sugar": -0.9003
       },
       "predictions_low_risk": {
@@ -447635,7 +447635,7 @@
         "Cocoa": -0.4718,
         "Cotton": 0.0,
         "Coffee": 0.5485,
-        "Natural Gas": 0.7529,
+        "Natural Gas": 0.7538,
         "Sugar": -0.9003
       },
       "actuals": {
@@ -447659,7 +447659,7 @@
         "Cocoa": 0.8135,
         "Cotton": 0.0,
         "Coffee": 0.7431,
-        "Natural Gas": 0.7529,
+        "Natural Gas": 0.7538,
         "Sugar": 0.9003
       },
       "market_open": {
@@ -447698,7 +447698,7 @@
         "Cocoa": -0.812,
         "Cotton": 0.0,
         "Coffee": 0.7441,
-        "Natural Gas": 0.7562,
+        "Natural Gas": 0.7568,
         "Sugar": -0.9072
       },
       "predictions_low_risk": {
@@ -447710,7 +447710,7 @@
         "Cocoa": -0.4658,
         "Cotton": 0.0,
         "Coffee": 0.5583,
-        "Natural Gas": 0.7562,
+        "Natural Gas": 0.7568,
         "Sugar": -0.9072
       },
       "actuals": {
@@ -447734,7 +447734,7 @@
         "Cocoa": 0.812,
         "Cotton": 0.0,
         "Coffee": 0.7441,
-        "Natural Gas": 0.7562,
+        "Natural Gas": 0.7568,
         "Sugar": 0.9072
       },
       "market_open": {
@@ -447773,7 +447773,7 @@
         "Cocoa": -0.8111,
         "Cotton": 0.0,
         "Coffee": 0.7472,
-        "Natural Gas": 0.7589,
+        "Natural Gas": 0.7593,
         "Sugar": -0.8989
       },
       "predictions_low_risk": {
@@ -447785,7 +447785,7 @@
         "Cocoa": -0.464,
         "Cotton": 0.0,
         "Coffee": 0.5582,
-        "Natural Gas": 0.7589,
+        "Natural Gas": 0.7593,
         "Sugar": -0.8989
       },
       "actuals": {
@@ -447809,7 +447809,7 @@
         "Cocoa": 0.8111,
         "Cotton": 0.0,
         "Coffee": 0.7472,
-        "Natural Gas": 0.7589,
+        "Natural Gas": 0.7593,
         "Sugar": 0.8989
       },
       "market_open": {
@@ -447848,7 +447848,7 @@
         "Cocoa": -0.8104,
         "Cotton": 0.0,
         "Coffee": 0.7495,
-        "Natural Gas": 0.7629,
+        "Natural Gas": 0.763,
         "Sugar": -0.9032
       },
       "predictions_low_risk": {
@@ -447860,7 +447860,7 @@
         "Cocoa": -0.4685,
         "Cotton": 0.0,
         "Coffee": 0.5581,
-        "Natural Gas": 0.7629,
+        "Natural Gas": 0.763,
         "Sugar": -0.9032
       },
       "actuals": {
@@ -447884,7 +447884,7 @@
         "Cocoa": 0.8104,
         "Cotton": 0.0,
         "Coffee": 0.7495,
-        "Natural Gas": 0.7629,
+        "Natural Gas": 0.763,
         "Sugar": 0.9032
       },
       "market_open": {
@@ -447998,7 +447998,7 @@
         "Cocoa": -0.8089,
         "Cotton": 0.0,
         "Coffee": 0.7534,
-        "Natural Gas": 0.7619,
+        "Natural Gas": 0.7621,
         "Sugar": -0.8993
       },
       "predictions_low_risk": {
@@ -448010,7 +448010,7 @@
         "Cocoa": -0.4697,
         "Cotton": 0.0,
         "Coffee": 0.5559,
-        "Natural Gas": 0.7619,
+        "Natural Gas": 0.7621,
         "Sugar": -0.8993
       },
       "actuals": {
@@ -448034,7 +448034,7 @@
         "Cocoa": 0.8089,
         "Cotton": 0.0,
         "Coffee": 0.7534,
-        "Natural Gas": 0.7619,
+        "Natural Gas": 0.7621,
         "Sugar": 0.8993
       },
       "market_open": {
@@ -448073,7 +448073,7 @@
         "Cocoa": -0.808,
         "Cotton": 0.0,
         "Coffee": 0.7517,
-        "Natural Gas": 0.7674,
+        "Natural Gas": 0.7672,
         "Sugar": -0.8948
       },
       "predictions_low_risk": {
@@ -448085,7 +448085,7 @@
         "Cocoa": -0.4702,
         "Cotton": 0.0,
         "Coffee": 0.5705,
-        "Natural Gas": 0.7674,
+        "Natural Gas": 0.7672,
         "Sugar": -0.8948
       },
       "actuals": {
@@ -448109,7 +448109,7 @@
         "Cocoa": 0.808,
         "Cotton": 0.0,
         "Coffee": 0.7517,
-        "Natural Gas": 0.7674,
+        "Natural Gas": 0.7672,
         "Sugar": 0.8948
       },
       "market_open": {
@@ -448148,7 +448148,7 @@
         "Cocoa": -0.808,
         "Cotton": 0.0,
         "Coffee": 0.7704,
-        "Natural Gas": 0.7626,
+        "Natural Gas": 0.7627,
         "Sugar": -0.8906
       },
       "predictions_low_risk": {
@@ -448160,7 +448160,7 @@
         "Cocoa": -0.4756,
         "Cotton": 0.0,
         "Coffee": 0.5814,
-        "Natural Gas": 0.7626,
+        "Natural Gas": 0.7627,
         "Sugar": -0.8906
       },
       "actuals": {
@@ -448184,7 +448184,7 @@
         "Cocoa": 0.808,
         "Cotton": 0.0,
         "Coffee": 0.7704,
-        "Natural Gas": 0.7626,
+        "Natural Gas": 0.7627,
         "Sugar": 0.8906
       },
       "market_open": {
@@ -448223,7 +448223,7 @@
         "Cocoa": -0.8086,
         "Cotton": 0.0,
         "Coffee": 0.7705,
-        "Natural Gas": 0.7674,
+        "Natural Gas": 0.7672,
         "Sugar": -0.8869
       },
       "predictions_low_risk": {
@@ -448235,7 +448235,7 @@
         "Cocoa": -0.4767,
         "Cotton": 0.0,
         "Coffee": 0.5838,
-        "Natural Gas": 0.7674,
+        "Natural Gas": 0.7672,
         "Sugar": -0.8869
       },
       "actuals": {
@@ -448259,7 +448259,7 @@
         "Cocoa": 0.8086,
         "Cotton": 0.0,
         "Coffee": 0.7705,
-        "Natural Gas": 0.7674,
+        "Natural Gas": 0.7672,
         "Sugar": 0.8869
       },
       "market_open": {
@@ -448298,7 +448298,7 @@
         "Cocoa": -0.8089,
         "Cotton": 0.0,
         "Coffee": 0.7695,
-        "Natural Gas": 0.7674,
+        "Natural Gas": 0.7672,
         "Sugar": -0.8886
       },
       "predictions_low_risk": {
@@ -448310,7 +448310,7 @@
         "Cocoa": -0.5553,
         "Cotton": 0.0,
         "Coffee": 0.5822,
-        "Natural Gas": 0.7674,
+        "Natural Gas": 0.7672,
         "Sugar": -0.8886
       },
       "actuals": {
@@ -448334,7 +448334,7 @@
         "Cocoa": 0.8089,
         "Cotton": 0.0,
         "Coffee": 0.7695,
-        "Natural Gas": 0.7674,
+        "Natural Gas": 0.7672,
         "Sugar": 0.8886
       },
       "market_open": {
@@ -448373,7 +448373,7 @@
         "Cocoa": -0.8093,
         "Cotton": 0.0,
         "Coffee": 0.768,
-        "Natural Gas": 0.7667,
+        "Natural Gas": 0.7665,
         "Sugar": -0.888
       },
       "predictions_low_risk": {
@@ -448385,7 +448385,7 @@
         "Cocoa": -0.5795,
         "Cotton": 0.0,
         "Coffee": 0.5824,
-        "Natural Gas": 0.7655,
+        "Natural Gas": 0.7654,
         "Sugar": -0.888
       },
       "actuals": {
@@ -448409,7 +448409,7 @@
         "Cocoa": 0.8093,
         "Cotton": 0.0,
         "Coffee": 0.768,
-        "Natural Gas": 0.7667,
+        "Natural Gas": 0.7665,
         "Sugar": 0.888
       },
       "market_open": {
@@ -448448,7 +448448,7 @@
         "Cocoa": -0.8087,
         "Cotton": 0.0,
         "Coffee": 0.7694,
-        "Natural Gas": 0.7673,
+        "Natural Gas": 0.7671,
         "Sugar": -0.8808
       },
       "predictions_low_risk": {
@@ -448460,7 +448460,7 @@
         "Cocoa": -0.5964,
         "Cotton": 0.0,
         "Coffee": 0.5951,
-        "Natural Gas": 0.7673,
+        "Natural Gas": 0.7671,
         "Sugar": -0.8808
       },
       "actuals": {
@@ -448484,7 +448484,7 @@
         "Cocoa": 0.8087,
         "Cotton": 0.0,
         "Coffee": 0.7694,
-        "Natural Gas": 0.7673,
+        "Natural Gas": 0.7671,
         "Sugar": 0.8808
       },
       "market_open": {
@@ -448523,7 +448523,7 @@
         "Cocoa": -0.8103,
         "Cotton": 0.0,
         "Coffee": 0.7675,
-        "Natural Gas": 0.768,
+        "Natural Gas": 0.7678,
         "Sugar": -0.8777
       },
       "predictions_low_risk": {
@@ -448535,7 +448535,7 @@
         "Cocoa": -0.5975,
         "Cotton": 0.0,
         "Coffee": 0.5922,
-        "Natural Gas": 0.7147,
+        "Natural Gas": 0.7144,
         "Sugar": -0.8777
       },
       "actuals": {
@@ -448559,7 +448559,7 @@
         "Cocoa": 0.8103,
         "Cotton": 0.0,
         "Coffee": 0.7675,
-        "Natural Gas": 0.768,
+        "Natural Gas": 0.7678,
         "Sugar": 0.8777
       },
       "market_open": {
@@ -448598,7 +448598,7 @@
         "Cocoa": -0.8104,
         "Cotton": 0.0,
         "Coffee": 0.7679,
-        "Natural Gas": 0.7669,
+        "Natural Gas": 0.7667,
         "Sugar": -0.8778
       },
       "predictions_low_risk": {
@@ -448610,7 +448610,7 @@
         "Cocoa": -0.6104,
         "Cotton": 0.0,
         "Coffee": 0.5922,
-        "Natural Gas": 0.7263,
+        "Natural Gas": 0.7262,
         "Sugar": -0.8778
       },
       "actuals": {
@@ -448634,7 +448634,7 @@
         "Cocoa": 0.8104,
         "Cotton": 0.0,
         "Coffee": 0.7679,
-        "Natural Gas": 0.7669,
+        "Natural Gas": 0.7667,
         "Sugar": 0.8778
       },
       "market_open": {
@@ -448673,7 +448673,7 @@
         "Cocoa": -0.8096,
         "Cotton": 0.0,
         "Coffee": 0.7707,
-        "Natural Gas": 0.7683,
+        "Natural Gas": 0.768,
         "Sugar": -0.8743
       },
       "predictions_low_risk": {
@@ -448685,7 +448685,7 @@
         "Cocoa": -0.5829,
         "Cotton": 0.0,
         "Coffee": 0.5937,
-        "Natural Gas": 0.7274,
+        "Natural Gas": 0.7271,
         "Sugar": -0.8743
       },
       "actuals": {
@@ -448709,7 +448709,7 @@
         "Cocoa": 0.8096,
         "Cotton": 0.0,
         "Coffee": 0.7707,
-        "Natural Gas": 0.7683,
+        "Natural Gas": 0.768,
         "Sugar": 0.8743
       },
       "market_open": {
@@ -448748,7 +448748,7 @@
         "Cocoa": -0.8098,
         "Cotton": 0.0,
         "Coffee": 0.7685,
-        "Natural Gas": 0.7704,
+        "Natural Gas": 0.77,
         "Sugar": -0.8774
       },
       "predictions_low_risk": {
@@ -448760,7 +448760,7 @@
         "Cocoa": -0.5885,
         "Cotton": 0.0,
         "Coffee": 0.5914,
-        "Natural Gas": 0.7245,
+        "Natural Gas": 0.7241,
         "Sugar": -0.8774
       },
       "actuals": {
@@ -448784,7 +448784,7 @@
         "Cocoa": 0.8098,
         "Cotton": 0.0,
         "Coffee": 0.7685,
-        "Natural Gas": 0.7704,
+        "Natural Gas": 0.77,
         "Sugar": 0.8774
       },
       "market_open": {
@@ -448823,7 +448823,7 @@
         "Cocoa": -0.8096,
         "Cotton": 0.0,
         "Coffee": 0.7668,
-        "Natural Gas": 0.7668,
+        "Natural Gas": 0.7666,
         "Sugar": -0.8757
       },
       "predictions_low_risk": {
@@ -448835,7 +448835,7 @@
         "Cocoa": -0.594,
         "Cotton": 0.0,
         "Coffee": 0.5874,
-        "Natural Gas": 0.7283,
+        "Natural Gas": 0.7281,
         "Sugar": -0.8757
       },
       "actuals": {
@@ -448859,7 +448859,7 @@
         "Cocoa": 0.8096,
         "Cotton": 0.0,
         "Coffee": 0.7668,
-        "Natural Gas": 0.7668,
+        "Natural Gas": 0.7666,
         "Sugar": 0.8757
       },
       "market_open": {
@@ -448898,7 +448898,7 @@
         "Cocoa": -0.8098,
         "Cotton": 0.0,
         "Coffee": 0.7664,
-        "Natural Gas": 0.7616,
+        "Natural Gas": 0.7618,
         "Sugar": -0.8732
       },
       "predictions_low_risk": {
@@ -448910,7 +448910,7 @@
         "Cocoa": -0.5994,
         "Cotton": 0.0,
         "Coffee": 0.5814,
-        "Natural Gas": 0.7201,
+        "Natural Gas": 0.7203,
         "Sugar": -0.8732
       },
       "actuals": {
@@ -448934,7 +448934,7 @@
         "Cocoa": 0.8098,
         "Cotton": 0.0,
         "Coffee": 0.7664,
-        "Natural Gas": 0.7616,
+        "Natural Gas": 0.7618,
         "Sugar": 0.8732
       },
       "market_open": {
@@ -448973,7 +448973,7 @@
         "Cocoa": -0.8098,
         "Cotton": 0.0,
         "Coffee": 0.7665,
-        "Natural Gas": 0.7626,
+        "Natural Gas": 0.7627,
         "Sugar": -0.8708
       },
       "predictions_low_risk": {
@@ -448985,7 +448985,7 @@
         "Cocoa": -0.5945,
         "Cotton": 0.0,
         "Coffee": 0.5823,
-        "Natural Gas": 0.7177,
+        "Natural Gas": 0.7178,
         "Sugar": -0.8708
       },
       "actuals": {
@@ -449009,7 +449009,7 @@
         "Cocoa": 0.8098,
         "Cotton": 0.0,
         "Coffee": 0.7665,
-        "Natural Gas": 0.7626,
+        "Natural Gas": 0.7627,
         "Sugar": 0.8708
       },
       "market_open": {
@@ -449048,7 +449048,7 @@
         "Cocoa": -0.81,
         "Cotton": 0.0,
         "Coffee": 0.77,
-        "Natural Gas": 0.7594,
+        "Natural Gas": 0.7598,
         "Sugar": -0.8801
       },
       "predictions_low_risk": {
@@ -449060,7 +449060,7 @@
         "Cocoa": -0.6082,
         "Cotton": 0.0,
         "Coffee": 0.585,
-        "Natural Gas": 0.716,
+        "Natural Gas": 0.7164,
         "Sugar": -0.8801
       },
       "actuals": {
@@ -449084,7 +449084,7 @@
         "Cocoa": 0.81,
         "Cotton": 0.0,
         "Coffee": 0.77,
-        "Natural Gas": 0.7594,
+        "Natural Gas": 0.7598,
         "Sugar": 0.8801
       },
       "market_open": {
@@ -449198,7 +449198,7 @@
         "Cocoa": -0.812,
         "Cotton": 0.0,
         "Coffee": 0.7751,
-        "Natural Gas": 0.7622,
+        "Natural Gas": 0.7624,
         "Sugar": -0.8855
       },
       "predictions_low_risk": {
@@ -449210,7 +449210,7 @@
         "Cocoa": -0.6134,
         "Cotton": 0.0,
         "Coffee": 0.6027,
-        "Natural Gas": 0.6333,
+        "Natural Gas": 0.6335,
         "Sugar": -0.8855
       },
       "actuals": {
@@ -449234,7 +449234,7 @@
         "Cocoa": 0.812,
         "Cotton": 0.0,
         "Coffee": 0.7751,
-        "Natural Gas": 0.7622,
+        "Natural Gas": 0.7624,
         "Sugar": 0.8855
       },
       "market_open": {
@@ -449273,7 +449273,7 @@
         "Cocoa": -0.8422,
         "Cotton": -0.8172,
         "Coffee": 0.7877,
-        "Natural Gas": 0.7756,
+        "Natural Gas": 0.7755,
         "Sugar": -0.7018
       },
       "predictions_low_risk": {
@@ -449285,7 +449285,7 @@
         "Cocoa": -0.6084,
         "Cotton": -0.8172,
         "Coffee": 0.6117,
-        "Natural Gas": 0.6433,
+        "Natural Gas": 0.6432,
         "Sugar": -0.7018
       },
       "actuals": {
@@ -449309,7 +449309,7 @@
         "Cocoa": 0.8422,
         "Cotton": 0.8172,
         "Coffee": 0.7877,
-        "Natural Gas": 0.7756,
+        "Natural Gas": 0.7755,
         "Sugar": 0.7018
       },
       "market_open": {
@@ -449348,7 +449348,7 @@
         "Cocoa": -0.8422,
         "Cotton": -0.8159,
         "Coffee": 0.7898,
-        "Natural Gas": 0.7739,
+        "Natural Gas": 0.774,
         "Sugar": -0.6899
       },
       "predictions_low_risk": {
@@ -449384,7 +449384,7 @@
         "Cocoa": 0.8422,
         "Cotton": 0.8159,
         "Coffee": 0.7898,
-        "Natural Gas": 0.7739,
+        "Natural Gas": 0.774,
         "Sugar": 0.6899
       },
       "market_open": {
@@ -449423,7 +449423,7 @@
         "Cocoa": -0.8425,
         "Cotton": -0.8155,
         "Coffee": 0.7897,
-        "Natural Gas": 0.772,
+        "Natural Gas": 0.7722,
         "Sugar": -0.6989
       },
       "predictions_low_risk": {
@@ -449435,7 +449435,7 @@
         "Cocoa": -0.6091,
         "Cotton": -0.8155,
         "Coffee": 0.6155,
-        "Natural Gas": 0.6379,
+        "Natural Gas": 0.638,
         "Sugar": -0.6989
       },
       "actuals": {
@@ -449459,7 +449459,7 @@
         "Cocoa": 0.8425,
         "Cotton": 0.8155,
         "Coffee": 0.7897,
-        "Natural Gas": 0.772,
+        "Natural Gas": 0.7722,
         "Sugar": 0.6989
       },
       "market_open": {
@@ -449498,7 +449498,7 @@
         "Cocoa": -0.8421,
         "Cotton": -0.8143,
         "Coffee": 0.7888,
-        "Natural Gas": 0.7729,
+        "Natural Gas": 0.773,
         "Sugar": -0.6993
       },
       "predictions_low_risk": {
@@ -449510,7 +449510,7 @@
         "Cocoa": -0.6032,
         "Cotton": -0.8143,
         "Coffee": 0.6079,
-        "Natural Gas": 0.6399,
+        "Natural Gas": 0.64,
         "Sugar": -0.6993
       },
       "actuals": {
@@ -449534,7 +449534,7 @@
         "Cocoa": 0.8421,
         "Cotton": 0.8143,
         "Coffee": 0.7888,
-        "Natural Gas": 0.7729,
+        "Natural Gas": 0.773,
         "Sugar": 0.6993
       },
       "market_open": {
@@ -449573,7 +449573,7 @@
         "Cocoa": -0.8418,
         "Cotton": -0.8137,
         "Coffee": 0.788,
-        "Natural Gas": 0.7714,
+        "Natural Gas": 0.7716,
         "Sugar": -0.7027
       },
       "predictions_low_risk": {
@@ -449585,7 +449585,7 @@
         "Cocoa": -0.6082,
         "Cotton": -0.8137,
         "Coffee": 0.6106,
-        "Natural Gas": 0.6389,
+        "Natural Gas": 0.6391,
         "Sugar": -0.7027
       },
       "actuals": {
@@ -449609,7 +449609,7 @@
         "Cocoa": 0.8418,
         "Cotton": 0.8137,
         "Coffee": 0.788,
-        "Natural Gas": 0.7714,
+        "Natural Gas": 0.7716,
         "Sugar": 0.7027
       },
       "market_open": {
@@ -449798,7 +449798,7 @@
         "Cocoa": -0.839,
         "Cotton": -0.8122,
         "Coffee": 0.7872,
-        "Natural Gas": 0.7731,
+        "Natural Gas": 0.7732,
         "Sugar": -0.7289
       },
       "predictions_low_risk": {
@@ -449810,7 +449810,7 @@
         "Cocoa": -0.5971,
         "Cotton": -0.8122,
         "Coffee": 0.5967,
-        "Natural Gas": 0.6441,
+        "Natural Gas": 0.6442,
         "Sugar": -0.7289
       },
       "actuals": {
@@ -449834,7 +449834,7 @@
         "Cocoa": 0.839,
         "Cotton": 0.8122,
         "Coffee": 0.7872,
-        "Natural Gas": 0.7731,
+        "Natural Gas": 0.7732,
         "Sugar": 0.7289
       },
       "market_open": {
@@ -449873,7 +449873,7 @@
         "Cocoa": -0.8392,
         "Cotton": -0.8112,
         "Coffee": 0.786,
-        "Natural Gas": 0.7712,
+        "Natural Gas": 0.7715,
         "Sugar": -0.734
       },
       "predictions_low_risk": {
@@ -449885,7 +449885,7 @@
         "Cocoa": -0.5952,
         "Cotton": -0.8112,
         "Coffee": 0.6073,
-        "Natural Gas": 0.6429,
+        "Natural Gas": 0.6431,
         "Sugar": -0.734
       },
       "actuals": {
@@ -449909,7 +449909,7 @@
         "Cocoa": 0.8392,
         "Cotton": 0.8112,
         "Coffee": 0.786,
-        "Natural Gas": 0.7712,
+        "Natural Gas": 0.7715,
         "Sugar": 0.734
       },
       "market_open": {
@@ -449948,7 +449948,7 @@
         "Cocoa": -0.8398,
         "Cotton": -0.8116,
         "Coffee": 0.7875,
-        "Natural Gas": 0.7666,
+        "Natural Gas": 0.7672,
         "Sugar": -0.7361
       },
       "predictions_low_risk": {
@@ -449960,7 +449960,7 @@
         "Cocoa": -0.5908,
         "Cotton": -0.8116,
         "Coffee": 0.6082,
-        "Natural Gas": 0.638,
+        "Natural Gas": 0.6385,
         "Sugar": -0.7361
       },
       "actuals": {
@@ -449984,7 +449984,7 @@
         "Cocoa": 0.8398,
         "Cotton": 0.8116,
         "Coffee": 0.7875,
-        "Natural Gas": 0.7666,
+        "Natural Gas": 0.7672,
         "Sugar": 0.7361
       },
       "market_open": {
@@ -450023,7 +450023,7 @@
         "Cocoa": -0.8397,
         "Cotton": -0.8113,
         "Coffee": 0.7901,
-        "Natural Gas": 0.7663,
+        "Natural Gas": 0.767,
         "Sugar": -0.7471
       },
       "predictions_low_risk": {
@@ -450035,7 +450035,7 @@
         "Cocoa": -0.5907,
         "Cotton": -0.8113,
         "Coffee": 0.618,
-        "Natural Gas": 0.6372,
+        "Natural Gas": 0.6377,
         "Sugar": -0.7471
       },
       "actuals": {
@@ -450059,7 +450059,7 @@
         "Cocoa": 0.8397,
         "Cotton": 0.8113,
         "Coffee": 0.7901,
-        "Natural Gas": 0.7663,
+        "Natural Gas": 0.767,
         "Sugar": 0.7471
       },
       "market_open": {
@@ -450098,7 +450098,7 @@
         "Cocoa": -0.8398,
         "Cotton": -0.8114,
         "Coffee": 0.7907,
-        "Natural Gas": 0.7646,
+        "Natural Gas": 0.7654,
         "Sugar": -0.7544
       },
       "predictions_low_risk": {
@@ -450110,7 +450110,7 @@
         "Cocoa": -0.6003,
         "Cotton": -0.8114,
         "Coffee": 0.6132,
-        "Natural Gas": 0.6362,
+        "Natural Gas": 0.6368,
         "Sugar": -0.7544
       },
       "actuals": {
@@ -450134,7 +450134,7 @@
         "Cocoa": 0.8398,
         "Cotton": 0.8114,
         "Coffee": 0.7907,
-        "Natural Gas": 0.7646,
+        "Natural Gas": 0.7654,
         "Sugar": 0.7544
       },
       "market_open": {
@@ -450173,7 +450173,7 @@
         "Cocoa": -0.8399,
         "Cotton": -0.8123,
         "Coffee": 0.7879,
-        "Natural Gas": 0.7692,
+        "Natural Gas": 0.7697,
         "Sugar": -0.7632
       },
       "predictions_low_risk": {
@@ -450185,7 +450185,7 @@
         "Cocoa": -0.5825,
         "Cotton": -0.8123,
         "Coffee": 0.6161,
-        "Natural Gas": 0.6378,
+        "Natural Gas": 0.6382,
         "Sugar": -0.7632
       },
       "actuals": {
@@ -450209,7 +450209,7 @@
         "Cocoa": 0.8399,
         "Cotton": 0.8123,
         "Coffee": 0.7879,
-        "Natural Gas": 0.7692,
+        "Natural Gas": 0.7697,
         "Sugar": 0.7632
       },
       "market_open": {
@@ -450248,7 +450248,7 @@
         "Cocoa": -0.8395,
         "Cotton": -0.8129,
         "Coffee": 0.7892,
-        "Natural Gas": 0.7707,
+        "Natural Gas": 0.771,
         "Sugar": -0.7636
       },
       "predictions_low_risk": {
@@ -450260,7 +450260,7 @@
         "Cocoa": -0.5765,
         "Cotton": -0.8129,
         "Coffee": 0.6283,
-        "Natural Gas": 0.6465,
+        "Natural Gas": 0.6468,
         "Sugar": -0.7636
       },
       "actuals": {
@@ -450284,7 +450284,7 @@
         "Cocoa": 0.8395,
         "Cotton": 0.8129,
         "Coffee": 0.7892,
-        "Natural Gas": 0.7707,
+        "Natural Gas": 0.771,
         "Sugar": 0.7636
       },
       "market_open": {
@@ -450323,7 +450323,7 @@
         "Cocoa": -0.8378,
         "Cotton": -0.8118,
         "Coffee": 0.7917,
-        "Natural Gas": 0.7737,
+        "Natural Gas": 0.7738,
         "Sugar": -0.7706
       },
       "predictions_low_risk": {
@@ -450335,7 +450335,7 @@
         "Cocoa": -0.5962,
         "Cotton": -0.8118,
         "Coffee": 0.6283,
-        "Natural Gas": 0.6486,
+        "Natural Gas": 0.6487,
         "Sugar": -0.7706
       },
       "actuals": {
@@ -450359,7 +450359,7 @@
         "Cocoa": 0.8378,
         "Cotton": 0.8118,
         "Coffee": 0.7917,
-        "Natural Gas": 0.7737,
+        "Natural Gas": 0.7738,
         "Sugar": 0.7706
       },
       "market_open": {
@@ -450398,7 +450398,7 @@
         "Cocoa": -0.8384,
         "Cotton": -0.8119,
         "Coffee": 0.79,
-        "Natural Gas": 0.778,
+        "Natural Gas": 0.7778,
         "Sugar": -0.7848
       },
       "predictions_low_risk": {
@@ -450410,7 +450410,7 @@
         "Cocoa": -0.614,
         "Cotton": -0.8119,
         "Coffee": 0.6265,
-        "Natural Gas": 0.6516,
+        "Natural Gas": 0.6513,
         "Sugar": -0.7848
       },
       "actuals": {
@@ -450434,7 +450434,7 @@
         "Cocoa": 0.8384,
         "Cotton": 0.8119,
         "Coffee": 0.79,
-        "Natural Gas": 0.778,
+        "Natural Gas": 0.7778,
         "Sugar": 0.7848
       },
       "market_open": {
@@ -450473,7 +450473,7 @@
         "Cocoa": -0.8399,
         "Cotton": -0.7901,
         "Coffee": 0.788,
-        "Natural Gas": 0.7775,
+        "Natural Gas": 0.7773,
         "Sugar": -0.7854
       },
       "predictions_low_risk": {
@@ -450485,7 +450485,7 @@
         "Cocoa": -0.6227,
         "Cotton": -0.7901,
         "Coffee": 0.6275,
-        "Natural Gas": 0.654,
+        "Natural Gas": 0.6539,
         "Sugar": -0.7854
       },
       "actuals": {
@@ -450509,7 +450509,7 @@
         "Cocoa": 0.8399,
         "Cotton": 0.7901,
         "Coffee": 0.788,
-        "Natural Gas": 0.7775,
+        "Natural Gas": 0.7773,
         "Sugar": 0.7854
       },
       "market_open": {
@@ -450548,7 +450548,7 @@
         "Cocoa": -0.8139,
         "Cotton": -0.7901,
         "Coffee": 0.7876,
-        "Natural Gas": 0.7764,
+        "Natural Gas": 0.7762,
         "Sugar": -0.772
       },
       "predictions_low_risk": {
@@ -450560,7 +450560,7 @@
         "Cocoa": -0.6037,
         "Cotton": -0.7901,
         "Coffee": 0.6287,
-        "Natural Gas": 0.6527,
+        "Natural Gas": 0.6526,
         "Sugar": -0.772
       },
       "actuals": {
@@ -450584,7 +450584,7 @@
         "Cocoa": 0.8139,
         "Cotton": 0.7901,
         "Coffee": 0.7876,
-        "Natural Gas": 0.7764,
+        "Natural Gas": 0.7762,
         "Sugar": 0.772
       },
       "market_open": {
@@ -450623,7 +450623,7 @@
         "Cocoa": -0.7322,
         "Cotton": -0.7901,
         "Coffee": 0.7594,
-        "Natural Gas": 0.7774,
+        "Natural Gas": 0.7772,
         "Sugar": -0.7663
       },
       "predictions_low_risk": {
@@ -450635,7 +450635,7 @@
         "Cocoa": -0.5529,
         "Cotton": -0.7901,
         "Coffee": 0.6098,
-        "Natural Gas": 0.6443,
+        "Natural Gas": 0.6442,
         "Sugar": -0.7663
       },
       "actuals": {
@@ -450659,7 +450659,7 @@
         "Cocoa": 0.8139,
         "Cotton": 0.7901,
         "Coffee": 0.7594,
-        "Natural Gas": 0.7774,
+        "Natural Gas": 0.7772,
         "Sugar": 0.7663
       },
       "market_open": {
@@ -450848,7 +450848,7 @@
         "Cocoa": -0.6573,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3508,
+        "Natural Gas": 0.3501,
         "Sugar": -0.7384
       },
       "predictions_low_risk": {
@@ -450860,7 +450860,7 @@
         "Cocoa": -0.4951,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.2892,
+        "Natural Gas": 0.2886,
         "Sugar": -0.7384
       },
       "actuals": {
@@ -450884,7 +450884,7 @@
         "Cocoa": 0.718,
         "Cotton": 0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3508,
+        "Natural Gas": 0.3501,
         "Sugar": 0.7384
       },
       "market_open": {
@@ -451298,7 +451298,7 @@
         "Cocoa": -0.6105,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3516,
+        "Natural Gas": 0.3508,
         "Sugar": -0.7389
       },
       "predictions_low_risk": {
@@ -451310,7 +451310,7 @@
         "Cocoa": -0.4752,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.2665,
+        "Natural Gas": 0.2659,
         "Sugar": -0.7389
       },
       "actuals": {
@@ -451334,7 +451334,7 @@
         "Cocoa": 0.718,
         "Cotton": 0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3516,
+        "Natural Gas": 0.3508,
         "Sugar": 0.7389
       },
       "market_open": {
@@ -451373,7 +451373,7 @@
         "Cocoa": -0.6025,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3533,
+        "Natural Gas": 0.3524,
         "Sugar": -0.7301
       },
       "predictions_low_risk": {
@@ -451385,7 +451385,7 @@
         "Cocoa": -0.4808,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.2674,
+        "Natural Gas": 0.2667,
         "Sugar": -0.7301
       },
       "actuals": {
@@ -451409,7 +451409,7 @@
         "Cocoa": 0.718,
         "Cotton": 0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3533,
+        "Natural Gas": 0.3524,
         "Sugar": 0.7301
       },
       "market_open": {
@@ -451448,7 +451448,7 @@
         "Cocoa": -0.6026,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3603,
+        "Natural Gas": 0.3589,
         "Sugar": -0.7379
       },
       "predictions_low_risk": {
@@ -451460,7 +451460,7 @@
         "Cocoa": -0.4628,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.272,
+        "Natural Gas": 0.2709,
         "Sugar": -0.7379
       },
       "actuals": {
@@ -451484,7 +451484,7 @@
         "Cocoa": 0.718,
         "Cotton": 0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3603,
+        "Natural Gas": 0.3589,
         "Sugar": 0.7379
       },
       "market_open": {
@@ -451523,7 +451523,7 @@
         "Cocoa": -0.6078,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3599,
+        "Natural Gas": 0.3585,
         "Sugar": -0.7324
       },
       "predictions_low_risk": {
@@ -451535,7 +451535,7 @@
         "Cocoa": -0.458,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.2703,
+        "Natural Gas": 0.2693,
         "Sugar": -0.7324
       },
       "actuals": {
@@ -451559,7 +451559,7 @@
         "Cocoa": 0.718,
         "Cotton": 0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3599,
+        "Natural Gas": 0.3585,
         "Sugar": 0.7324
       },
       "market_open": {
@@ -451598,7 +451598,7 @@
         "Cocoa": -0.6078,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3632,
+        "Natural Gas": 0.3615,
         "Sugar": -0.7254
       },
       "predictions_low_risk": {
@@ -451610,7 +451610,7 @@
         "Cocoa": -0.4594,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.2755,
+        "Natural Gas": 0.2743,
         "Sugar": -0.7254
       },
       "actuals": {
@@ -451634,7 +451634,7 @@
         "Cocoa": 0.718,
         "Cotton": 0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3632,
+        "Natural Gas": 0.3615,
         "Sugar": 0.7254
       },
       "market_open": {
@@ -451673,7 +451673,7 @@
         "Cocoa": -0.6057,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3622,
+        "Natural Gas": 0.3606,
         "Sugar": -0.712
       },
       "predictions_low_risk": {
@@ -451685,7 +451685,7 @@
         "Cocoa": -0.4594,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.274,
+        "Natural Gas": 0.2728,
         "Sugar": -0.712
       },
       "actuals": {
@@ -451709,7 +451709,7 @@
         "Cocoa": 0.718,
         "Cotton": 0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3622,
+        "Natural Gas": 0.3606,
         "Sugar": 0.712
       },
       "market_open": {
@@ -451748,7 +451748,7 @@
         "Cocoa": -0.6057,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3577,
+        "Natural Gas": 0.3564,
         "Sugar": -0.6952
       },
       "predictions_low_risk": {
@@ -451760,7 +451760,7 @@
         "Cocoa": -0.4651,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.2717,
+        "Natural Gas": 0.2707,
         "Sugar": -0.6952
       },
       "actuals": {
@@ -451784,7 +451784,7 @@
         "Cocoa": 0.718,
         "Cotton": 0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3577,
+        "Natural Gas": 0.3564,
         "Sugar": 0.6952
       },
       "market_open": {
@@ -451823,7 +451823,7 @@
         "Cocoa": -0.6075,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3566,
+        "Natural Gas": 0.3555,
         "Sugar": -0.6892
       },
       "predictions_low_risk": {
@@ -451835,7 +451835,7 @@
         "Cocoa": -0.4649,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.2709,
+        "Natural Gas": 0.27,
         "Sugar": -0.6892
       },
       "actuals": {
@@ -451859,7 +451859,7 @@
         "Cocoa": 0.718,
         "Cotton": 0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3566,
+        "Natural Gas": 0.3555,
         "Sugar": 0.6892
       },
       "market_open": {
@@ -451898,7 +451898,7 @@
         "Cocoa": -0.6098,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3589,
+        "Natural Gas": 0.3576,
         "Sugar": -0.6732
       },
       "predictions_low_risk": {
@@ -451910,7 +451910,7 @@
         "Cocoa": -0.4645,
         "Cotton": -0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.2621,
+        "Natural Gas": 0.2611,
         "Sugar": -0.6732
       },
       "actuals": {
@@ -451934,7 +451934,7 @@
         "Cocoa": 0.718,
         "Cotton": 0.7901,
         "Coffee": 0.0,
-        "Natural Gas": 0.3589,
+        "Natural Gas": 0.3576,
         "Sugar": 0.6732
       },
       "market_open": {
@@ -451973,7 +451973,7 @@
         "Cocoa": -0.6118,
         "Cotton": -0.8216,
         "Coffee": 0.0,
-        "Natural Gas": 0.3725,
+        "Natural Gas": 0.3712,
         "Sugar": -0.6646
       },
       "predictions_low_risk": {
@@ -451985,7 +451985,7 @@
         "Cocoa": -0.4656,
         "Cotton": -0.8216,
         "Coffee": 0.0,
-        "Natural Gas": 0.2701,
+        "Natural Gas": 0.2691,
         "Sugar": -0.6646
       },
       "actuals": {
@@ -452009,7 +452009,7 @@
         "Cocoa": 0.718,
         "Cotton": 0.8216,
         "Coffee": 0.0,
-        "Natural Gas": 0.3725,
+        "Natural Gas": 0.3712,
         "Sugar": 0.6646
       },
       "market_open": {
@@ -452048,7 +452048,7 @@
         "Cocoa": -0.6118,
         "Cotton": -0.8212,
         "Coffee": 0.0,
-        "Natural Gas": 0.3781,
+        "Natural Gas": 0.3764,
         "Sugar": -0.6705
       },
       "predictions_low_risk": {
@@ -452060,7 +452060,7 @@
         "Cocoa": -0.4656,
         "Cotton": -0.8212,
         "Coffee": 0.0,
-        "Natural Gas": 0.2745,
+        "Natural Gas": 0.2733,
         "Sugar": -0.6705
       },
       "actuals": {
@@ -452084,7 +452084,7 @@
         "Cocoa": 0.718,
         "Cotton": 0.8212,
         "Coffee": 0.0,
-        "Natural Gas": 0.3781,
+        "Natural Gas": 0.3764,
         "Sugar": 0.6705
       },
       "market_open": {
@@ -452123,7 +452123,7 @@
         "Cocoa": -0.5973,
         "Cotton": -0.8207,
         "Coffee": 0.0,
-        "Natural Gas": 0.3776,
+        "Natural Gas": 0.3759,
         "Sugar": -0.6749
       },
       "predictions_low_risk": {
@@ -452135,7 +452135,7 @@
         "Cocoa": -0.4554,
         "Cotton": -0.8207,
         "Coffee": 0.0,
-        "Natural Gas": 0.2902,
+        "Natural Gas": 0.2889,
         "Sugar": -0.6749
       },
       "actuals": {
@@ -452159,7 +452159,7 @@
         "Cocoa": 0.718,
         "Cotton": 0.8207,
         "Coffee": 0.0,
-        "Natural Gas": 0.3776,
+        "Natural Gas": 0.3759,
         "Sugar": 0.6749
       },
       "market_open": {
@@ -452198,7 +452198,7 @@
         "Cocoa": -0.5973,
         "Cotton": -0.8206,
         "Coffee": 0.0,
-        "Natural Gas": 0.3752,
+        "Natural Gas": 0.3737,
         "Sugar": -0.6777
       },
       "predictions_low_risk": {
@@ -452210,7 +452210,7 @@
         "Cocoa": -0.4574,
         "Cotton": -0.8206,
         "Coffee": 0.0,
-        "Natural Gas": 0.2586,
+        "Natural Gas": 0.2575,
         "Sugar": -0.6777
       },
       "actuals": {
@@ -452234,7 +452234,7 @@
         "Cocoa": 0.718,
         "Cotton": 0.8206,
         "Coffee": 0.0,
-        "Natural Gas": 0.3752,
+        "Natural Gas": 0.3737,
         "Sugar": 0.6777
       },
       "market_open": {
@@ -452273,7 +452273,7 @@
         "Cocoa": -0.5981,
         "Cotton": -0.8205,
         "Coffee": 0.0,
-        "Natural Gas": 0.3839,
+        "Natural Gas": 0.3819,
         "Sugar": -0.6846
       },
       "predictions_low_risk": {
@@ -452285,7 +452285,7 @@
         "Cocoa": -0.4578,
         "Cotton": -0.8205,
         "Coffee": 0.0,
-        "Natural Gas": 0.2616,
+        "Natural Gas": 0.2602,
         "Sugar": -0.6846
       },
       "actuals": {
@@ -452309,7 +452309,7 @@
         "Cocoa": 0.718,
         "Cotton": 0.8205,
         "Coffee": 0.0,
-        "Natural Gas": 0.3839,
+        "Natural Gas": 0.3819,
         "Sugar": 0.6846
       },
       "market_open": {
@@ -452348,7 +452348,7 @@
         "Cocoa": -0.6781,
         "Cotton": -0.8198,
         "Coffee": 0.0,
-        "Natural Gas": 0.795,
+        "Natural Gas": 0.7938,
         "Sugar": -0.69
       },
       "predictions_low_risk": {
@@ -452360,7 +452360,7 @@
         "Cocoa": -0.5182,
         "Cotton": -0.8198,
         "Coffee": 0.0,
-        "Natural Gas": 0.5412,
+        "Natural Gas": 0.5403,
         "Sugar": -0.69
       },
       "actuals": {
@@ -452384,7 +452384,7 @@
         "Cocoa": 0.8139,
         "Cotton": 0.8198,
         "Coffee": 0.0,
-        "Natural Gas": 0.795,
+        "Natural Gas": 0.7938,
         "Sugar": 0.69
       },
       "market_open": {
@@ -452423,7 +452423,7 @@
         "Cocoa": -0.6853,
         "Cotton": -0.8187,
         "Coffee": 0.0,
-        "Natural Gas": 0.7935,
+        "Natural Gas": 0.7924,
         "Sugar": -0.6821
       },
       "predictions_low_risk": {
@@ -452435,7 +452435,7 @@
         "Cocoa": -0.5221,
         "Cotton": -0.8187,
         "Coffee": 0.0,
-        "Natural Gas": 0.5411,
+        "Natural Gas": 0.5404,
         "Sugar": -0.6821
       },
       "actuals": {
@@ -452459,7 +452459,7 @@
         "Cocoa": 0.8139,
         "Cotton": 0.8187,
         "Coffee": 0.0,
-        "Natural Gas": 0.7935,
+        "Natural Gas": 0.7924,
         "Sugar": 0.6821
       },
       "market_open": {
@@ -452498,7 +452498,7 @@
         "Cocoa": -0.6749,
         "Cotton": -0.8179,
         "Coffee": 0.0,
-        "Natural Gas": 0.7969,
+        "Natural Gas": 0.7956,
         "Sugar": -0.6842
       },
       "predictions_low_risk": {
@@ -452510,7 +452510,7 @@
         "Cocoa": -0.5213,
         "Cotton": -0.8179,
         "Coffee": 0.0,
-        "Natural Gas": 0.5392,
+        "Natural Gas": 0.5382,
         "Sugar": -0.6842
       },
       "actuals": {
@@ -452534,7 +452534,7 @@
         "Cocoa": 0.8139,
         "Cotton": 0.8179,
         "Coffee": 0.0,
-        "Natural Gas": 0.7969,
+        "Natural Gas": 0.7956,
         "Sugar": 0.6842
       },
       "market_open": {
@@ -452573,7 +452573,7 @@
         "Cocoa": -0.6749,
         "Cotton": -0.8173,
         "Coffee": 0.0,
-        "Natural Gas": 0.7974,
+        "Natural Gas": 0.7961,
         "Sugar": -0.668
       },
       "predictions_low_risk": {
@@ -452585,7 +452585,7 @@
         "Cocoa": -0.5225,
         "Cotton": -0.8173,
         "Coffee": 0.0,
-        "Natural Gas": 0.538,
+        "Natural Gas": 0.5371,
         "Sugar": -0.668
       },
       "actuals": {
@@ -452609,7 +452609,7 @@
         "Cocoa": 0.8139,
         "Cotton": 0.8173,
         "Coffee": 0.0,
-        "Natural Gas": 0.7974,
+        "Natural Gas": 0.7961,
         "Sugar": 0.668
       },
       "market_open": {
@@ -452648,7 +452648,7 @@
         "Cocoa": -0.7113,
         "Cotton": -0.8164,
         "Coffee": 0.0,
-        "Natural Gas": 0.7941,
+        "Natural Gas": 0.7929,
         "Sugar": -0.6766
       },
       "predictions_low_risk": {
@@ -452660,7 +452660,7 @@
         "Cocoa": -0.5425,
         "Cotton": -0.8164,
         "Coffee": 0.0,
-        "Natural Gas": 0.5379,
+        "Natural Gas": 0.5371,
         "Sugar": -0.6766
       },
       "actuals": {
@@ -452684,7 +452684,7 @@
         "Cocoa": 0.8442,
         "Cotton": 0.8164,
         "Coffee": 0.0,
-        "Natural Gas": 0.7941,
+        "Natural Gas": 0.7929,
         "Sugar": 0.6766
       },
       "market_open": {
@@ -452723,7 +452723,7 @@
         "Cocoa": -0.71,
         "Cotton": -0.8178,
         "Coffee": 0.0,
-        "Natural Gas": 0.7999,
+        "Natural Gas": 0.7984,
         "Sugar": -0.6865
       },
       "predictions_low_risk": {
@@ -452735,7 +452735,7 @@
         "Cocoa": -0.4709,
         "Cotton": -0.8178,
         "Coffee": 0.0,
-        "Natural Gas": 0.5335,
+        "Natural Gas": 0.5325,
         "Sugar": -0.6865
       },
       "actuals": {
@@ -452759,7 +452759,7 @@
         "Cocoa": 0.8426,
         "Cotton": 0.8178,
         "Coffee": 0.0,
-        "Natural Gas": 0.7999,
+        "Natural Gas": 0.7984,
         "Sugar": 0.6865
       },
       "market_open": {
@@ -452798,7 +452798,7 @@
         "Cocoa": -0.7207,
         "Cotton": -0.8173,
         "Coffee": 0.0,
-        "Natural Gas": 0.7957,
+        "Natural Gas": 0.7944,
         "Sugar": -0.6886
       },
       "predictions_low_risk": {
@@ -452810,7 +452810,7 @@
         "Cocoa": -0.4699,
         "Cotton": -0.8173,
         "Coffee": 0.0,
-        "Natural Gas": 0.5264,
+        "Natural Gas": 0.5256,
         "Sugar": -0.6886
       },
       "actuals": {
@@ -452834,7 +452834,7 @@
         "Cocoa": 0.8418,
         "Cotton": 0.8173,
         "Coffee": 0.0,
-        "Natural Gas": 0.7957,
+        "Natural Gas": 0.7944,
         "Sugar": 0.6886
       },
       "market_open": {
@@ -452873,7 +452873,7 @@
         "Cocoa": -0.7197,
         "Cotton": -0.8172,
         "Coffee": 0.0,
-        "Natural Gas": 0.7926,
+        "Natural Gas": 0.7915,
         "Sugar": -0.6993
       },
       "predictions_low_risk": {
@@ -452885,7 +452885,7 @@
         "Cocoa": -0.4639,
         "Cotton": -0.8172,
         "Coffee": 0.0,
-        "Natural Gas": 0.5244,
+        "Natural Gas": 0.5236,
         "Sugar": -0.6993
       },
       "actuals": {
@@ -452909,7 +452909,7 @@
         "Cocoa": 0.8406,
         "Cotton": 0.8172,
         "Coffee": 0.0,
-        "Natural Gas": 0.7926,
+        "Natural Gas": 0.7915,
         "Sugar": 0.6993
       },
       "market_open": {
@@ -452948,7 +452948,7 @@
         "Cocoa": -0.7091,
         "Cotton": -0.8171,
         "Coffee": 0.0,
-        "Natural Gas": 0.7918,
+        "Natural Gas": 0.7907,
         "Sugar": -0.697
       },
       "predictions_low_risk": {
@@ -452960,7 +452960,7 @@
         "Cocoa": -0.4621,
         "Cotton": -0.8171,
         "Coffee": 0.0,
-        "Natural Gas": 0.5123,
+        "Natural Gas": 0.5116,
         "Sugar": -0.697
       },
       "actuals": {
@@ -452984,7 +452984,7 @@
         "Cocoa": 0.8396,
         "Cotton": 0.8171,
         "Coffee": 0.0,
-        "Natural Gas": 0.7925,
+        "Natural Gas": 0.7915,
         "Sugar": 0.697
       },
       "market_open": {
@@ -453023,7 +453023,7 @@
         "Cocoa": -0.7096,
         "Cotton": -0.8174,
         "Coffee": 0.0,
-        "Natural Gas": 0.7861,
+        "Natural Gas": 0.7854,
         "Sugar": -0.7012
       },
       "predictions_low_risk": {
@@ -453035,7 +453035,7 @@
         "Cocoa": -0.4613,
         "Cotton": -0.8174,
         "Coffee": 0.0,
-        "Natural Gas": 0.5083,
+        "Natural Gas": 0.5078,
         "Sugar": -0.7012
       },
       "actuals": {
@@ -453059,7 +453059,7 @@
         "Cocoa": 0.8401,
         "Cotton": 0.8174,
         "Coffee": 0.0,
-        "Natural Gas": 0.7863,
+        "Natural Gas": 0.7856,
         "Sugar": 0.7012
       },
       "market_open": {
@@ -453098,7 +453098,7 @@
         "Cocoa": -0.7115,
         "Cotton": -0.8184,
         "Coffee": 0.0,
-        "Natural Gas": 0.775,
+        "Natural Gas": 0.7744,
         "Sugar": -0.6965
       },
       "predictions_low_risk": {
@@ -453110,7 +453110,7 @@
         "Cocoa": -0.463,
         "Cotton": -0.8184,
         "Coffee": 0.0,
-        "Natural Gas": 0.5076,
+        "Natural Gas": 0.5073,
         "Sugar": -0.6965
       },
       "actuals": {
@@ -453134,7 +453134,7 @@
         "Cocoa": 0.8399,
         "Cotton": 0.8184,
         "Coffee": 0.0,
-        "Natural Gas": 0.7837,
+        "Natural Gas": 0.7832,
         "Sugar": 0.6965
       },
       "market_open": {
@@ -453173,7 +453173,7 @@
         "Cocoa": -0.7109,
         "Cotton": -0.8175,
         "Coffee": 0.0,
-        "Natural Gas": 0.7755,
+        "Natural Gas": 0.775,
         "Sugar": -0.6932
       },
       "predictions_low_risk": {
@@ -453185,7 +453185,7 @@
         "Cocoa": -0.4405,
         "Cotton": -0.8175,
         "Coffee": 0.0,
-        "Natural Gas": 0.4441,
+        "Natural Gas": 0.4438,
         "Sugar": -0.6932
       },
       "actuals": {
@@ -453209,7 +453209,7 @@
         "Cocoa": 0.8391,
         "Cotton": 0.8175,
         "Coffee": 0.0,
-        "Natural Gas": 0.7843,
+        "Natural Gas": 0.7837,
         "Sugar": 0.6932
       },
       "market_open": {
@@ -453248,7 +453248,7 @@
         "Cocoa": -0.7114,
         "Cotton": -0.8183,
         "Coffee": 0.0,
-        "Natural Gas": 0.7811,
+        "Natural Gas": 0.7801,
         "Sugar": -0.7148
       },
       "predictions_low_risk": {
@@ -453260,7 +453260,7 @@
         "Cocoa": -0.4363,
         "Cotton": -0.8183,
         "Coffee": 0.0,
-        "Natural Gas": 0.4167,
+        "Natural Gas": 0.4162,
         "Sugar": -0.7148
       },
       "actuals": {
@@ -453284,7 +453284,7 @@
         "Cocoa": 0.8397,
         "Cotton": 0.8183,
         "Coffee": 0.0,
-        "Natural Gas": 0.7899,
+        "Natural Gas": 0.7889,
         "Sugar": 0.7148
       },
       "market_open": {
@@ -453323,7 +453323,7 @@
         "Cocoa": -0.7129,
         "Cotton": -0.8178,
         "Coffee": 0.0,
-        "Natural Gas": 0.7777,
+        "Natural Gas": 0.777,
         "Sugar": -0.7041
       },
       "predictions_low_risk": {
@@ -453335,7 +453335,7 @@
         "Cocoa": -0.436,
         "Cotton": -0.8178,
         "Coffee": 0.0,
-        "Natural Gas": 0.4145,
+        "Natural Gas": 0.4141,
         "Sugar": -0.7041
       },
       "actuals": {
@@ -453359,7 +453359,7 @@
         "Cocoa": 0.8392,
         "Cotton": 0.8178,
         "Coffee": 0.0,
-        "Natural Gas": 0.7865,
+        "Natural Gas": 0.7858,
         "Sugar": 0.7041
       },
       "market_open": {
@@ -453398,7 +453398,7 @@
         "Cocoa": -0.7489,
         "Cotton": -0.8187,
         "Coffee": 0.0,
-        "Natural Gas": 0.7731,
+        "Natural Gas": 0.7726,
         "Sugar": -0.6995
       },
       "predictions_low_risk": {
@@ -453410,7 +453410,7 @@
         "Cocoa": -0.4401,
         "Cotton": -0.8187,
         "Coffee": 0.0,
-        "Natural Gas": 0.4118,
+        "Natural Gas": 0.4115,
         "Sugar": -0.6995
       },
       "actuals": {
@@ -453434,7 +453434,7 @@
         "Cocoa": 0.8391,
         "Cotton": 0.8187,
         "Coffee": 0.0,
-        "Natural Gas": 0.7834,
+        "Natural Gas": 0.7828,
         "Sugar": 0.6995
       },
       "market_open": {
@@ -453473,7 +453473,7 @@
         "Cocoa": -0.7506,
         "Cotton": -0.8189,
         "Coffee": 0.0,
-        "Natural Gas": 0.7626,
+        "Natural Gas": 0.7619,
         "Sugar": -0.7136
       },
       "predictions_low_risk": {
@@ -453485,7 +453485,7 @@
         "Cocoa": -0.4356,
         "Cotton": -0.8189,
         "Coffee": 0.0,
-        "Natural Gas": 0.3721,
+        "Natural Gas": 0.3718,
         "Sugar": -0.7136
       },
       "actuals": {
@@ -453509,7 +453509,7 @@
         "Cocoa": 0.8386,
         "Cotton": 0.8189,
         "Coffee": 0.0,
-        "Natural Gas": 0.7851,
+        "Natural Gas": 0.7845,
         "Sugar": 0.7136
       },
       "market_open": {
@@ -453548,7 +453548,7 @@
         "Cocoa": -0.7628,
         "Cotton": -0.8175,
         "Coffee": 0.0,
-        "Natural Gas": 0.7524,
+        "Natural Gas": 0.7521,
         "Sugar": -0.72
       },
       "predictions_low_risk": {
@@ -453560,7 +453560,7 @@
         "Cocoa": -0.4334,
         "Cotton": -0.8175,
         "Coffee": 0.0,
-        "Natural Gas": 0.3697,
+        "Natural Gas": 0.3695,
         "Sugar": -0.72
       },
       "actuals": {
@@ -453584,7 +453584,7 @@
         "Cocoa": 0.8377,
         "Cotton": 0.8175,
         "Coffee": 0.0,
-        "Natural Gas": 0.7794,
+        "Natural Gas": 0.7791,
         "Sugar": 0.72
       },
       "market_open": {
@@ -453623,7 +453623,7 @@
         "Cocoa": -0.7626,
         "Cotton": -0.8178,
         "Coffee": 0.0,
-        "Natural Gas": 0.751,
+        "Natural Gas": 0.7508,
         "Sugar": -0.7108
       },
       "predictions_low_risk": {
@@ -453635,7 +453635,7 @@
         "Cocoa": -0.4243,
         "Cotton": -0.8178,
         "Coffee": 0.0,
-        "Natural Gas": 0.3675,
+        "Natural Gas": 0.3674,
         "Sugar": -0.7108
       },
       "actuals": {
@@ -453659,7 +453659,7 @@
         "Cocoa": 0.8374,
         "Cotton": 0.8178,
         "Coffee": 0.0,
-        "Natural Gas": 0.7779,
+        "Natural Gas": 0.7777,
         "Sugar": 0.7108
       },
       "market_open": {
@@ -453698,7 +453698,7 @@
         "Cocoa": -0.7687,
         "Cotton": -0.8175,
         "Coffee": 0.0,
-        "Natural Gas": 0.2238,
+        "Natural Gas": 0.2236,
         "Sugar": -0.7312
       },
       "predictions_low_risk": {
@@ -453710,7 +453710,7 @@
         "Cocoa": -0.4257,
         "Cotton": -0.8175,
         "Coffee": 0.0,
-        "Natural Gas": 0.2423,
+        "Natural Gas": 0.2421,
         "Sugar": -0.7312
       },
       "actuals": {
@@ -453734,7 +453734,7 @@
         "Cocoa": 0.8382,
         "Cotton": 0.8175,
         "Coffee": 0.0,
-        "Natural Gas": 0.7859,
+        "Natural Gas": 0.7852,
         "Sugar": 0.7312
       },
       "market_open": {
@@ -453773,7 +453773,7 @@
         "Cocoa": -0.7632,
         "Cotton": -0.8168,
         "Coffee": 0.0,
-        "Natural Gas": 0.2233,
+        "Natural Gas": 0.2231,
         "Sugar": -0.7212
       },
       "predictions_low_risk": {
@@ -453785,7 +453785,7 @@
         "Cocoa": -0.4263,
         "Cotton": -0.8168,
         "Coffee": 0.0,
-        "Natural Gas": 0.2401,
+        "Natural Gas": 0.2399,
         "Sugar": -0.7212
       },
       "actuals": {
@@ -453809,7 +453809,7 @@
         "Cocoa": 0.8386,
         "Cotton": 0.8168,
         "Coffee": 0.0,
-        "Natural Gas": 0.7842,
+        "Natural Gas": 0.7836,
         "Sugar": 0.7212
       },
       "market_open": {
@@ -453848,7 +453848,7 @@
         "Cocoa": -0.7722,
         "Cotton": -0.8169,
         "Coffee": -0.7859,
-        "Natural Gas": -0.4262,
+        "Natural Gas": -0.4264,
         "Sugar": -0.737
       },
       "predictions_low_risk": {
@@ -453860,7 +453860,7 @@
         "Cocoa": -0.4258,
         "Cotton": -0.8169,
         "Coffee": -0.7477,
-        "Natural Gas": -0.233,
+        "Natural Gas": -0.2331,
         "Sugar": -0.737
       },
       "actuals": {
@@ -453884,7 +453884,7 @@
         "Cocoa": 0.8388,
         "Cotton": 0.8169,
         "Coffee": 0.7859,
-        "Natural Gas": 0.7922,
+        "Natural Gas": 0.7926,
         "Sugar": 0.737
       },
       "market_open": {
@@ -453923,7 +453923,7 @@
         "Cocoa": -0.7745,
         "Cotton": -0.8167,
         "Coffee": -0.7841,
-        "Natural Gas": -0.4248,
+        "Natural Gas": -0.4251,
         "Sugar": -0.7305
       },
       "predictions_low_risk": {
@@ -453935,7 +453935,7 @@
         "Cocoa": -0.4254,
         "Cotton": -0.8167,
         "Coffee": -0.7199,
-        "Natural Gas": -0.2332,
+        "Natural Gas": -0.2333,
         "Sugar": -0.7305
       },
       "actuals": {
@@ -453959,7 +453959,7 @@
         "Cocoa": 0.8393,
         "Cotton": 0.8167,
         "Coffee": 0.7841,
-        "Natural Gas": 0.792,
+        "Natural Gas": 0.7925,
         "Sugar": 0.7305
       },
       "market_open": {
@@ -453998,7 +453998,7 @@
         "Cocoa": -0.8307,
         "Cotton": -0.8172,
         "Coffee": -0.7857,
-        "Natural Gas": -0.4257,
+        "Natural Gas": -0.426,
         "Sugar": -0.719
       },
       "predictions_low_risk": {
@@ -454010,7 +454010,7 @@
         "Cocoa": -0.4337,
         "Cotton": -0.8172,
         "Coffee": -0.7343,
-        "Natural Gas": -0.2332,
+        "Natural Gas": -0.2334,
         "Sugar": -0.719
       },
       "actuals": {
@@ -454034,7 +454034,7 @@
         "Cocoa": 0.8394,
         "Cotton": 0.8172,
         "Coffee": 0.7857,
-        "Natural Gas": 0.7927,
+        "Natural Gas": 0.7931,
         "Sugar": 0.719
       },
       "market_open": {
@@ -454073,7 +454073,7 @@
         "Cocoa": -0.8368,
         "Cotton": -0.8169,
         "Coffee": -0.7868,
-        "Natural Gas": -0.4255,
+        "Natural Gas": -0.4257,
         "Sugar": -0.7206
       },
       "predictions_low_risk": {
@@ -454085,7 +454085,7 @@
         "Cocoa": -0.4298,
         "Cotton": -0.8169,
         "Coffee": -0.7352,
-        "Natural Gas": -0.2335,
+        "Natural Gas": -0.2336,
         "Sugar": -0.7206
       },
       "actuals": {
@@ -454109,7 +454109,7 @@
         "Cocoa": 0.8383,
         "Cotton": 0.8169,
         "Coffee": 0.7868,
-        "Natural Gas": 0.7933,
+        "Natural Gas": 0.7937,
         "Sugar": 0.7206
       },
       "market_open": {
@@ -454148,7 +454148,7 @@
         "Cocoa": -0.8369,
         "Cotton": -0.8171,
         "Coffee": -0.783,
-        "Natural Gas": -0.4256,
+        "Natural Gas": -0.4258,
         "Sugar": -0.71
       },
       "predictions_low_risk": {
@@ -454160,7 +454160,7 @@
         "Cocoa": -0.4315,
         "Cotton": -0.8171,
         "Coffee": -0.7252,
-        "Natural Gas": -0.2336,
+        "Natural Gas": -0.2337,
         "Sugar": -0.71
       },
       "actuals": {
@@ -454184,7 +454184,7 @@
         "Cocoa": 0.8384,
         "Cotton": 0.8171,
         "Coffee": 0.783,
-        "Natural Gas": 0.7936,
+        "Natural Gas": 0.7939,
         "Sugar": 0.71
       },
       "market_open": {
@@ -454223,7 +454223,7 @@
         "Cocoa": -0.8379,
         "Cotton": -0.8158,
         "Coffee": -0.7861,
-        "Natural Gas": -0.4203,
+        "Natural Gas": -0.4205,
         "Sugar": -0.7051
       },
       "predictions_low_risk": {
@@ -454235,7 +454235,7 @@
         "Cocoa": -0.4333,
         "Cotton": -0.8158,
         "Coffee": -0.7412,
-        "Natural Gas": -0.2327,
+        "Natural Gas": -0.2328,
         "Sugar": -0.7051
       },
       "actuals": {
@@ -454259,7 +454259,7 @@
         "Cocoa": 0.8394,
         "Cotton": 0.8158,
         "Coffee": 0.7861,
-        "Natural Gas": 0.7935,
+        "Natural Gas": 0.7939,
         "Sugar": 0.7051
       },
       "market_open": {
@@ -454298,7 +454298,7 @@
         "Cocoa": -0.8376,
         "Cotton": -0.8169,
         "Coffee": -0.7839,
-        "Natural Gas": -0.4205,
+        "Natural Gas": -0.4207,
         "Sugar": -0.6963
       },
       "predictions_low_risk": {
@@ -454310,7 +454310,7 @@
         "Cocoa": -0.4219,
         "Cotton": -0.8169,
         "Coffee": -0.7497,
-        "Natural Gas": -0.2329,
+        "Natural Gas": -0.233,
         "Sugar": -0.6963
       },
       "actuals": {
@@ -454334,7 +454334,7 @@
         "Cocoa": 0.8391,
         "Cotton": 0.8169,
         "Coffee": 0.7839,
-        "Natural Gas": 0.7939,
+        "Natural Gas": 0.7943,
         "Sugar": 0.6963
       },
       "market_open": {
@@ -454373,7 +454373,7 @@
         "Cocoa": -0.8255,
         "Cotton": -0.8159,
         "Coffee": -0.7845,
-        "Natural Gas": -0.422,
+        "Natural Gas": -0.4222,
         "Sugar": -0.6783
       },
       "predictions_low_risk": {
@@ -454385,7 +454385,7 @@
         "Cocoa": -0.4234,
         "Cotton": -0.8159,
         "Coffee": -0.7559,
-        "Natural Gas": -0.233,
+        "Natural Gas": -0.2331,
         "Sugar": -0.6783
       },
       "actuals": {
@@ -454409,7 +454409,7 @@
         "Cocoa": 0.8397,
         "Cotton": 0.8159,
         "Coffee": 0.7845,
-        "Natural Gas": 0.7944,
+        "Natural Gas": 0.7946,
         "Sugar": 0.6783
       },
       "market_open": {
@@ -454448,7 +454448,7 @@
         "Cocoa": -0.8277,
         "Cotton": -0.7962,
         "Coffee": -0.7865,
-        "Natural Gas": -0.4205,
+        "Natural Gas": -0.4206,
         "Sugar": -0.683
       },
       "predictions_low_risk": {
@@ -454484,7 +454484,7 @@
         "Cocoa": 0.8419,
         "Cotton": 0.7962,
         "Coffee": 0.7865,
-        "Natural Gas": 0.7953,
+        "Natural Gas": 0.7955,
         "Sugar": 0.683
       },
       "market_open": {
@@ -454523,7 +454523,7 @@
         "Cocoa": -0.8274,
         "Cotton": -0.797,
         "Coffee": -0.7876,
-        "Natural Gas": -0.4236,
+        "Natural Gas": -0.4237,
         "Sugar": -0.6853
       },
       "predictions_low_risk": {
@@ -454535,7 +454535,7 @@
         "Cocoa": -0.4283,
         "Cotton": -0.797,
         "Coffee": -0.7832,
-        "Natural Gas": -0.2336,
+        "Natural Gas": -0.2337,
         "Sugar": -0.6853
       },
       "actuals": {
@@ -454559,7 +454559,7 @@
         "Cocoa": 0.8416,
         "Cotton": 0.797,
         "Coffee": 0.7876,
-        "Natural Gas": 0.7953,
+        "Natural Gas": 0.7955,
         "Sugar": 0.6853
       },
       "market_open": {
@@ -454598,7 +454598,7 @@
         "Cocoa": -0.8266,
         "Cotton": -0.7958,
         "Coffee": -0.7849,
-        "Natural Gas": -0.4187,
+        "Natural Gas": -0.4188,
         "Sugar": -0.6966
       },
       "predictions_low_risk": {
@@ -454610,7 +454610,7 @@
         "Cocoa": -0.4223,
         "Cotton": -0.7958,
         "Coffee": -0.7497,
-        "Natural Gas": -0.2333,
+        "Natural Gas": -0.2334,
         "Sugar": -0.6966
       },
       "actuals": {
@@ -454634,7 +454634,7 @@
         "Cocoa": 0.8407,
         "Cotton": 0.7958,
         "Coffee": 0.7849,
-        "Natural Gas": 0.7954,
+        "Natural Gas": 0.7956,
         "Sugar": 0.6966
       },
       "market_open": {
@@ -454673,7 +454673,7 @@
         "Cocoa": -0.8273,
         "Cotton": -0.7961,
         "Coffee": -0.7871,
-        "Natural Gas": -0.419,
+        "Natural Gas": -0.4191,
         "Sugar": -0.6903
       },
       "predictions_low_risk": {
@@ -454709,7 +454709,7 @@
         "Cocoa": 0.8414,
         "Cotton": 0.7961,
         "Coffee": 0.7871,
-        "Natural Gas": 0.796,
+        "Natural Gas": 0.7961,
         "Sugar": 0.6903
       },
       "market_open": {
@@ -454823,7 +454823,7 @@
         "Cocoa": -0.8313,
         "Cotton": -0.7947,
         "Coffee": -0.7847,
-        "Natural Gas": -0.4212,
+        "Natural Gas": -0.4213,
         "Sugar": -0.6953
       },
       "predictions_low_risk": {
@@ -454898,7 +454898,7 @@
         "Cocoa": -0.8304,
         "Cotton": -0.7947,
         "Coffee": -0.78,
-        "Natural Gas": -0.4148,
+        "Natural Gas": -0.4149,
         "Sugar": -0.7084
       },
       "predictions_low_risk": {
@@ -454934,7 +454934,7 @@
         "Cocoa": 0.8389,
         "Cotton": 0.7947,
         "Coffee": 0.78,
-        "Natural Gas": 0.7957,
+        "Natural Gas": 0.7958,
         "Sugar": 0.7084
       },
       "market_open": {
@@ -454973,7 +454973,7 @@
         "Cocoa": -0.7935,
         "Cotton": -0.7949,
         "Coffee": -0.7799,
-        "Natural Gas": -0.4148,
+        "Natural Gas": -0.4149,
         "Sugar": -0.7003
       },
       "predictions_low_risk": {
@@ -454985,7 +454985,7 @@
         "Cocoa": -0.3982,
         "Cotton": -0.7949,
         "Coffee": -0.7502,
-        "Natural Gas": -0.2338,
+        "Natural Gas": -0.2339,
         "Sugar": -0.7003
       },
       "actuals": {
@@ -455009,7 +455009,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.7949,
         "Coffee": 0.7799,
-        "Natural Gas": 0.7957,
+        "Natural Gas": 0.7958,
         "Sugar": 0.7003
       },
       "market_open": {
@@ -455060,7 +455060,7 @@
         "Cocoa": -0.3981,
         "Cotton": -0.7732,
         "Coffee": -0.7528,
-        "Natural Gas": -0.2338,
+        "Natural Gas": -0.2339,
         "Sugar": -0.6908
       },
       "actuals": {
@@ -455084,7 +455084,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.7732,
         "Coffee": 0.7814,
-        "Natural Gas": 0.7954,
+        "Natural Gas": 0.7956,
         "Sugar": 0.6908
       },
       "market_open": {
@@ -455123,7 +455123,7 @@
         "Cocoa": -0.801,
         "Cotton": -0.7732,
         "Coffee": -0.7814,
-        "Natural Gas": -0.4141,
+        "Natural Gas": -0.4142,
         "Sugar": -0.6986
       },
       "predictions_low_risk": {
@@ -455159,7 +455159,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.7732,
         "Coffee": 0.7814,
-        "Natural Gas": 0.7953,
+        "Natural Gas": 0.7955,
         "Sugar": 0.6986
       },
       "market_open": {
@@ -455198,7 +455198,7 @@
         "Cocoa": -0.8011,
         "Cotton": -0.7732,
         "Coffee": -0.7803,
-        "Natural Gas": -0.4181,
+        "Natural Gas": -0.4182,
         "Sugar": -0.6819
       },
       "predictions_low_risk": {
@@ -455234,7 +455234,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.7732,
         "Coffee": 0.7803,
-        "Natural Gas": 0.796,
+        "Natural Gas": 0.7961,
         "Sugar": 0.6819
       },
       "market_open": {
@@ -455309,7 +455309,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.6579,
-        "Natural Gas": 0.7762,
+        "Natural Gas": 0.7763,
         "Sugar": 0.0
       },
       "market_open": {
@@ -455498,7 +455498,7 @@
         "Cocoa": -0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.4087,
+        "Natural Gas": -0.4088,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
@@ -455585,7 +455585,7 @@
         "Cocoa": -0.393,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.2274,
+        "Natural Gas": -0.2275,
         "Sugar": 0.0
       },
       "actuals": {
@@ -455609,7 +455609,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": 0.7754,
+        "Natural Gas": 0.7755,
         "Sugar": 0.0
       },
       "market_open": {
@@ -455648,7 +455648,7 @@
         "Cocoa": -0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.4053,
+        "Natural Gas": -0.4054,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
@@ -455684,7 +455684,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": 0.7754,
+        "Natural Gas": 0.7755,
         "Sugar": 0.0
       },
       "market_open": {
@@ -455798,7 +455798,7 @@
         "Cocoa": -0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.4056,
+        "Natural Gas": -0.4057,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
@@ -455834,7 +455834,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": 0.7756,
+        "Natural Gas": 0.7757,
         "Sugar": 0.0
       },
       "market_open": {
@@ -455909,7 +455909,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": 0.7756,
+        "Natural Gas": 0.7757,
         "Sugar": 0.0
       },
       "market_open": {
@@ -455948,7 +455948,7 @@
         "Cocoa": -0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.4057,
+        "Natural Gas": -0.4058,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
@@ -455984,7 +455984,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": 0.7748,
+        "Natural Gas": 0.7749,
         "Sugar": 0.0
       },
       "market_open": {
@@ -456023,7 +456023,7 @@
         "Cocoa": -0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.4052,
+        "Natural Gas": -0.4053,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
@@ -456035,7 +456035,7 @@
         "Cocoa": -0.3971,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.2285,
+        "Natural Gas": -0.2286,
         "Sugar": 0.0
       },
       "actuals": {
@@ -456059,7 +456059,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": 0.7737,
+        "Natural Gas": 0.774,
         "Sugar": 0.0
       },
       "market_open": {
@@ -456098,7 +456098,7 @@
         "Cocoa": -0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.4076,
+        "Natural Gas": -0.4077,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
@@ -456134,7 +456134,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": 0.7738,
+        "Natural Gas": 0.7741,
         "Sugar": 0.0
       },
       "market_open": {
@@ -456173,7 +456173,7 @@
         "Cocoa": -0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.4112,
+        "Natural Gas": -0.4113,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
@@ -456185,7 +456185,7 @@
         "Cocoa": -0.4036,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.2288,
+        "Natural Gas": -0.2289,
         "Sugar": 0.0
       },
       "actuals": {
@@ -456209,7 +456209,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": 0.7742,
+        "Natural Gas": 0.7744,
         "Sugar": 0.0
       },
       "market_open": {
@@ -456248,7 +456248,7 @@
         "Cocoa": -0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.4168,
+        "Natural Gas": -0.4169,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
@@ -456284,7 +456284,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": 0.7744,
+        "Natural Gas": 0.7746,
         "Sugar": 0.0
       },
       "market_open": {
@@ -456335,7 +456335,7 @@
         "Cocoa": -0.4046,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.2291,
+        "Natural Gas": -0.2292,
         "Sugar": 0.0
       },
       "actuals": {
@@ -456359,7 +456359,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": 0.7747,
+        "Natural Gas": 0.7748,
         "Sugar": 0.0
       },
       "market_open": {
@@ -456398,7 +456398,7 @@
         "Cocoa": -0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.4116,
+        "Natural Gas": -0.4117,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
@@ -456410,7 +456410,7 @@
         "Cocoa": -0.4043,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.2287,
+        "Natural Gas": -0.2288,
         "Sugar": 0.0
       },
       "actuals": {
@@ -456434,7 +456434,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": 0.7749,
+        "Natural Gas": 0.775,
         "Sugar": 0.0
       },
       "market_open": {
@@ -456509,7 +456509,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": 0.7753,
+        "Natural Gas": 0.7754,
         "Sugar": 0.0
       },
       "market_open": {
@@ -456560,7 +456560,7 @@
         "Cocoa": -0.4022,
         "Cotton": 0.8269,
         "Coffee": 0.0,
-        "Natural Gas": -0.2288,
+        "Natural Gas": -0.2289,
         "Sugar": 0.0
       },
       "actuals": {
@@ -456584,7 +456584,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.8269,
         "Coffee": 0.0,
-        "Natural Gas": 0.7753,
+        "Natural Gas": 0.7754,
         "Sugar": 0.0
       },
       "market_open": {
@@ -456698,7 +456698,7 @@
         "Cocoa": -0.8117,
         "Cotton": 0.8248,
         "Coffee": 0.0,
-        "Natural Gas": -0.4135,
+        "Natural Gas": -0.4136,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
@@ -456734,7 +456734,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.8248,
         "Coffee": 0.0,
-        "Natural Gas": 0.7581,
+        "Natural Gas": 0.7584,
         "Sugar": 0.0
       },
       "market_open": {
@@ -456773,7 +456773,7 @@
         "Cocoa": -0.8117,
         "Cotton": 0.8231,
         "Coffee": 0.0,
-        "Natural Gas": -0.409,
+        "Natural Gas": -0.4092,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
@@ -456785,7 +456785,7 @@
         "Cocoa": -0.4026,
         "Cotton": 0.8231,
         "Coffee": 0.0,
-        "Natural Gas": -0.2255,
+        "Natural Gas": -0.2256,
         "Sugar": 0.0
       },
       "actuals": {
@@ -456809,7 +456809,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.8231,
         "Coffee": 0.0,
-        "Natural Gas": 0.7595,
+        "Natural Gas": 0.7597,
         "Sugar": 0.0
       },
       "market_open": {
@@ -456848,7 +456848,7 @@
         "Cocoa": -0.8117,
         "Cotton": 0.823,
         "Coffee": 0.0,
-        "Natural Gas": -0.4036,
+        "Natural Gas": -0.4038,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
@@ -456860,7 +456860,7 @@
         "Cocoa": -0.4032,
         "Cotton": 0.823,
         "Coffee": 0.0,
-        "Natural Gas": -0.2262,
+        "Natural Gas": -0.2263,
         "Sugar": 0.0
       },
       "actuals": {
@@ -456884,7 +456884,7 @@
         "Cocoa": 0.8117,
         "Cotton": 0.823,
         "Coffee": 0.0,
-        "Natural Gas": 0.7588,
+        "Natural Gas": 0.7591,
         "Sugar": 0.0
       },
       "market_open": {
@@ -456923,7 +456923,7 @@
         "Cocoa": -0.736,
         "Cotton": 0.8219,
         "Coffee": 0.0,
-        "Natural Gas": -0.3906,
+        "Natural Gas": -0.3908,
         "Sugar": -0.7046
       },
       "predictions_low_risk": {
@@ -456935,7 +456935,7 @@
         "Cocoa": -0.3653,
         "Cotton": 0.8219,
         "Coffee": 0.0,
-        "Natural Gas": -0.2224,
+        "Natural Gas": -0.2225,
         "Sugar": -0.7046
       },
       "actuals": {
@@ -456959,7 +456959,7 @@
         "Cocoa": 0.736,
         "Cotton": 0.8219,
         "Coffee": 0.0,
-        "Natural Gas": 0.7342,
+        "Natural Gas": 0.7345,
         "Sugar": 0.7046
       },
       "market_open": {
@@ -456998,7 +456998,7 @@
         "Cocoa": -0.736,
         "Cotton": 0.825,
         "Coffee": 0.0,
-        "Natural Gas": -0.3902,
+        "Natural Gas": -0.3903,
         "Sugar": -0.6857
       },
       "predictions_low_risk": {
@@ -457010,7 +457010,7 @@
         "Cocoa": -0.3646,
         "Cotton": 0.825,
         "Coffee": 0.0,
-        "Natural Gas": -0.2229,
+        "Natural Gas": -0.223,
         "Sugar": -0.6857
       },
       "actuals": {
@@ -457034,7 +457034,7 @@
         "Cocoa": 0.736,
         "Cotton": 0.825,
         "Coffee": 0.0,
-        "Natural Gas": 0.7334,
+        "Natural Gas": 0.7337,
         "Sugar": 0.6857
       },
       "market_open": {
@@ -457073,7 +457073,7 @@
         "Cocoa": -0.736,
         "Cotton": 0.8229,
         "Coffee": 0.0,
-        "Natural Gas": -0.3929,
+        "Natural Gas": -0.3931,
         "Sugar": -0.702
       },
       "predictions_low_risk": {
@@ -457085,7 +457085,7 @@
         "Cocoa": -0.3657,
         "Cotton": 0.8229,
         "Coffee": 0.0,
-        "Natural Gas": -0.2227,
+        "Natural Gas": -0.2229,
         "Sugar": -0.702
       },
       "actuals": {
@@ -457109,7 +457109,7 @@
         "Cocoa": 0.736,
         "Cotton": 0.8229,
         "Coffee": 0.0,
-        "Natural Gas": 0.7329,
+        "Natural Gas": 0.7333,
         "Sugar": 0.702
       },
       "market_open": {
@@ -457148,7 +457148,7 @@
         "Cocoa": -0.736,
         "Cotton": 0.8221,
         "Coffee": 0.0,
-        "Natural Gas": -0.3977,
+        "Natural Gas": -0.3979,
         "Sugar": -0.7
       },
       "predictions_low_risk": {
@@ -457160,7 +457160,7 @@
         "Cocoa": -0.3633,
         "Cotton": 0.8221,
         "Coffee": 0.0,
-        "Natural Gas": -0.2228,
+        "Natural Gas": -0.2229,
         "Sugar": -0.7
       },
       "actuals": {
@@ -457184,7 +457184,7 @@
         "Cocoa": 0.736,
         "Cotton": 0.8221,
         "Coffee": 0.0,
-        "Natural Gas": 0.7331,
+        "Natural Gas": 0.7335,
         "Sugar": 0.7
       },
       "market_open": {
@@ -457223,7 +457223,7 @@
         "Cocoa": -0.736,
         "Cotton": 0.8222,
         "Coffee": 0.0,
-        "Natural Gas": -0.3987,
+        "Natural Gas": -0.3988,
         "Sugar": -0.6882
       },
       "predictions_low_risk": {
@@ -457235,7 +457235,7 @@
         "Cocoa": -0.355,
         "Cotton": 0.8222,
         "Coffee": 0.0,
-        "Natural Gas": -0.2233,
+        "Natural Gas": -0.2234,
         "Sugar": -0.6882
       },
       "actuals": {
@@ -457259,7 +457259,7 @@
         "Cocoa": 0.736,
         "Cotton": 0.8222,
         "Coffee": 0.0,
-        "Natural Gas": 0.7348,
+        "Natural Gas": 0.7351,
         "Sugar": 0.6882
       },
       "market_open": {
@@ -457298,7 +457298,7 @@
         "Cocoa": -0.7736,
         "Cotton": 0.8209,
         "Coffee": 0.0,
-        "Natural Gas": -0.3932,
+        "Natural Gas": -0.3933,
         "Sugar": -0.6745
       },
       "predictions_low_risk": {
@@ -457310,7 +457310,7 @@
         "Cocoa": -0.3733,
         "Cotton": 0.8209,
         "Coffee": 0.0,
-        "Natural Gas": -0.2237,
+        "Natural Gas": -0.2238,
         "Sugar": -0.6745
       },
       "actuals": {
@@ -457334,7 +457334,7 @@
         "Cocoa": 0.7736,
         "Cotton": 0.8209,
         "Coffee": 0.0,
-        "Natural Gas": 0.7349,
+        "Natural Gas": 0.7352,
         "Sugar": 0.6745
       },
       "market_open": {
@@ -457373,7 +457373,7 @@
         "Cocoa": -0.7718,
         "Cotton": 0.821,
         "Coffee": 0.0,
-        "Natural Gas": -0.3936,
+        "Natural Gas": -0.3937,
         "Sugar": -0.6758
       },
       "predictions_low_risk": {
@@ -457385,7 +457385,7 @@
         "Cocoa": -0.3725,
         "Cotton": 0.821,
         "Coffee": 0.0,
-        "Natural Gas": -0.2241,
+        "Natural Gas": -0.2242,
         "Sugar": -0.6758
       },
       "actuals": {
@@ -457409,7 +457409,7 @@
         "Cocoa": 0.7718,
         "Cotton": 0.821,
         "Coffee": 0.0,
-        "Natural Gas": 0.7357,
+        "Natural Gas": 0.7359,
         "Sugar": 0.6758
       },
       "market_open": {
@@ -457448,7 +457448,7 @@
         "Cocoa": -0.7713,
         "Cotton": 0.8212,
         "Coffee": 0.0,
-        "Natural Gas": -0.3936,
+        "Natural Gas": -0.3937,
         "Sugar": -0.6639
       },
       "predictions_low_risk": {
@@ -457460,7 +457460,7 @@
         "Cocoa": -0.4051,
         "Cotton": 0.8212,
         "Coffee": 0.0,
-        "Natural Gas": -0.2248,
+        "Natural Gas": -0.2249,
         "Sugar": -0.6639
       },
       "actuals": {
@@ -457484,7 +457484,7 @@
         "Cocoa": 0.7713,
         "Cotton": 0.8212,
         "Coffee": 0.0,
-        "Natural Gas": 0.7357,
+        "Natural Gas": 0.7359,
         "Sugar": 0.6639
       },
       "market_open": {
@@ -457523,7 +457523,7 @@
         "Cocoa": -0.7251,
         "Cotton": 0.8231,
         "Coffee": 0.0,
-        "Natural Gas": -0.3885,
+        "Natural Gas": -0.3886,
         "Sugar": -0.6669
       },
       "predictions_low_risk": {
@@ -457559,7 +457559,7 @@
         "Cocoa": 0.7686,
         "Cotton": 0.8231,
         "Coffee": 0.0,
-        "Natural Gas": 0.7346,
+        "Natural Gas": 0.7348,
         "Sugar": 0.6669
       },
       "market_open": {
@@ -457598,7 +457598,7 @@
         "Cocoa": -0.7255,
         "Cotton": 0.8222,
         "Coffee": 0.0,
-        "Natural Gas": -0.3888,
+        "Natural Gas": -0.389,
         "Sugar": -0.6671
       },
       "predictions_low_risk": {
@@ -457634,7 +457634,7 @@
         "Cocoa": 0.769,
         "Cotton": 0.8222,
         "Coffee": 0.0,
-        "Natural Gas": 0.7349,
+        "Natural Gas": 0.7352,
         "Sugar": 0.6671
       },
       "market_open": {
@@ -457673,7 +457673,7 @@
         "Cocoa": -0.7266,
         "Cotton": 0.8206,
         "Coffee": 0.0,
-        "Natural Gas": -0.3935,
+        "Natural Gas": -0.3937,
         "Sugar": -0.6793
       },
       "predictions_low_risk": {
@@ -457685,7 +457685,7 @@
         "Cocoa": -0.3879,
         "Cotton": 0.8206,
         "Coffee": 0.0,
-        "Natural Gas": -0.2268,
+        "Natural Gas": -0.2269,
         "Sugar": -0.6793
       },
       "actuals": {
@@ -457709,7 +457709,7 @@
         "Cocoa": 0.7701,
         "Cotton": 0.8206,
         "Coffee": 0.0,
-        "Natural Gas": 0.7355,
+        "Natural Gas": 0.7357,
         "Sugar": 0.6793
       },
       "market_open": {
@@ -457748,7 +457748,7 @@
         "Cocoa": -0.7267,
         "Cotton": 0.8215,
         "Coffee": 0.0,
-        "Natural Gas": -0.3944,
+        "Natural Gas": -0.3946,
         "Sugar": -0.6801
       },
       "predictions_low_risk": {
@@ -457760,7 +457760,7 @@
         "Cocoa": -0.3833,
         "Cotton": 0.8215,
         "Coffee": 0.0,
-        "Natural Gas": -0.2268,
+        "Natural Gas": -0.2269,
         "Sugar": -0.6801
       },
       "actuals": {
@@ -457784,7 +457784,7 @@
         "Cocoa": 0.7703,
         "Cotton": 0.8215,
         "Coffee": 0.0,
-        "Natural Gas": 0.7356,
+        "Natural Gas": 0.7359,
         "Sugar": 0.6801
       },
       "market_open": {
@@ -457823,7 +457823,7 @@
         "Cocoa": -0.7238,
         "Cotton": 0.8222,
         "Coffee": 0.0,
-        "Natural Gas": -0.3978,
+        "Natural Gas": -0.3979,
         "Sugar": -0.6991
       },
       "predictions_low_risk": {
@@ -457835,7 +457835,7 @@
         "Cocoa": -0.3808,
         "Cotton": 0.8222,
         "Coffee": 0.0,
-        "Natural Gas": -0.2267,
+        "Natural Gas": -0.2268,
         "Sugar": -0.6991
       },
       "actuals": {
@@ -457859,7 +457859,7 @@
         "Cocoa": 0.7692,
         "Cotton": 0.8222,
         "Coffee": 0.0,
-        "Natural Gas": 0.7352,
+        "Natural Gas": 0.7355,
         "Sugar": 0.6991
       },
       "market_open": {
@@ -457898,7 +457898,7 @@
         "Cocoa": -0.7238,
         "Cotton": 0.8213,
         "Coffee": 0.0,
-        "Natural Gas": -0.4599,
+        "Natural Gas": -0.4601,
         "Sugar": -0.7129
       },
       "predictions_low_risk": {
@@ -457910,7 +457910,7 @@
         "Cocoa": -0.3958,
         "Cotton": 0.8213,
         "Coffee": 0.0,
-        "Natural Gas": -0.2353,
+        "Natural Gas": -0.2354,
         "Sugar": -0.7129
       },
       "actuals": {
@@ -457934,7 +457934,7 @@
         "Cocoa": 0.7691,
         "Cotton": 0.8213,
         "Coffee": 0.0,
-        "Natural Gas": 0.7342,
+        "Natural Gas": 0.7345,
         "Sugar": 0.7129
       },
       "market_open": {
@@ -457973,7 +457973,7 @@
         "Cocoa": -0.7339,
         "Cotton": 0.8205,
         "Coffee": 0.0,
-        "Natural Gas": -0.5646,
+        "Natural Gas": -0.5648,
         "Sugar": -0.7176
       },
       "predictions_low_risk": {
@@ -457985,7 +457985,7 @@
         "Cocoa": -0.3954,
         "Cotton": 0.8205,
         "Coffee": 0.0,
-        "Natural Gas": -0.2447,
+        "Natural Gas": -0.2448,
         "Sugar": -0.7176
       },
       "actuals": {
@@ -458009,7 +458009,7 @@
         "Cocoa": 0.7694,
         "Cotton": 0.8205,
         "Coffee": 0.0,
-        "Natural Gas": 0.734,
+        "Natural Gas": 0.7343,
         "Sugar": 0.7176
       },
       "market_open": {
@@ -458048,7 +458048,7 @@
         "Cocoa": -0.7416,
         "Cotton": 0.8222,
         "Coffee": 0.0,
-        "Natural Gas": -0.5571,
+        "Natural Gas": -0.5573,
         "Sugar": -0.7253
       },
       "predictions_low_risk": {
@@ -458060,7 +458060,7 @@
         "Cocoa": -0.3961,
         "Cotton": 0.8222,
         "Coffee": 0.0,
-        "Natural Gas": -0.245,
+        "Natural Gas": -0.2451,
         "Sugar": -0.7253
       },
       "actuals": {
@@ -458084,7 +458084,7 @@
         "Cocoa": 0.7711,
         "Cotton": 0.8222,
         "Coffee": 0.0,
-        "Natural Gas": 0.7344,
+        "Natural Gas": 0.7347,
         "Sugar": 0.7253
       },
       "market_open": {
@@ -458123,7 +458123,7 @@
         "Cocoa": -0.7079,
         "Cotton": 0.8224,
         "Coffee": 0.0,
-        "Natural Gas": -0.5508,
+        "Natural Gas": -0.551,
         "Sugar": -0.711
       },
       "predictions_low_risk": {
@@ -458159,7 +458159,7 @@
         "Cocoa": 0.736,
         "Cotton": 0.8224,
         "Coffee": 0.0,
-        "Natural Gas": 0.7356,
+        "Natural Gas": 0.7358,
         "Sugar": 0.711
       },
       "market_open": {
@@ -458198,7 +458198,7 @@
         "Cocoa": -0.6972,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.7347,
+        "Natural Gas": -0.735,
         "Sugar": -0.7089
       },
       "predictions_low_risk": {
@@ -458210,7 +458210,7 @@
         "Cocoa": -0.3868,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.2608,
+        "Natural Gas": -0.2609,
         "Sugar": -0.7089
       },
       "actuals": {
@@ -458234,7 +458234,7 @@
         "Cocoa": 0.736,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": 0.7347,
+        "Natural Gas": 0.735,
         "Sugar": 0.7089
       },
       "market_open": {
@@ -458273,7 +458273,7 @@
         "Cocoa": -0.6991,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.7334,
+        "Natural Gas": -0.7338,
         "Sugar": -0.6983
       },
       "predictions_low_risk": {
@@ -458285,7 +458285,7 @@
         "Cocoa": -0.3858,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.2606,
+        "Natural Gas": -0.2607,
         "Sugar": -0.6983
       },
       "actuals": {
@@ -458309,7 +458309,7 @@
         "Cocoa": 0.736,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": 0.7334,
+        "Natural Gas": 0.7338,
         "Sugar": 0.6983
       },
       "market_open": {
@@ -458348,7 +458348,7 @@
         "Cocoa": -0.7012,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.7343,
+        "Natural Gas": -0.7346,
         "Sugar": -0.6776
       },
       "predictions_low_risk": {
@@ -458360,7 +458360,7 @@
         "Cocoa": -0.3954,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.2621,
+        "Natural Gas": -0.2622,
         "Sugar": -0.6776
       },
       "actuals": {
@@ -458384,7 +458384,7 @@
         "Cocoa": 0.736,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": 0.7343,
+        "Natural Gas": 0.7346,
         "Sugar": 0.6776
       },
       "market_open": {
@@ -458423,7 +458423,7 @@
         "Cocoa": -0.7024,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.7344,
+        "Natural Gas": -0.7347,
         "Sugar": -0.6737
       },
       "predictions_low_risk": {
@@ -458435,7 +458435,7 @@
         "Cocoa": -0.3891,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": -0.4924,
+        "Natural Gas": -0.4926,
         "Sugar": -0.6737
       },
       "actuals": {
@@ -458459,7 +458459,7 @@
         "Cocoa": 0.736,
         "Cotton": 0.7822,
         "Coffee": 0.0,
-        "Natural Gas": 0.7344,
+        "Natural Gas": 0.7347,
         "Sugar": 0.6737
       },
       "market_open": {
@@ -461648,7 +461648,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7809,
         "Coffee": 0.0,
-        "Natural Gas": -0.8012,
+        "Natural Gas": -0.8013,
         "Sugar": -0.7266
       },
       "predictions_low_risk": {
@@ -461660,7 +461660,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7218,
         "Coffee": 0.0,
-        "Natural Gas": -0.8012,
+        "Natural Gas": -0.8013,
         "Sugar": -0.7266
       },
       "actuals": {
@@ -461684,7 +461684,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7809,
         "Coffee": 0.0,
-        "Natural Gas": 0.8012,
+        "Natural Gas": 0.8013,
         "Sugar": 0.7266
       },
       "market_open": {
@@ -461723,7 +461723,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.7999,
+        "Natural Gas": -0.8,
         "Sugar": -0.724
       },
       "predictions_low_risk": {
@@ -461735,7 +461735,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6351,
         "Coffee": 0.0,
-        "Natural Gas": -0.7999,
+        "Natural Gas": -0.8,
         "Sugar": -0.724
       },
       "actuals": {
@@ -461759,7 +461759,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.7999,
+        "Natural Gas": 0.8,
         "Sugar": 0.724
       },
       "market_open": {
@@ -461798,7 +461798,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.7989,
+        "Natural Gas": -0.7991,
         "Sugar": -0.724
       },
       "predictions_low_risk": {
@@ -461810,7 +461810,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6351,
         "Coffee": 0.0,
-        "Natural Gas": -0.7989,
+        "Natural Gas": -0.7991,
         "Sugar": -0.724
       },
       "actuals": {
@@ -461834,7 +461834,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.7989,
+        "Natural Gas": 0.7991,
         "Sugar": 0.724
       },
       "market_open": {
@@ -461873,7 +461873,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.7986,
+        "Natural Gas": -0.7988,
         "Sugar": -0.7136
       },
       "predictions_low_risk": {
@@ -461885,7 +461885,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6342,
         "Coffee": 0.0,
-        "Natural Gas": -0.7986,
+        "Natural Gas": -0.7988,
         "Sugar": -0.7136
       },
       "actuals": {
@@ -461909,7 +461909,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.7986,
+        "Natural Gas": 0.7988,
         "Sugar": 0.7136
       },
       "market_open": {
@@ -461948,7 +461948,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.7989,
+        "Natural Gas": -0.7991,
         "Sugar": -0.7136
       },
       "predictions_low_risk": {
@@ -461960,7 +461960,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6319,
         "Coffee": 0.0,
-        "Natural Gas": -0.7989,
+        "Natural Gas": -0.7991,
         "Sugar": -0.7136
       },
       "actuals": {
@@ -461984,7 +461984,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.7989,
+        "Natural Gas": 0.7991,
         "Sugar": 0.7136
       },
       "market_open": {
@@ -462023,7 +462023,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.799,
+        "Natural Gas": -0.7992,
         "Sugar": -0.7198
       },
       "predictions_low_risk": {
@@ -462035,7 +462035,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6295,
         "Coffee": 0.0,
-        "Natural Gas": -0.799,
+        "Natural Gas": -0.7992,
         "Sugar": -0.7198
       },
       "actuals": {
@@ -462059,7 +462059,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.799,
+        "Natural Gas": 0.7992,
         "Sugar": 0.7198
       },
       "market_open": {
@@ -462098,7 +462098,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.7999,
+        "Natural Gas": -0.8,
         "Sugar": -0.7163
       },
       "predictions_low_risk": {
@@ -462110,7 +462110,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6247,
         "Coffee": 0.0,
-        "Natural Gas": -0.7999,
+        "Natural Gas": -0.8,
         "Sugar": -0.7163
       },
       "actuals": {
@@ -462134,7 +462134,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.7999,
+        "Natural Gas": 0.8,
         "Sugar": 0.7163
       },
       "market_open": {
@@ -462173,7 +462173,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.8018,
+        "Natural Gas": -0.8019,
         "Sugar": -0.7167
       },
       "predictions_low_risk": {
@@ -462185,7 +462185,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.63,
         "Coffee": 0.0,
-        "Natural Gas": -0.8018,
+        "Natural Gas": -0.8019,
         "Sugar": -0.7167
       },
       "actuals": {
@@ -462209,7 +462209,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.8018,
+        "Natural Gas": 0.8019,
         "Sugar": 0.7167
       },
       "market_open": {
@@ -462248,7 +462248,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.8018,
+        "Natural Gas": -0.8019,
         "Sugar": -0.6995
       },
       "predictions_low_risk": {
@@ -462260,7 +462260,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6158,
         "Coffee": 0.0,
-        "Natural Gas": -0.8018,
+        "Natural Gas": -0.8019,
         "Sugar": -0.6995
       },
       "actuals": {
@@ -462284,7 +462284,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.8018,
+        "Natural Gas": 0.8019,
         "Sugar": 0.6995
       },
       "market_open": {
@@ -462323,7 +462323,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.7997,
+        "Natural Gas": -0.7998,
         "Sugar": -0.6984
       },
       "predictions_low_risk": {
@@ -462335,7 +462335,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6116,
         "Coffee": 0.0,
-        "Natural Gas": -0.7997,
+        "Natural Gas": -0.7998,
         "Sugar": -0.6984
       },
       "actuals": {
@@ -462359,7 +462359,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.7997,
+        "Natural Gas": 0.7998,
         "Sugar": 0.6984
       },
       "market_open": {
@@ -462398,7 +462398,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.7985,
+        "Natural Gas": -0.7987,
         "Sugar": -0.6958
       },
       "predictions_low_risk": {
@@ -462410,7 +462410,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6118,
         "Coffee": 0.0,
-        "Natural Gas": -0.7985,
+        "Natural Gas": -0.7987,
         "Sugar": -0.6958
       },
       "actuals": {
@@ -462434,7 +462434,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.7985,
+        "Natural Gas": 0.7987,
         "Sugar": 0.6958
       },
       "market_open": {
@@ -462473,7 +462473,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.798,
+        "Natural Gas": -0.7982,
         "Sugar": -0.686
       },
       "predictions_low_risk": {
@@ -462485,7 +462485,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6088,
         "Coffee": 0.0,
-        "Natural Gas": -0.798,
+        "Natural Gas": -0.7982,
         "Sugar": -0.686
       },
       "actuals": {
@@ -462509,7 +462509,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.798,
+        "Natural Gas": 0.7982,
         "Sugar": 0.686
       },
       "market_open": {
@@ -462548,7 +462548,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.7972,
+        "Natural Gas": -0.7974,
         "Sugar": -0.6698
       },
       "predictions_low_risk": {
@@ -462560,7 +462560,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6054,
         "Coffee": 0.0,
-        "Natural Gas": -0.7972,
+        "Natural Gas": -0.7974,
         "Sugar": -0.6698
       },
       "actuals": {
@@ -462584,7 +462584,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.7972,
+        "Natural Gas": 0.7974,
         "Sugar": 0.6698
       },
       "market_open": {
@@ -462623,7 +462623,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.7976,
+        "Natural Gas": -0.7978,
         "Sugar": -0.6738
       },
       "predictions_low_risk": {
@@ -462635,7 +462635,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6052,
         "Coffee": 0.0,
-        "Natural Gas": -0.7976,
+        "Natural Gas": -0.7978,
         "Sugar": -0.6738
       },
       "actuals": {
@@ -462659,7 +462659,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.7976,
+        "Natural Gas": 0.7978,
         "Sugar": 0.6738
       },
       "market_open": {
@@ -462698,7 +462698,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.7975,
+        "Natural Gas": -0.7977,
         "Sugar": -0.6806
       },
       "predictions_low_risk": {
@@ -462710,7 +462710,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6043,
         "Coffee": 0.0,
-        "Natural Gas": -0.7975,
+        "Natural Gas": -0.7977,
         "Sugar": -0.6806
       },
       "actuals": {
@@ -462734,7 +462734,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.7975,
+        "Natural Gas": 0.7977,
         "Sugar": 0.6806
       },
       "market_open": {
@@ -462773,7 +462773,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.7963,
+        "Natural Gas": -0.7965,
         "Sugar": -0.6776
       },
       "predictions_low_risk": {
@@ -462785,7 +462785,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6037,
         "Coffee": 0.0,
-        "Natural Gas": -0.7963,
+        "Natural Gas": -0.7965,
         "Sugar": -0.6776
       },
       "actuals": {
@@ -462809,7 +462809,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.7963,
+        "Natural Gas": 0.7965,
         "Sugar": 0.6776
       },
       "market_open": {
@@ -462848,7 +462848,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.7935,
+        "Natural Gas": -0.7939,
         "Sugar": -0.6711
       },
       "predictions_low_risk": {
@@ -462860,7 +462860,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6097,
         "Coffee": 0.0,
-        "Natural Gas": -0.7935,
+        "Natural Gas": -0.7939,
         "Sugar": -0.6711
       },
       "actuals": {
@@ -462884,7 +462884,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.7935,
+        "Natural Gas": 0.7939,
         "Sugar": 0.6711
       },
       "market_open": {
@@ -462923,7 +462923,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.7942,
+        "Natural Gas": -0.7945,
         "Sugar": -0.6774
       },
       "predictions_low_risk": {
@@ -462935,7 +462935,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6057,
         "Coffee": 0.0,
-        "Natural Gas": -0.7942,
+        "Natural Gas": -0.7945,
         "Sugar": -0.6774
       },
       "actuals": {
@@ -462959,7 +462959,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.7942,
+        "Natural Gas": 0.7945,
         "Sugar": 0.6774
       },
       "market_open": {
@@ -462998,7 +462998,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.7941,
+        "Natural Gas": -0.7944,
         "Sugar": -0.6813
       },
       "predictions_low_risk": {
@@ -463010,7 +463010,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6056,
         "Coffee": 0.0,
-        "Natural Gas": -0.7941,
+        "Natural Gas": -0.7944,
         "Sugar": -0.6813
       },
       "actuals": {
@@ -463034,7 +463034,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.7941,
+        "Natural Gas": 0.7944,
         "Sugar": 0.6813
       },
       "market_open": {
@@ -463073,7 +463073,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.7955,
+        "Natural Gas": -0.7958,
         "Sugar": -0.6842
       },
       "predictions_low_risk": {
@@ -463085,7 +463085,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6058,
         "Coffee": 0.0,
-        "Natural Gas": -0.7955,
+        "Natural Gas": -0.7958,
         "Sugar": -0.6842
       },
       "actuals": {
@@ -463109,7 +463109,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.7955,
+        "Natural Gas": 0.7958,
         "Sugar": 0.6842
       },
       "market_open": {
@@ -463148,7 +463148,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.7964,
+        "Natural Gas": -0.7966,
         "Sugar": -0.6758
       },
       "predictions_low_risk": {
@@ -463160,7 +463160,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6058,
         "Coffee": 0.0,
-        "Natural Gas": -0.7964,
+        "Natural Gas": -0.7966,
         "Sugar": -0.6758
       },
       "actuals": {
@@ -463184,7 +463184,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.7964,
+        "Natural Gas": 0.7966,
         "Sugar": 0.6758
       },
       "market_open": {
@@ -463223,7 +463223,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.797,
+        "Natural Gas": -0.7972,
         "Sugar": -0.6729
       },
       "predictions_low_risk": {
@@ -463235,7 +463235,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6054,
         "Coffee": 0.0,
-        "Natural Gas": -0.797,
+        "Natural Gas": -0.7972,
         "Sugar": -0.6729
       },
       "actuals": {
@@ -463259,7 +463259,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.797,
+        "Natural Gas": 0.7972,
         "Sugar": 0.6729
       },
       "market_open": {
@@ -463298,7 +463298,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": -0.7957,
+        "Natural Gas": -0.796,
         "Sugar": -0.6666
       },
       "predictions_low_risk": {
@@ -463310,7 +463310,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6206,
         "Coffee": 0.0,
-        "Natural Gas": -0.7957,
+        "Natural Gas": -0.796,
         "Sugar": -0.6666
       },
       "actuals": {
@@ -463334,7 +463334,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.7351,
         "Coffee": 0.0,
-        "Natural Gas": 0.7957,
+        "Natural Gas": 0.796,
         "Sugar": 0.6666
       },
       "market_open": {
@@ -468323,7 +468323,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": -0.8008,
-        "Natural Gas": 0.5646,
+        "Natural Gas": 0.5633,
         "Sugar": 0.6256
       },
       "predictions_low_risk": {
@@ -468335,7 +468335,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": -0.6919,
-        "Natural Gas": 0.5646,
+        "Natural Gas": 0.5633,
         "Sugar": 0.5025
       },
       "actuals": {
@@ -468359,7 +468359,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": 0.8008,
-        "Natural Gas": 0.5646,
+        "Natural Gas": 0.5633,
         "Sugar": 0.6256
       },
       "market_open": {
@@ -468398,7 +468398,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": -0.8018,
-        "Natural Gas": 0.5643,
+        "Natural Gas": 0.563,
         "Sugar": 0.6237
       },
       "predictions_low_risk": {
@@ -468410,7 +468410,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": -0.7055,
-        "Natural Gas": 0.5643,
+        "Natural Gas": 0.563,
         "Sugar": 0.4879
       },
       "actuals": {
@@ -468434,7 +468434,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": 0.8018,
-        "Natural Gas": 0.5643,
+        "Natural Gas": 0.563,
         "Sugar": 0.6237
       },
       "market_open": {
@@ -468473,7 +468473,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": -0.7963,
-        "Natural Gas": 0.5599,
+        "Natural Gas": 0.5589,
         "Sugar": 0.6245
       },
       "predictions_low_risk": {
@@ -468485,7 +468485,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": -0.7176,
-        "Natural Gas": 0.5599,
+        "Natural Gas": 0.5589,
         "Sugar": 0.4927
       },
       "actuals": {
@@ -468509,7 +468509,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": 0.7963,
-        "Natural Gas": 0.5599,
+        "Natural Gas": 0.5589,
         "Sugar": 0.6245
       },
       "market_open": {
@@ -468548,7 +468548,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": -0.7969,
-        "Natural Gas": 0.5592,
+        "Natural Gas": 0.5582,
         "Sugar": 0.6207
       },
       "predictions_low_risk": {
@@ -468560,7 +468560,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": -0.7581,
-        "Natural Gas": 0.5592,
+        "Natural Gas": 0.5582,
         "Sugar": 0.5014
       },
       "actuals": {
@@ -468584,7 +468584,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": 0.7969,
-        "Natural Gas": 0.5592,
+        "Natural Gas": 0.5582,
         "Sugar": 0.6207
       },
       "market_open": {
@@ -468623,7 +468623,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": -0.7957,
-        "Natural Gas": 0.5526,
+        "Natural Gas": 0.552,
         "Sugar": 0.6172
       },
       "predictions_low_risk": {
@@ -468635,7 +468635,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": -0.7569,
-        "Natural Gas": 0.5526,
+        "Natural Gas": 0.552,
         "Sugar": 0.4889
       },
       "actuals": {
@@ -468659,7 +468659,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": 0.7957,
-        "Natural Gas": 0.5526,
+        "Natural Gas": 0.552,
         "Sugar": 0.6172
       },
       "market_open": {
@@ -468698,7 +468698,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": -0.7945,
-        "Natural Gas": 0.564,
+        "Natural Gas": 0.5628,
         "Sugar": 0.6169
       },
       "predictions_low_risk": {
@@ -468710,7 +468710,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": -0.7832,
-        "Natural Gas": 0.564,
+        "Natural Gas": 0.5628,
         "Sugar": 0.4883
       },
       "actuals": {
@@ -468734,7 +468734,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": 0.7945,
-        "Natural Gas": 0.564,
+        "Natural Gas": 0.5628,
         "Sugar": 0.6169
       },
       "market_open": {
@@ -468773,7 +468773,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": -0.7839,
-        "Natural Gas": 0.5607,
+        "Natural Gas": 0.5597,
         "Sugar": 0.6183
       },
       "predictions_low_risk": {
@@ -468785,7 +468785,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": -0.7584,
-        "Natural Gas": 0.5607,
+        "Natural Gas": 0.5597,
         "Sugar": 0.487
       },
       "actuals": {
@@ -468809,7 +468809,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": 0.7839,
-        "Natural Gas": 0.5607,
+        "Natural Gas": 0.5597,
         "Sugar": 0.6183
       },
       "market_open": {
@@ -468848,7 +468848,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": -0.7844,
-        "Natural Gas": 0.5487,
+        "Natural Gas": 0.5483,
         "Sugar": 0.6165
       },
       "predictions_low_risk": {
@@ -468860,7 +468860,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": -0.7595,
-        "Natural Gas": 0.5487,
+        "Natural Gas": 0.5483,
         "Sugar": 0.4823
       },
       "actuals": {
@@ -468884,7 +468884,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6777,
         "Coffee": 0.7844,
-        "Natural Gas": 0.5487,
+        "Natural Gas": 0.5483,
         "Sugar": 0.6165
       },
       "market_open": {
@@ -468923,7 +468923,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": -0.7827,
-        "Natural Gas": 0.5516,
+        "Natural Gas": 0.5511,
         "Sugar": 0.6156
       },
       "predictions_low_risk": {
@@ -468935,7 +468935,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": -0.7225,
-        "Natural Gas": 0.5516,
+        "Natural Gas": 0.5511,
         "Sugar": 0.4796
       },
       "actuals": {
@@ -468959,7 +468959,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": 0.7827,
-        "Natural Gas": 0.5516,
+        "Natural Gas": 0.5511,
         "Sugar": 0.6156
       },
       "market_open": {
@@ -468998,7 +468998,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": -0.7777,
-        "Natural Gas": 0.5563,
+        "Natural Gas": 0.5555,
         "Sugar": 0.6166
       },
       "predictions_low_risk": {
@@ -469010,7 +469010,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6414,
         "Coffee": -0.7185,
-        "Natural Gas": 0.5563,
+        "Natural Gas": 0.5555,
         "Sugar": 0.4796
       },
       "actuals": {
@@ -469034,7 +469034,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": 0.7777,
-        "Natural Gas": 0.5563,
+        "Natural Gas": 0.5555,
         "Sugar": 0.6166
       },
       "market_open": {
@@ -469073,7 +469073,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": -0.783,
-        "Natural Gas": 0.563,
+        "Natural Gas": 0.5618,
         "Sugar": 0.6147
       },
       "predictions_low_risk": {
@@ -469085,7 +469085,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6347,
         "Coffee": -0.7243,
-        "Natural Gas": 0.563,
+        "Natural Gas": 0.5618,
         "Sugar": 0.4824
       },
       "actuals": {
@@ -469109,7 +469109,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": 0.783,
-        "Natural Gas": 0.563,
+        "Natural Gas": 0.5618,
         "Sugar": 0.6147
       },
       "market_open": {
@@ -469148,7 +469148,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": -0.7821,
-        "Natural Gas": 0.5542,
+        "Natural Gas": 0.5535,
         "Sugar": 0.6136
       },
       "predictions_low_risk": {
@@ -469160,7 +469160,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6365,
         "Coffee": -0.723,
-        "Natural Gas": 0.5542,
+        "Natural Gas": 0.5535,
         "Sugar": 0.4824
       },
       "actuals": {
@@ -469184,7 +469184,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": 0.7821,
-        "Natural Gas": 0.5542,
+        "Natural Gas": 0.5535,
         "Sugar": 0.6136
       },
       "market_open": {
@@ -469223,7 +469223,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": -0.7759,
-        "Natural Gas": 0.5498,
+        "Natural Gas": 0.5494,
         "Sugar": 0.614
       },
       "predictions_low_risk": {
@@ -469235,7 +469235,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6416,
         "Coffee": -0.7156,
-        "Natural Gas": 0.5498,
+        "Natural Gas": 0.5494,
         "Sugar": 0.483
       },
       "actuals": {
@@ -469259,7 +469259,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": 0.7759,
-        "Natural Gas": 0.5498,
+        "Natural Gas": 0.5494,
         "Sugar": 0.614
       },
       "market_open": {
@@ -469298,7 +469298,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": -0.7769,
-        "Natural Gas": 0.5537,
+        "Natural Gas": 0.553,
         "Sugar": 0.612
       },
       "predictions_low_risk": {
@@ -469310,7 +469310,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6426,
         "Coffee": -0.7104,
-        "Natural Gas": 0.5537,
+        "Natural Gas": 0.553,
         "Sugar": 0.4659
       },
       "actuals": {
@@ -469334,7 +469334,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": 0.7769,
-        "Natural Gas": 0.5537,
+        "Natural Gas": 0.553,
         "Sugar": 0.612
       },
       "market_open": {
@@ -469373,7 +469373,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": -0.7737,
-        "Natural Gas": 0.5759,
+        "Natural Gas": 0.574,
         "Sugar": 0.6097
       },
       "predictions_low_risk": {
@@ -469385,7 +469385,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6419,
         "Coffee": -0.7207,
-        "Natural Gas": 0.5759,
+        "Natural Gas": 0.574,
         "Sugar": 0.4634
       },
       "actuals": {
@@ -469409,7 +469409,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": 0.7737,
-        "Natural Gas": 0.5759,
+        "Natural Gas": 0.574,
         "Sugar": 0.6097
       },
       "market_open": {
@@ -469448,7 +469448,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": -0.7703,
-        "Natural Gas": 0.5815,
+        "Natural Gas": 0.5793,
         "Sugar": 0.6114
       },
       "predictions_low_risk": {
@@ -469460,7 +469460,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6387,
         "Coffee": -0.7138,
-        "Natural Gas": 0.5815,
+        "Natural Gas": 0.5793,
         "Sugar": 0.4543
       },
       "actuals": {
@@ -469484,7 +469484,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": 0.7703,
-        "Natural Gas": 0.5815,
+        "Natural Gas": 0.5793,
         "Sugar": 0.6114
       },
       "market_open": {
@@ -469523,7 +469523,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": -0.761,
-        "Natural Gas": 0.5905,
+        "Natural Gas": 0.5878,
         "Sugar": 0.6208
       },
       "predictions_low_risk": {
@@ -469535,7 +469535,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6401,
         "Coffee": -0.7219,
-        "Natural Gas": 0.5905,
+        "Natural Gas": 0.5878,
         "Sugar": 0.4613
       },
       "actuals": {
@@ -469559,7 +469559,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": 0.761,
-        "Natural Gas": 0.5905,
+        "Natural Gas": 0.5878,
         "Sugar": 0.6208
       },
       "market_open": {
@@ -469598,7 +469598,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": -0.7648,
-        "Natural Gas": 0.5868,
+        "Natural Gas": 0.5842,
         "Sugar": 0.6272
       },
       "predictions_low_risk": {
@@ -469610,7 +469610,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6428,
         "Coffee": -0.7275,
-        "Natural Gas": 0.5868,
+        "Natural Gas": 0.5842,
         "Sugar": 0.4675
       },
       "actuals": {
@@ -469634,7 +469634,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": 0.7648,
-        "Natural Gas": 0.5868,
+        "Natural Gas": 0.5842,
         "Sugar": 0.6272
       },
       "market_open": {
@@ -469673,7 +469673,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": -0.7648,
-        "Natural Gas": 0.5852,
+        "Natural Gas": 0.5827,
         "Sugar": 0.6272
       },
       "predictions_low_risk": {
@@ -469685,7 +469685,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6428,
         "Coffee": -0.7275,
-        "Natural Gas": 0.5852,
+        "Natural Gas": 0.5827,
         "Sugar": 0.4675
       },
       "actuals": {
@@ -469709,7 +469709,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": 0.7648,
-        "Natural Gas": 0.5852,
+        "Natural Gas": 0.5827,
         "Sugar": 0.6272
       },
       "market_open": {
@@ -469748,7 +469748,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": -0.7645,
-        "Natural Gas": 0.5921,
+        "Natural Gas": 0.5893,
         "Sugar": 0.6167
       },
       "predictions_low_risk": {
@@ -469760,7 +469760,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.643,
         "Coffee": -0.7272,
-        "Natural Gas": 0.5921,
+        "Natural Gas": 0.5893,
         "Sugar": 0.4523
       },
       "actuals": {
@@ -469784,7 +469784,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": 0.7645,
-        "Natural Gas": 0.5921,
+        "Natural Gas": 0.5893,
         "Sugar": 0.6167
       },
       "market_open": {
@@ -469823,7 +469823,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": -0.7556,
-        "Natural Gas": 0.5971,
+        "Natural Gas": 0.594,
         "Sugar": 0.6126
       },
       "predictions_low_risk": {
@@ -469835,7 +469835,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6439,
         "Coffee": -0.7112,
-        "Natural Gas": 0.5971,
+        "Natural Gas": 0.594,
         "Sugar": 0.4483
       },
       "actuals": {
@@ -469859,7 +469859,7 @@
         "Cocoa": 0.0,
         "Cotton": 0.6839,
         "Coffee": 0.7556,
-        "Natural Gas": 0.5971,
+        "Natural Gas": 0.594,
         "Sugar": 0.6126
       },
       "market_open": {
@@ -469891,26 +469891,26 @@
       "date": "2026-12-01",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.809,
-        "Silver": -0.7966,
+        "Gold": -0.8308,
+        "Silver": -0.8008,
         "Copper": -0.8319,
         "Aluminium": -0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
-        "Coffee": 0.0,
-        "Natural Gas": -0.6523,
+        "Cotton": 0.599,
+        "Coffee": -0.6518,
+        "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.5122,
-        "Silver": -0.4751,
+        "Gold": -0.526,
+        "Silver": -0.4777,
         "Copper": -0.7196,
         "Aluminium": -0.5751,
         "Cocoa": 0.0,
-        "Cotton": 0.5671,
-        "Coffee": 0.0,
-        "Natural Gas": -0.6523,
+        "Cotton": 0.5586,
+        "Coffee": -0.6185,
+        "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "actuals": {
@@ -469927,14 +469927,14 @@
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.8301,
-        "Silver": 0.7966,
+        "Gold": 0.8525,
+        "Silver": 0.8008,
         "Copper": 0.8319,
         "Aluminium": 0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
-        "Coffee": 0.0,
-        "Natural Gas": 0.6523,
+        "Cotton": 0.599,
+        "Coffee": 0.6518,
+        "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "market_open": {
@@ -469966,26 +469966,26 @@
       "date": "2026-12-02",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.8138,
-        "Silver": -0.7956,
+        "Gold": -0.8372,
+        "Silver": -0.7999,
         "Copper": -0.8331,
         "Aluminium": -0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
-        "Natural Gas": -0.6516,
+        "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.5026,
-        "Silver": -0.4706,
+        "Gold": -0.517,
+        "Silver": -0.4731,
         "Copper": -0.7188,
         "Aluminium": -0.5707,
         "Cocoa": 0.0,
-        "Cotton": 0.5719,
+        "Cotton": 0.5634,
         "Coffee": 0.0,
-        "Natural Gas": -0.6516,
+        "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "actuals": {
@@ -470002,14 +470002,14 @@
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.8188,
-        "Silver": 0.7956,
+        "Gold": 0.8424,
+        "Silver": 0.7999,
         "Copper": 0.8331,
         "Aluminium": 0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
-        "Natural Gas": 0.6516,
+        "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "market_open": {
@@ -470041,24 +470041,24 @@
       "date": "2026-12-03",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.7432,
-        "Silver": -0.7933,
+        "Gold": -0.7687,
+        "Silver": -0.7976,
         "Copper": -0.8316,
         "Aluminium": -0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.466,
-        "Silver": -0.4566,
+        "Gold": -0.482,
+        "Silver": -0.4591,
         "Copper": -0.7156,
         "Aluminium": -0.5711,
         "Cocoa": 0.0,
-        "Cotton": 0.5817,
+        "Cotton": 0.573,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470077,12 +470077,12 @@
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.7852,
-        "Silver": 0.7933,
+        "Gold": 0.8122,
+        "Silver": 0.7976,
         "Copper": 0.8316,
         "Aluminium": 0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470116,26 +470116,26 @@
       "date": "2026-12-04",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.739,
-        "Silver": -0.7927,
+        "Gold": -0.7649,
+        "Silver": -0.797,
         "Copper": -0.8301,
         "Aluminium": -0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
-        "Natural Gas": -0.6505,
+        "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.4635,
-        "Silver": -0.4564,
+        "Gold": -0.4797,
+        "Silver": -0.4589,
         "Copper": -0.7288,
         "Aluminium": -0.573,
         "Cocoa": 0.0,
-        "Cotton": 0.5817,
+        "Cotton": 0.5731,
         "Coffee": 0.0,
-        "Natural Gas": -0.6505,
+        "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "actuals": {
@@ -470152,14 +470152,14 @@
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.7808,
-        "Silver": 0.7927,
+        "Gold": 0.8081,
+        "Silver": 0.797,
         "Copper": 0.8301,
         "Aluminium": 0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
-        "Natural Gas": 0.6505,
+        "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "market_open": {
@@ -470191,24 +470191,24 @@
       "date": "2026-12-07",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.7353,
-        "Silver": -0.7928,
+        "Gold": -0.7615,
+        "Silver": -0.7971,
         "Copper": -0.8292,
         "Aluminium": -0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.4611,
-        "Silver": -0.4561,
+        "Gold": -0.4775,
+        "Silver": -0.4585,
         "Copper": -0.7243,
         "Aluminium": -0.5585,
         "Cocoa": 0.0,
-        "Cotton": 0.5803,
+        "Cotton": 0.5716,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470227,12 +470227,12 @@
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.7768,
-        "Silver": 0.7928,
+        "Gold": 0.8045,
+        "Silver": 0.7971,
         "Copper": 0.8292,
         "Aluminium": 0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470266,24 +470266,24 @@
       "date": "2026-12-08",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.7195,
-        "Silver": -0.7899,
+        "Gold": -0.7481,
+        "Silver": -0.7942,
         "Copper": -0.8237,
         "Aluminium": -0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.4463,
-        "Silver": -0.4576,
+        "Gold": -0.464,
+        "Silver": -0.4601,
         "Copper": -0.7499,
         "Aluminium": -0.5648,
         "Cocoa": 0.0,
-        "Cotton": 0.58,
+        "Cotton": 0.5714,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470302,12 +470302,12 @@
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.7527,
-        "Silver": 0.7899,
+        "Gold": 0.7826,
+        "Silver": 0.7942,
         "Copper": 0.8237,
         "Aluminium": 0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470341,24 +470341,24 @@
       "date": "2026-12-09",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.7174,
-        "Silver": -0.7894,
+        "Gold": -0.7466,
+        "Silver": -0.7938,
         "Copper": -0.8249,
         "Aluminium": -0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.4428,
-        "Silver": -0.4554,
+        "Gold": -0.4608,
+        "Silver": -0.458,
         "Copper": -0.7448,
         "Aluminium": -0.5676,
         "Cocoa": 0.0,
-        "Cotton": 0.5692,
+        "Cotton": 0.5607,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470377,12 +470377,12 @@
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.747,
-        "Silver": 0.7894,
+        "Gold": 0.7774,
+        "Silver": 0.7938,
         "Copper": 0.8249,
         "Aluminium": 0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470416,26 +470416,26 @@
       "date": "2026-12-10",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.7172,
-        "Silver": -0.79,
+        "Gold": -0.7464,
+        "Silver": -0.7944,
         "Copper": -0.8266,
         "Aluminium": -0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
-        "Natural Gas": -0.6503,
+        "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.4465,
-        "Silver": -0.4546,
+        "Gold": -0.4647,
+        "Silver": -0.4571,
         "Copper": -0.7566,
         "Aluminium": -0.5649,
         "Cocoa": 0.0,
-        "Cotton": 0.5692,
+        "Cotton": 0.5607,
         "Coffee": 0.0,
-        "Natural Gas": -0.646,
+        "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "actuals": {
@@ -470452,14 +470452,14 @@
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.7468,
-        "Silver": 0.79,
+        "Gold": 0.7772,
+        "Silver": 0.7944,
         "Copper": 0.8266,
         "Aluminium": 0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
-        "Natural Gas": 0.6503,
+        "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "market_open": {
@@ -470491,24 +470491,24 @@
       "date": "2026-12-11",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.7227,
-        "Silver": -0.7881,
+        "Gold": -0.7512,
+        "Silver": -0.7924,
         "Copper": -0.8239,
         "Aluminium": -0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.4511,
-        "Silver": -0.4516,
+        "Gold": -0.4688,
+        "Silver": -0.4541,
         "Copper": -0.7524,
         "Aluminium": -0.5651,
         "Cocoa": 0.0,
-        "Cotton": 0.578,
+        "Cotton": 0.5693,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470527,12 +470527,12 @@
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.755,
-        "Silver": 0.7881,
+        "Gold": 0.7847,
+        "Silver": 0.7924,
         "Copper": 0.8239,
         "Aluminium": 0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470566,24 +470566,24 @@
       "date": "2026-12-14",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.7275,
-        "Silver": -0.7886,
+        "Gold": -0.754,
+        "Silver": -0.793,
         "Copper": -0.8276,
         "Aluminium": -0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.4656,
-        "Silver": -0.4548,
+        "Gold": -0.4825,
+        "Silver": -0.4573,
         "Copper": -0.7529,
         "Aluminium": -0.5694,
         "Cocoa": 0.0,
-        "Cotton": 0.5798,
+        "Cotton": 0.5711,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470602,12 +470602,12 @@
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.7731,
-        "Silver": 0.7886,
+        "Gold": 0.8011,
+        "Silver": 0.793,
         "Copper": 0.8276,
         "Aluminium": 0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470641,24 +470641,24 @@
       "date": "2026-12-15",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.7496,
-        "Silver": -0.7896,
+        "Gold": -0.7754,
+        "Silver": -0.794,
         "Copper": -0.8275,
         "Aluminium": -0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.4714,
-        "Silver": -0.4548,
+        "Gold": -0.4876,
+        "Silver": -0.4573,
         "Copper": -0.7681,
         "Aluminium": -0.5662,
         "Cocoa": 0.0,
-        "Cotton": 0.576,
+        "Cotton": 0.5674,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470677,12 +470677,12 @@
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.7844,
-        "Silver": 0.7896,
+        "Gold": 0.8115,
+        "Silver": 0.794,
         "Copper": 0.8275,
         "Aluminium": 0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470716,24 +470716,24 @@
       "date": "2026-12-16",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.749,
-        "Silver": -0.7893,
+        "Gold": -0.7749,
+        "Silver": -0.7937,
         "Copper": -0.8232,
         "Aluminium": -0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.4657,
-        "Silver": -0.4525,
+        "Gold": -0.4817,
+        "Silver": -0.455,
         "Copper": -0.7649,
         "Aluminium": -0.567,
         "Cocoa": 0.0,
-        "Cotton": 0.5792,
+        "Cotton": 0.5705,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470752,12 +470752,12 @@
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.7838,
-        "Silver": 0.7893,
+        "Gold": 0.8109,
+        "Silver": 0.7937,
         "Copper": 0.8232,
         "Aluminium": 0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470791,24 +470791,24 @@
       "date": "2026-12-17",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.7599,
-        "Silver": -0.7837,
+        "Gold": -0.7864,
+        "Silver": -0.7882,
         "Copper": -0.8033,
         "Aluminium": -0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.4597,
-        "Silver": -0.4418,
+        "Gold": -0.4758,
+        "Silver": -0.4443,
         "Copper": -0.7243,
         "Aluminium": -0.5528,
         "Cocoa": 0.0,
-        "Cotton": 0.5846,
+        "Cotton": 0.5759,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470827,12 +470827,12 @@
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.7815,
-        "Silver": 0.7837,
+        "Gold": 0.8088,
+        "Silver": 0.7882,
         "Copper": 0.8033,
         "Aluminium": 0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470866,24 +470866,24 @@
       "date": "2026-12-18",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.757,
-        "Silver": -0.7835,
+        "Gold": -0.7838,
+        "Silver": -0.7879,
         "Copper": -0.801,
         "Aluminium": -0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.4575,
-        "Silver": -0.4417,
+        "Gold": -0.4737,
+        "Silver": -0.4442,
         "Copper": -0.726,
         "Aluminium": -0.5563,
         "Cocoa": 0.0,
-        "Cotton": 0.5826,
+        "Cotton": 0.5739,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470902,12 +470902,12 @@
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.7785,
-        "Silver": 0.7835,
+        "Gold": 0.8061,
+        "Silver": 0.7879,
         "Copper": 0.801,
         "Aluminium": 0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470941,24 +470941,24 @@
       "date": "2026-12-20",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.7732,
-        "Silver": -0.784,
+        "Gold": -0.8003,
+        "Silver": -0.7884,
         "Copper": -0.8039,
         "Aluminium": -0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.4574,
-        "Silver": -0.4401,
+        "Gold": -0.4734,
+        "Silver": -0.4426,
         "Copper": -0.727,
         "Aluminium": -0.5563,
         "Cocoa": 0.0,
-        "Cotton": 0.5826,
+        "Cotton": 0.5739,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -470977,12 +470977,12 @@
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.7808,
-        "Silver": 0.784,
+        "Gold": 0.8082,
+        "Silver": 0.7884,
         "Copper": 0.8039,
         "Aluminium": 0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -471016,24 +471016,24 @@
       "date": "2026-12-21",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.7681,
-        "Silver": -0.7829,
+        "Gold": -0.7957,
+        "Silver": -0.7874,
         "Copper": -0.7856,
         "Aluminium": -0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.4527,
-        "Silver": -0.4383,
+        "Gold": -0.4689,
+        "Silver": -0.4408,
         "Copper": -0.7105,
         "Aluminium": -0.5569,
         "Cocoa": 0.0,
-        "Cotton": 0.5813,
+        "Cotton": 0.5726,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -471052,12 +471052,12 @@
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.7756,
-        "Silver": 0.7829,
+        "Gold": 0.8034,
+        "Silver": 0.7874,
         "Copper": 0.7856,
         "Aluminium": 0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -471091,24 +471091,24 @@
       "date": "2026-12-22",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.7574,
-        "Silver": -0.783,
+        "Gold": -0.7851,
+        "Silver": -0.7874,
         "Copper": -0.7837,
         "Aluminium": -0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.4508,
-        "Silver": -0.439,
+        "Gold": -0.4673,
+        "Silver": -0.4415,
         "Copper": -0.7091,
         "Aluminium": -0.5555,
         "Cocoa": 0.0,
-        "Cotton": 0.5813,
+        "Cotton": 0.5727,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -471127,12 +471127,12 @@
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.772,
-        "Silver": 0.783,
+        "Gold": 0.8002,
+        "Silver": 0.7874,
         "Copper": 0.7837,
         "Aluminium": 0.6836,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -471166,24 +471166,24 @@
       "date": "2026-12-23",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.7602,
-        "Silver": -0.7844,
+        "Gold": -0.7876,
+        "Silver": -0.7889,
         "Copper": -0.786,
         "Aluminium": -0.8064,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.4688,
-        "Silver": -0.4474,
+        "Gold": -0.4857,
+        "Silver": -0.4499,
         "Copper": -0.7176,
         "Aluminium": -0.6321,
         "Cocoa": 0.0,
-        "Cotton": 0.5831,
+        "Cotton": 0.5744,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -471202,12 +471202,12 @@
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.7748,
-        "Silver": 0.7844,
+        "Gold": 0.8027,
+        "Silver": 0.7889,
         "Copper": 0.786,
         "Aluminium": 0.8064,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -471241,24 +471241,24 @@
       "date": "2026-12-24",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.7592,
-        "Silver": -0.785,
+        "Gold": -0.7868,
+        "Silver": -0.7894,
         "Copper": -0.7855,
         "Aluminium": -0.8035,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.4651,
-        "Silver": -0.4408,
+        "Gold": -0.482,
+        "Silver": -0.4433,
         "Copper": -0.7098,
         "Aluminium": -0.6336,
         "Cocoa": 0.0,
-        "Cotton": 0.586,
+        "Cotton": 0.5773,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -471277,12 +471277,12 @@
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.7727,
-        "Silver": 0.785,
+        "Gold": 0.8008,
+        "Silver": 0.7894,
         "Copper": 0.7855,
         "Aluminium": 0.8035,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -471316,48 +471316,48 @@
       "date": "2026-12-28",
       "predictions_high_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.7734,
-        "Silver": -0.7871,
+        "Gold": -0.7997,
+        "Silver": -0.7915,
         "Copper": -0.7886,
         "Aluminium": -0.7996,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "predictions_low_risk": {
         "Oil Brent": 0.0,
-        "Gold": -0.4725,
-        "Silver": -0.4411,
+        "Gold": -0.4886,
+        "Silver": -0.4436,
         "Copper": -0.7119,
         "Aluminium": -0.6239,
         "Cocoa": 0.0,
-        "Cotton": 0.5448,
+        "Cotton": 0.5367,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
       },
       "actuals": {
-        "Oil Brent": null,
-        "Gold": null,
-        "Silver": null,
-        "Copper": null,
-        "Aluminium": null,
-        "Cocoa": null,
-        "Cotton": null,
-        "Coffee": null,
-        "Natural Gas": null,
-        "Sugar": null
+        "Oil Brent": 0.319779,
+        "Gold": -0.881669,
+        "Silver": -0.501072,
+        "Copper": -0.292777,
+        "Aluminium": 0.994249,
+        "Cocoa": -2.74482,
+        "Cotton": -0.20185,
+        "Coffee": -1.339832,
+        "Natural Gas": 0.616611,
+        "Sugar": 0.936219
       },
       "dom_prob": {
         "Oil Brent": 0.0,
-        "Gold": 0.7871,
-        "Silver": 0.7871,
+        "Gold": 0.8138,
+        "Silver": 0.7915,
         "Copper": 0.7886,
         "Aluminium": 0.7996,
         "Cocoa": 0.0,
-        "Cotton": 0.6081,
+        "Cotton": 0.599,
         "Coffee": 0.0,
         "Natural Gas": 0.0,
         "Sugar": 0.0
@@ -471385,6 +471385,81 @@
         "Coffee": "2026-12-28",
         "Natural Gas": "2026-12-28",
         "Sugar": "2026-12-28"
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "predictions_high_risk": {
+        "Oil Brent": 0.0,
+        "Gold": -0.8155,
+        "Silver": -0.7923,
+        "Copper": -0.7895,
+        "Aluminium": -0.7982,
+        "Cocoa": 0.0,
+        "Cotton": 0.599,
+        "Coffee": 0.0,
+        "Natural Gas": 0.0,
+        "Sugar": 0.0
+      },
+      "predictions_low_risk": {
+        "Oil Brent": 0.0,
+        "Gold": -0.4935,
+        "Silver": -0.4446,
+        "Copper": -0.713,
+        "Aluminium": -0.62,
+        "Cocoa": 0.0,
+        "Cotton": 0.5435,
+        "Coffee": 0.0,
+        "Natural Gas": 0.0,
+        "Sugar": 0.0
+      },
+      "actuals": {
+        "Oil Brent": null,
+        "Gold": null,
+        "Silver": null,
+        "Copper": null,
+        "Aluminium": null,
+        "Cocoa": null,
+        "Cotton": null,
+        "Coffee": null,
+        "Natural Gas": null,
+        "Sugar": null
+      },
+      "dom_prob": {
+        "Oil Brent": 0.0,
+        "Gold": 0.8228,
+        "Silver": 0.7923,
+        "Copper": 0.7895,
+        "Aluminium": 0.7982,
+        "Cocoa": 0.0,
+        "Cotton": 0.599,
+        "Coffee": 0.0,
+        "Natural Gas": 0.0,
+        "Sugar": 0.0
+      },
+      "market_open": {
+        "Oil Brent": true,
+        "Gold": true,
+        "Silver": true,
+        "Copper": true,
+        "Aluminium": true,
+        "Cocoa": true,
+        "Cotton": true,
+        "Coffee": true,
+        "Natural Gas": true,
+        "Sugar": true
+      },
+      "as_of": {
+        "Oil Brent": "2026-12-29",
+        "Gold": "2026-12-29",
+        "Silver": "2026-12-29",
+        "Copper": "2026-12-29",
+        "Aluminium": "2026-12-29",
+        "Cocoa": "2026-12-29",
+        "Cotton": "2026-12-29",
+        "Coffee": "2026-12-29",
+        "Natural Gas": "2026-12-29",
+        "Sugar": "2026-12-29"
       }
     }
   ]
