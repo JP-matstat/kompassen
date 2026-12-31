@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "timestamp": "2026-12-30T16:39:41Z",
+  "date": "2026-12-31",
+  "timestamp": "2026-12-31T16:36:14Z",
   "long_only_window_days": 1471,
   "commodities": [
     {
@@ -281,25 +281,25 @@
       "label": "Coffee",
       "in_market_pct": 0,
       "trades": 11,
-      "avg_hold": 135.6,
-      "std_hold": 142.8,
+      "avg_hold": 133.2,
+      "std_hold": 143.8,
       "trades_sym": 11,
-      "avg_hold_sym": 135.6,
-      "std_hold_sym": 142.8,
+      "avg_hold_sym": 133.2,
+      "std_hold_sym": 143.8,
       "semi_vol": {
-        "cum_ret": 12.7294,
-        "ann_ret": 0.5664,
-        "sharpe": 1.6058,
-        "sharpe_ci_95_lo": 0.9585,
-        "sharpe_ci_95_hi": 2.3779,
+        "cum_ret": 13.8345,
+        "ann_ret": 0.5873,
+        "sharpe": 1.6579,
+        "sharpe_ci_95_lo": 0.9959,
+        "sharpe_ci_95_hi": 2.3968,
         "max_dd": -0.2215
       },
       "symmetric_vol": {
-        "cum_ret": 10.6947,
-        "ann_ret": 0.5239,
-        "sharpe": 1.6552,
-        "sharpe_sym_ci_95_lo": 1.0194,
-        "sharpe_sym_ci_95_hi": 2.4478,
+        "cum_ret": 11.611,
+        "ann_ret": 0.5437,
+        "sharpe": 1.7127,
+        "sharpe_sym_ci_95_lo": 1.0536,
+        "sharpe_sym_ci_95_hi": 2.4546,
         "max_dd": -0.2097
       },
       "long_only": {
