@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "analysis_date": "2027-01-02T04:20:35.815357",
+    "analysis_date": "2027-01-02T04:40:32.190201",
     "period": "5 years",
     "platforms": [
       "avanza",
@@ -86,6 +86,62 @@
             "n_observations": 1253
           },
           {
+            "ticker": "WPM",
+            "name": "Wheaton Precious Metals",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.6972,
+            "beta": 1.3548,
+            "r_squared": 0.4861,
+            "n_observations": 1253
+          },
+          {
+            "ticker": "AGI",
+            "name": "Alamos Gold",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.6649,
+            "beta": 1.4573,
+            "r_squared": 0.4421,
+            "n_observations": 1253
+          },
+          {
+            "ticker": "KGC",
+            "name": "Kinross Gold",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.6601,
+            "beta": 1.538,
+            "r_squared": 0.4357,
+            "n_observations": 1253
+          },
+          {
+            "ticker": "AU",
+            "name": "AngloGold Ashanti",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.6885,
+            "beta": 1.7701,
+            "r_squared": 0.4741,
+            "n_observations": 1253
+          },
+          {
             "ticker": "FCX",
             "name": "Freeport-McMoRan",
             "platform": "avanza",
@@ -148,6 +204,7 @@
             "name": "Wheaton Precious Metals",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -161,6 +218,7 @@
             "name": "Alamos Gold",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -174,6 +232,7 @@
             "name": "Kinross Gold",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -187,6 +246,7 @@
             "name": "AngloGold Ashanti",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -357,6 +417,20 @@
             "n_observations": 1253
           },
           {
+            "ticker": "WPM",
+            "name": "Wheaton Precious Metals",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.6548,
+            "beta": 0.6195,
+            "r_squared": 0.4287,
+            "n_observations": 1253
+          },
+          {
             "ticker": "PAAS",
             "name": "Pan American Silver",
             "platform": "avanza",
@@ -382,6 +456,20 @@
             "correlation": 0.4853,
             "beta": 0.5476,
             "r_squared": 0.2355,
+            "n_observations": 1253
+          },
+          {
+            "ticker": "HL",
+            "name": "Hecla Mining",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.6206,
+            "beta": 0.9339,
+            "r_squared": 0.3851,
             "n_observations": 1253
           }
         ],
@@ -419,6 +507,7 @@
             "name": "Wheaton Precious Metals",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -460,6 +549,7 @@
             "name": "Hecla Mining",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -559,6 +649,7 @@
           "name": "Southern Copper",
           "region": "world",
           "brokers": [
+            "A",
             "N"
           ],
           "correlation": 0.5876,
@@ -641,6 +732,20 @@
             "n_observations": 1232
           },
           {
+            "ticker": "VALE",
+            "name": "Vale SA",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.4483,
+            "beta": 0.5521,
+            "r_squared": 0.201,
+            "n_observations": 1253
+          },
+          {
             "ticker": "FCX",
             "name": "Freeport-McMoRan",
             "platform": "avanza",
@@ -649,9 +754,37 @@
               "N"
             ],
             "region": "world",
-            "correlation": 0.581,
+            "correlation": 0.5809,
             "beta": 0.9411,
             "r_squared": 0.3375,
+            "n_observations": 1253
+          },
+          {
+            "ticker": "SCCO",
+            "name": "Southern Copper",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.5876,
+            "beta": 0.8667,
+            "r_squared": 0.3452,
+            "n_observations": 1253
+          },
+          {
+            "ticker": "BHP",
+            "name": "BHP Group",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.5353,
+            "beta": 0.6001,
+            "r_squared": 0.2865,
             "n_observations": 1253
           }
         ],
@@ -731,6 +864,7 @@
             "name": "Vale SA",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -748,7 +882,7 @@
               "N"
             ],
             "region": "world",
-            "correlation": 0.581,
+            "correlation": 0.5809,
             "beta": 0.9411,
             "r_squared": 0.3375,
             "n_observations": 1253
@@ -758,6 +892,7 @@
             "name": "Southern Copper",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -771,6 +906,7 @@
             "name": "BHP Group",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -951,7 +1087,9 @@
           "ticker": "BP.L",
           "name": "BP",
           "region": "european",
-          "brokers": [],
+          "brokers": [
+            "A"
+          ],
           "correlation": 0.544,
           "beta": 0.3938,
           "r_squared": 0.296,
@@ -962,6 +1100,7 @@
           "name": "Canadian Natural Resources",
           "region": "world",
           "brokers": [
+            "A",
             "N"
           ],
           "correlation": 0.6163,
@@ -986,6 +1125,116 @@
             "beta": 0.4301,
             "r_squared": 0.2766,
             "n_observations": 1222
+          },
+          {
+            "ticker": "BP.L",
+            "name": "BP",
+            "platform": "avanza",
+            "brokers": [
+              "A"
+            ],
+            "region": "european",
+            "correlation": 0.544,
+            "beta": 0.3938,
+            "r_squared": 0.296,
+            "n_observations": 1231
+          },
+          {
+            "ticker": "SHEL.L",
+            "name": "Shell",
+            "platform": "avanza",
+            "brokers": [
+              "A"
+            ],
+            "region": "european",
+            "correlation": 0.5197,
+            "beta": 0.3162,
+            "r_squared": 0.27,
+            "n_observations": 1232
+          },
+          {
+            "ticker": "XOM",
+            "name": "Exxon Mobil",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.5962,
+            "beta": 0.3976,
+            "r_squared": 0.3555,
+            "n_observations": 1253
+          },
+          {
+            "ticker": "CVX",
+            "name": "Chevron",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.5412,
+            "beta": 0.3445,
+            "r_squared": 0.2929,
+            "n_observations": 1253
+          },
+          {
+            "ticker": "COP",
+            "name": "ConocoPhillips",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.591,
+            "beta": 0.4816,
+            "r_squared": 0.3492,
+            "n_observations": 1253
+          },
+          {
+            "ticker": "CNQ.TO",
+            "name": "Canadian Natural Resources",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.6163,
+            "beta": 0.4743,
+            "r_squared": 0.3798,
+            "n_observations": 1231
+          },
+          {
+            "ticker": "CVE.TO",
+            "name": "Cenovus Energy",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.5908,
+            "beta": 0.5614,
+            "r_squared": 0.349,
+            "n_observations": 1231
+          },
+          {
+            "ticker": "EOG",
+            "name": "EOG Resources",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.5775,
+            "beta": 0.4638,
+            "r_squared": 0.3336,
+            "n_observations": 1253
           }
         ],
         "nordnet": [
@@ -1008,6 +1257,7 @@
             "name": "Exxon Mobil",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -1021,6 +1271,7 @@
             "name": "Chevron",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -1034,6 +1285,7 @@
             "name": "ConocoPhillips",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -1047,6 +1299,7 @@
             "name": "Canadian Natural Resources",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -1060,6 +1313,7 @@
             "name": "Cenovus Energy",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -1073,6 +1327,7 @@
             "name": "EOG Resources",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -1186,7 +1441,9 @@
           "ticker": "BP.L",
           "name": "BP",
           "region": "european",
-          "brokers": [],
+          "brokers": [
+            "A"
+          ],
           "correlation": 0.0406,
           "beta": 0.0142,
           "r_squared": 0.0016,
@@ -1197,6 +1454,7 @@
           "name": "EQT Corporation",
           "region": "world",
           "brokers": [
+            "A",
             "N"
           ],
           "correlation": 0.4489,
@@ -1207,13 +1465,43 @@
         "negatives": []
       },
       "stocks": {
-        "avanza": [],
+        "avanza": [
+          {
+            "ticker": "EQT",
+            "name": "EQT Corporation",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.4489,
+            "beta": 0.2194,
+            "r_squared": 0.2015,
+            "n_observations": 1253
+          },
+          {
+            "ticker": "AR",
+            "name": "Antero Resources",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.4313,
+            "beta": 0.2403,
+            "r_squared": 0.186,
+            "n_observations": 1253
+          }
+        ],
         "nordnet": [
           {
             "ticker": "EQT",
             "name": "EQT Corporation",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -1227,6 +1515,7 @@
             "name": "Antero Resources",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -1503,6 +1792,7 @@
           "name": "Alcoa Corporation",
           "region": "world",
           "brokers": [
+            "A",
             "N"
           ],
           "correlation": 0.4759,
@@ -1555,6 +1845,62 @@
             "beta": 0.5487,
             "r_squared": 0.1709,
             "n_observations": 1227
+          },
+          {
+            "ticker": "VALE",
+            "name": "Vale SA",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.3326,
+            "beta": 0.467,
+            "r_squared": 0.1107,
+            "n_observations": 1253
+          },
+          {
+            "ticker": "BHP",
+            "name": "BHP Group",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.3765,
+            "beta": 0.4812,
+            "r_squared": 0.1417,
+            "n_observations": 1253
+          },
+          {
+            "ticker": "AA",
+            "name": "Alcoa Corporation",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.4759,
+            "beta": 1.052,
+            "r_squared": 0.2265,
+            "n_observations": 1253
+          },
+          {
+            "ticker": "CENX",
+            "name": "Century Aluminum",
+            "platform": "avanza",
+            "brokers": [
+              "A",
+              "N"
+            ],
+            "region": "world",
+            "correlation": 0.4064,
+            "beta": 1.16,
+            "r_squared": 0.1651,
+            "n_observations": 1253
           }
         ],
         "nordnet": [
@@ -1605,6 +1951,7 @@
             "name": "Vale SA",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -1618,6 +1965,7 @@
             "name": "BHP Group",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -1631,6 +1979,7 @@
             "name": "Alcoa Corporation",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
@@ -1644,6 +1993,7 @@
             "name": "Century Aluminum",
             "platform": "nordnet",
             "brokers": [
+              "A",
               "N"
             ],
             "region": "world",
