@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "analysis_date": "2027-01-02T04:40:32.190201",
+    "analysis_date": "2027-01-02T12:00:04.843223",
     "period": "5 years",
     "platforms": [
       "avanza",
@@ -754,7 +754,7 @@
               "N"
             ],
             "region": "world",
-            "correlation": 0.5809,
+            "correlation": 0.581,
             "beta": 0.9411,
             "r_squared": 0.3375,
             "n_observations": 1253
@@ -882,7 +882,7 @@
               "N"
             ],
             "region": "world",
-            "correlation": 0.5809,
+            "correlation": 0.581,
             "beta": 0.9411,
             "r_squared": 0.3375,
             "n_observations": 1253
